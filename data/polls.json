@@ -1,0 +1,9 @@
+{
+  "updated_at": null,
+  "source": "ADAFP Pan-African Polls",
+  "source_url": "https://polls.adafp.org/",
+  "license": "CC BY 4.0",
+  "attribution": "ADAFP Pan-African Polls and Elections Data Platform",
+  "coverage_note": "Pan-African dataset. Voting-intention polling coverage is limited and is not a global polling feed.",
+  "polls": []
+}
