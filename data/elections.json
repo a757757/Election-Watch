@@ -1,9 +1,608 @@
 {
-  "updated_at": null,
-  "source": "Global Election Index",
-  "source_url": "https://electionindex.org/",
-  "license": "CC BY 4.0",
-  "attribution": "Global Election Index (electionindex.org)",
-  "coverage_note": "National elections and referendums in the source dataset; not a guarantee of every local election worldwide.",
-  "events": []
+  "updated_at": "2027-01-01",
+  "source": "IFES Election Guide (initial calendar snapshot)",
+  "source_url": "https://www.electionguide.org/elections/type/upcoming/",
+  "license": "Source attribution required; see IFES Election Guide terms",
+  "attribution": "International Foundation for Electoral Systems (IFES) Election Guide",
+  "coverage_note": "Initial snapshot of upcoming national elections and referendums. IFES marks declared dates (d) separately from tentative dates (t). The six-hour Global Election Index API refresh is scheduled to replace this snapshot when it succeeds.",
+  "events": [
+    {
+      "id": "ifes-2027-1",
+      "country": "Nigeria",
+      "title": "Presidential election",
+      "date": "2027-01-16",
+      "status": "Declared",
+      "source_url": "https://www.electionguide.org/elections/type/upcoming/",
+      "source_name": "IFES Election Guide",
+      "last_seen": "2027-01-01",
+      "raw": {
+        "date_marker": "d"
+      }
+    },
+    {
+      "id": "ifes-2027-2",
+      "country": "Nigeria",
+      "title": "Senate election",
+      "date": "2027-01-16",
+      "status": "Declared",
+      "source_url": "https://www.electionguide.org/elections/type/upcoming/",
+      "source_name": "IFES Election Guide",
+      "last_seen": "2027-01-01",
+      "raw": {
+        "date_marker": "d"
+      }
+    },
+    {
+      "id": "ifes-2027-3",
+      "country": "Nigeria",
+      "title": "House of Representatives election",
+      "date": "2027-01-16",
+      "status": "Declared",
+      "source_url": "https://www.electionguide.org/elections/type/upcoming/",
+      "source_name": "IFES Election Guide",
+      "last_seen": "2027-01-01",
+      "raw": {
+        "date_marker": "d"
+      }
+    },
+    {
+      "id": "ifes-2027-4",
+      "country": "Kyrgyzstan",
+      "title": "Presidential election",
+      "date": "2027-01-27",
+      "status": "Declared",
+      "source_url": "https://www.electionguide.org/elections/type/upcoming/",
+      "source_name": "IFES Election Guide",
+      "last_seen": "2027-01-01",
+      "raw": {
+        "date_marker": "d"
+      }
+    },
+    {
+      "id": "ifes-2027-5",
+      "country": "Fiji",
+      "title": "Parliamentary election",
+      "date": "2027-02-03",
+      "status": "Declared",
+      "source_url": "https://www.electionguide.org/elections/type/upcoming/",
+      "source_name": "IFES Election Guide",
+      "last_seen": "2027-01-01",
+      "raw": {
+        "date_marker": "d"
+      }
+    },
+    {
+      "id": "ifes-2027-6",
+      "country": "Fiji",
+      "title": "Constitutional referendum",
+      "date": "2027-02-03",
+      "status": "Declared",
+      "source_url": "https://www.electionguide.org/elections/type/upcoming/",
+      "source_name": "IFES Election Guide",
+      "last_seen": "2027-01-01",
+      "raw": {
+        "date_marker": "d"
+      }
+    },
+    {
+      "id": "ifes-2027-7",
+      "country": "Cameroon",
+      "title": "National Assembly election",
+      "date": "2027-02-07",
+      "status": "Tentative",
+      "source_url": "https://www.electionguide.org/elections/type/upcoming/",
+      "source_name": "IFES Election Guide",
+      "last_seen": "2027-01-01",
+      "raw": {
+        "date_marker": "t"
+      }
+    },
+    {
+      "id": "ifes-2027-8",
+      "country": "South Sudan",
+      "title": "Presidential election",
+      "date": "2027-02-11",
+      "status": "Declared",
+      "source_url": "https://www.electionguide.org/elections/type/upcoming/",
+      "source_name": "IFES Election Guide",
+      "last_seen": "2027-01-01",
+      "raw": {
+        "date_marker": "d"
+      }
+    },
+    {
+      "id": "ifes-2027-9",
+      "country": "South Sudan",
+      "title": "National Legislative Assembly election",
+      "date": "2027-02-11",
+      "status": "Declared",
+      "source_url": "https://www.electionguide.org/elections/type/upcoming/",
+      "source_name": "IFES Election Guide",
+      "last_seen": "2027-01-01",
+      "raw": {
+        "date_marker": "d"
+      }
+    },
+    {
+      "id": "ifes-2027-10",
+      "country": "Mongolia",
+      "title": "Presidential election",
+      "date": "2027-02-25",
+      "status": "Declared",
+      "source_url": "https://www.electionguide.org/elections/type/upcoming/",
+      "source_name": "IFES Election Guide",
+      "last_seen": "2027-01-01",
+      "raw": {
+        "date_marker": "d"
+      }
+    },
+    {
+      "id": "ifes-2027-11",
+      "country": "El Salvador",
+      "title": "Presidential election",
+      "date": "2027-02-28",
+      "status": "Declared",
+      "source_url": "https://www.electionguide.org/elections/type/upcoming/",
+      "source_name": "IFES Election Guide",
+      "last_seen": "2027-01-01",
+      "raw": {
+        "date_marker": "d"
+      }
+    },
+    {
+      "id": "ifes-2027-12",
+      "country": "El Salvador",
+      "title": "Legislative Assembly election",
+      "date": "2027-02-28",
+      "status": "Declared",
+      "source_url": "https://www.electionguide.org/elections/type/upcoming/",
+      "source_name": "IFES Election Guide",
+      "last_seen": "2027-01-01",
+      "raw": {
+        "date_marker": "d"
+      }
+    },
+    {
+      "id": "ifes-2027-13",
+      "country": "Switzerland",
+      "title": "National referendum",
+      "date": "2027-02-28",
+      "status": "Tentative",
+      "source_url": "https://www.electionguide.org/elections/type/upcoming/",
+      "source_name": "IFES Election Guide",
+      "last_seen": "2027-01-01",
+      "raw": {
+        "date_marker": "t"
+      }
+    },
+    {
+      "id": "ifes-2027-14",
+      "country": "Micronesia",
+      "title": "Congressional election",
+      "date": "2027-03-02",
+      "status": "Declared",
+      "source_url": "https://www.electionguide.org/elections/type/upcoming/",
+      "source_name": "IFES Election Guide",
+      "last_seen": "2027-01-01",
+      "raw": {
+        "date_marker": "d"
+      }
+    },
+    {
+      "id": "ifes-2027-15",
+      "country": "Estonia",
+      "title": "Parliamentary election",
+      "date": "2027-03-07",
+      "status": "Declared",
+      "source_url": "https://www.electionguide.org/elections/type/upcoming/",
+      "source_name": "IFES Election Guide",
+      "last_seen": "2027-01-01",
+      "raw": {
+        "date_marker": "d"
+      }
+    },
+    {
+      "id": "ifes-2027-16",
+      "country": "Gambia",
+      "title": "National Assembly election",
+      "date": "2027-04-10",
+      "status": "Tentative",
+      "source_url": "https://www.electionguide.org/elections/type/upcoming/",
+      "source_name": "IFES Election Guide",
+      "last_seen": "2027-01-01",
+      "raw": {
+        "date_marker": "t"
+      }
+    },
+    {
+      "id": "ifes-2027-17",
+      "country": "France",
+      "title": "Presidential election — first round",
+      "date": "2027-04-11",
+      "status": "Tentative",
+      "source_url": "https://www.electionguide.org/elections/type/upcoming/",
+      "source_name": "IFES Election Guide",
+      "last_seen": "2027-01-01",
+      "raw": {
+        "date_marker": "t"
+      }
+    },
+    {
+      "id": "ifes-2027-18",
+      "country": "Somalia",
+      "title": "House of the People election",
+      "date": "2027-04-15",
+      "status": "Tentative",
+      "source_url": "https://www.electionguide.org/elections/type/upcoming/",
+      "source_name": "IFES Election Guide",
+      "last_seen": "2027-01-01",
+      "raw": {
+        "date_marker": "t"
+      }
+    },
+    {
+      "id": "ifes-2027-19",
+      "country": "Finland",
+      "title": "Parliamentary election",
+      "date": "2027-04-18",
+      "status": "Tentative",
+      "source_url": "https://www.electionguide.org/elections/type/upcoming/",
+      "source_name": "IFES Election Guide",
+      "last_seen": "2027-01-01",
+      "raw": {
+        "date_marker": "t"
+      }
+    },
+    {
+      "id": "ifes-2027-20",
+      "country": "Timor-Leste",
+      "title": "Presidential election",
+      "date": "2027-04-30",
+      "status": "Tentative",
+      "source_url": "https://www.electionguide.org/elections/type/upcoming/",
+      "source_name": "IFES Election Guide",
+      "last_seen": "2027-01-01",
+      "raw": {
+        "date_marker": "t"
+      }
+    },
+    {
+      "id": "ifes-2027-21",
+      "country": "British Virgin Islands",
+      "title": "House of Assembly election",
+      "date": "2027-04-30",
+      "status": "Tentative",
+      "source_url": "https://www.electionguide.org/elections/type/upcoming/",
+      "source_name": "IFES Election Guide",
+      "last_seen": "2027-01-01",
+      "raw": {
+        "date_marker": "t"
+      }
+    },
+    {
+      "id": "ifes-2027-22",
+      "country": "Andorra",
+      "title": "General Council election",
+      "date": "2027-05-02",
+      "status": "Tentative",
+      "source_url": "https://www.electionguide.org/elections/type/upcoming/",
+      "source_name": "IFES Election Guide",
+      "last_seen": "2027-01-01",
+      "raw": {
+        "date_marker": "t"
+      }
+    },
+    {
+      "id": "ifes-2027-23",
+      "country": "Burundi",
+      "title": "Presidential election",
+      "date": "2027-05-03",
+      "status": "Declared",
+      "source_url": "https://www.electionguide.org/elections/type/upcoming/",
+      "source_name": "IFES Election Guide",
+      "last_seen": "2027-01-01",
+      "raw": {
+        "date_marker": "d"
+      }
+    },
+    {
+      "id": "ifes-2027-24",
+      "country": "Northern Ireland",
+      "title": "Assembly election",
+      "date": "2027-05-06",
+      "status": "Tentative",
+      "source_url": "https://www.electionguide.org/elections/type/upcoming/",
+      "source_name": "IFES Election Guide",
+      "last_seen": "2027-01-01",
+      "raw": {
+        "date_marker": "t"
+      }
+    },
+    {
+      "id": "ifes-2027-25",
+      "country": "Switzerland",
+      "title": "National referendum",
+      "date": "2027-06-06",
+      "status": "Tentative",
+      "source_url": "https://www.electionguide.org/elections/type/upcoming/",
+      "source_name": "IFES Election Guide",
+      "last_seen": "2027-01-01",
+      "raw": {
+        "date_marker": "t"
+      }
+    },
+    {
+      "id": "ifes-2027-26",
+      "country": "Mexico",
+      "title": "Chamber of Deputies election",
+      "date": "2027-06-06",
+      "status": "Declared",
+      "source_url": "https://www.electionguide.org/elections/type/upcoming/",
+      "source_name": "IFES Election Guide",
+      "last_seen": "2027-01-01",
+      "raw": {
+        "date_marker": "d"
+      }
+    },
+    {
+      "id": "ifes-2027-27",
+      "country": "Papua New Guinea",
+      "title": "National Parliament election",
+      "date": "2027-06-19",
+      "status": "Tentative",
+      "source_url": "https://www.electionguide.org/elections/type/upcoming/",
+      "source_name": "IFES Election Guide",
+      "last_seen": "2027-01-01",
+      "raw": {
+        "date_marker": "t"
+      }
+    },
+    {
+      "id": "ifes-2027-28",
+      "country": "Guatemala",
+      "title": "Congressional election",
+      "date": "2027-06-27",
+      "status": "Tentative",
+      "source_url": "https://www.electionguide.org/elections/type/upcoming/",
+      "source_name": "IFES Election Guide",
+      "last_seen": "2027-01-01",
+      "raw": {
+        "date_marker": "t"
+      }
+    },
+    {
+      "id": "ifes-2027-29",
+      "country": "Guatemala",
+      "title": "Presidential election",
+      "date": "2027-06-27",
+      "status": "Tentative",
+      "source_url": "https://www.electionguide.org/elections/type/upcoming/",
+      "source_name": "IFES Election Guide",
+      "last_seen": "2027-01-01",
+      "raw": {
+        "date_marker": "t"
+      }
+    },
+    {
+      "id": "ifes-2027-30",
+      "country": "Greece",
+      "title": "Parliamentary election",
+      "date": "2027-06-30",
+      "status": "Tentative",
+      "source_url": "https://www.electionguide.org/elections/type/upcoming/",
+      "source_name": "IFES Election Guide",
+      "last_seen": "2027-01-01",
+      "raw": {
+        "date_marker": "t"
+      }
+    },
+    {
+      "id": "ifes-2027-31",
+      "country": "Malaysia",
+      "title": "House of Representatives election",
+      "date": "2027-06-30",
+      "status": "Tentative",
+      "source_url": "https://www.electionguide.org/elections/type/upcoming/",
+      "source_name": "IFES Election Guide",
+      "last_seen": "2027-01-01",
+      "raw": {
+        "date_marker": "t"
+      }
+    },
+    {
+      "id": "ifes-2027-32",
+      "country": "Montenegro",
+      "title": "Assembly election",
+      "date": "2027-06-30",
+      "status": "Tentative",
+      "source_url": "https://www.electionguide.org/elections/type/upcoming/",
+      "source_name": "IFES Election Guide",
+      "last_seen": "2027-01-01",
+      "raw": {
+        "date_marker": "t"
+      }
+    },
+    {
+      "id": "ifes-2027-33",
+      "country": "Madagascar",
+      "title": "National referendum",
+      "date": "2027-06-30",
+      "status": "Tentative",
+      "source_url": "https://www.electionguide.org/elections/type/upcoming/",
+      "source_name": "IFES Election Guide",
+      "last_seen": "2027-01-01",
+      "raw": {
+        "date_marker": "t"
+      }
+    },
+    {
+      "id": "ifes-2027-34",
+      "country": "Haiti",
+      "title": "Senate election",
+      "date": "2027-07-18",
+      "status": "Declared",
+      "source_url": "https://www.electionguide.org/elections/type/upcoming/",
+      "source_name": "IFES Election Guide",
+      "last_seen": "2027-01-01",
+      "raw": {
+        "date_marker": "d"
+      }
+    },
+    {
+      "id": "ifes-2027-35",
+      "country": "Haiti",
+      "title": "Chamber of Deputies election",
+      "date": "2027-07-18",
+      "status": "Declared",
+      "source_url": "https://www.electionguide.org/elections/type/upcoming/",
+      "source_name": "IFES Election Guide",
+      "last_seen": "2027-01-01",
+      "raw": {
+        "date_marker": "d"
+      }
+    },
+    {
+      "id": "ifes-2027-36",
+      "country": "Haiti",
+      "title": "Presidential election",
+      "date": "2027-07-18",
+      "status": "Declared",
+      "source_url": "https://www.electionguide.org/elections/type/upcoming/",
+      "source_name": "IFES Election Guide",
+      "last_seen": "2027-01-01",
+      "raw": {
+        "date_marker": "d"
+      }
+    },
+    {
+      "id": "ifes-2027-37",
+      "country": "Saint Kitts and Nevis",
+      "title": "National Assembly election",
+      "date": "2027-07-27",
+      "status": "Tentative",
+      "source_url": "https://www.electionguide.org/elections/type/upcoming/",
+      "source_name": "IFES Election Guide",
+      "last_seen": "2027-01-01",
+      "raw": {
+        "date_marker": "t"
+      }
+    },
+    {
+      "id": "ifes-2027-38",
+      "country": "Republic of the Congo",
+      "title": "National Assembly election",
+      "date": "2027-07-31",
+      "status": "Tentative",
+      "source_url": "https://www.electionguide.org/elections/type/upcoming/",
+      "source_name": "IFES Election Guide",
+      "last_seen": "2027-01-01",
+      "raw": {
+        "date_marker": "t"
+      }
+    },
+    {
+      "id": "ifes-2027-39",
+      "country": "Kenya",
+      "title": "Senate election",
+      "date": "2027-08-10",
+      "status": "Declared",
+      "source_url": "https://www.electionguide.org/elections/type/upcoming/",
+      "source_name": "IFES Election Guide",
+      "last_seen": "2027-01-01",
+      "raw": {
+        "date_marker": "d"
+      }
+    },
+    {
+      "id": "ifes-2027-40",
+      "country": "Kenya",
+      "title": "National Assembly election",
+      "date": "2027-08-10",
+      "status": "Declared",
+      "source_url": "https://www.electionguide.org/elections/type/upcoming/",
+      "source_name": "IFES Election Guide",
+      "last_seen": "2027-01-01",
+      "raw": {
+        "date_marker": "d"
+      }
+    },
+    {
+      "id": "ifes-2027-41",
+      "country": "Kenya",
+      "title": "Presidential election",
+      "date": "2027-08-10",
+      "status": "Declared",
+      "source_url": "https://www.electionguide.org/elections/type/upcoming/",
+      "source_name": "IFES Election Guide",
+      "last_seen": "2027-01-01",
+      "raw": {
+        "date_marker": "d"
+      }
+    },
+    {
+      "id": "ifes-2027-42",
+      "country": "Angola",
+      "title": "National Assembly election",
+      "date": "2027-08-31",
+      "status": "Tentative",
+      "source_url": "https://www.electionguide.org/elections/type/upcoming/",
+      "source_name": "IFES Election Guide",
+      "last_seen": "2027-01-01",
+      "raw": {
+        "date_marker": "t"
+      }
+    },
+    {
+      "id": "ifes-2027-43",
+      "country": "Madagascar",
+      "title": "Presidential election",
+      "date": "2027-09-30",
+      "status": "Tentative",
+      "source_url": "https://www.electionguide.org/elections/type/upcoming/",
+      "source_name": "IFES Election Guide",
+      "last_seen": "2027-01-01",
+      "raw": {
+        "date_marker": "t"
+      }
+    },
+    {
+      "id": "ifes-2027-44",
+      "country": "Slovakia",
+      "title": "National Council election",
+      "date": "2027-09-30",
+      "status": "Tentative",
+      "source_url": "https://www.electionguide.org/elections/type/upcoming/",
+      "source_name": "IFES Election Guide",
+      "last_seen": "2027-01-01",
+      "raw": {
+        "date_marker": "t"
+      }
+    },
+    {
+      "id": "ifes-2027-45",
+      "country": "Switzerland",
+      "title": "Council of States election",
+      "date": "2027-10-24",
+      "status": "Tentative",
+      "source_url": "https://www.electionguide.org/elections/type/upcoming/",
+      "source_name": "IFES Election Guide",
+      "last_seen": "2027-01-01",
+      "raw": {
+        "date_marker": "t"
+      }
+    },
+    {
+      "id": "ifes-2027-46",
+      "country": "Argentina",
+      "title": "Presidential election",
+      "date": "2027-10-24",
+      "status": "Tentative",
+      "source_url": "https://www.electionguide.org/elections/type/upcoming/",
+      "source_name": "IFES Election Guide",
+      "last_seen": "2027-01-01",
+      "raw": {
+        "date_marker": "t"
+      }
+    }
+  ]
 }
