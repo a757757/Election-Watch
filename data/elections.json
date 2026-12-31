@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T22:51:32.611183+00:00",
+  "updated_at": "2026-12-31T22:57:46.017267+00:00",
   "source": "Global Election Index",
   "source_url": "https://electionindex.org/",
   "license": "CC BY 4.0",
@@ -14,7 +14,7 @@
       "status": "final-expected",
       "source_url": "https://electionindex.org/election/palestine-legislative-2026",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.610782+00:00",
+      "last_seen": "2026-12-31T22:57:46.016875+00:00",
       "raw": {
         "id": "palestine-legislative-2026",
         "country": "PS",
@@ -378,7 +378,7 @@
       "status": "final-expected",
       "source_url": "https://electionindex.org/election/taiwan-referendum-2026",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.610798+00:00",
+      "last_seen": "2026-12-31T22:57:46.016899+00:00",
       "raw": {
         "id": "taiwan-referendum-2026",
         "country": "TW",
@@ -696,7 +696,7 @@
       "status": "finalising",
       "source_url": "https://electionindex.org/election/spain-general-2026",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.610803+00:00",
+      "last_seen": "2026-12-31T22:57:46.016904+00:00",
       "raw": {
         "id": "spain-general-2026",
         "country": "ES",
@@ -1373,7 +1373,7 @@
       "status": "counting",
       "source_url": "https://electionindex.org/election/switzerland-referendum-2026-11",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.610808+00:00",
+      "last_seen": "2026-12-31T22:57:46.016911+00:00",
       "raw": {
         "id": "switzerland-referendum-2026-11",
         "country": "CH",
@@ -2288,7 +2288,7 @@
       "status": "final-expected",
       "source_url": "https://electionindex.org/election/gambia-presidential-2026",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.610812+00:00",
+      "last_seen": "2026-12-31T22:57:46.016914+00:00",
       "raw": {
         "id": "gambia-presidential-2026",
         "country": "GM",
@@ -2660,7 +2660,7 @@
       "status": "final-expected",
       "source_url": "https://electionindex.org/election/us-midterms-2026-la-r2",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.610815+00:00",
+      "last_seen": "2026-12-31T22:57:46.016917+00:00",
       "raw": {
         "id": "us-midterms-2026-la-r2",
         "country": "US",
@@ -3235,7 +3235,7 @@
       "status": "finalising",
       "source_url": "https://electionindex.org/election/serbia-presidential-2026",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.610818+00:00",
+      "last_seen": "2026-12-31T22:57:46.016920+00:00",
       "raw": {
         "id": "serbia-presidential-2026",
         "country": "RS",
@@ -3567,7 +3567,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/nigeria-general-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.610821+00:00",
+      "last_seen": "2026-12-31T22:57:46.016923+00:00",
       "raw": {
         "id": "nigeria-general-2027",
         "country": "NG",
@@ -4230,7 +4230,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/nigeria-presidential-2027-r2",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.610824+00:00",
+      "last_seen": "2026-12-31T22:57:46.016926+00:00",
       "raw": {
         "id": "nigeria-presidential-2027-r2",
         "country": "NG",
@@ -4513,7 +4513,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/serbia-presidential-2026-r2",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.610827+00:00",
+      "last_seen": "2026-12-31T22:57:46.016929+00:00",
       "raw": {
         "id": "serbia-presidential-2026-r2",
         "country": "RS",
@@ -4800,7 +4800,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/kyrgyzstan-presidential-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.610830+00:00",
+      "last_seen": "2026-12-31T22:57:46.016931+00:00",
       "raw": {
         "id": "kyrgyzstan-presidential-2027",
         "country": "KG",
@@ -5104,7 +5104,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/fiji-general-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.610832+00:00",
+      "last_seen": "2026-12-31T22:57:46.016934+00:00",
       "raw": {
         "id": "fiji-general-2027",
         "country": "FJ",
@@ -5424,7 +5424,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/south-sudan-general-2026",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.610835+00:00",
+      "last_seen": "2026-12-31T22:57:46.016937+00:00",
       "raw": {
         "id": "south-sudan-general-2026",
         "country": "SS",
@@ -5969,7 +5969,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/mongolia-presidential-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.610838+00:00",
+      "last_seen": "2026-12-31T22:57:46.016940+00:00",
       "raw": {
         "id": "mongolia-presidential-2027",
         "country": "MN",
@@ -6219,7 +6219,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/el-salvador-general-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.610840+00:00",
+      "last_seen": "2026-12-31T22:57:46.016943+00:00",
       "raw": {
         "id": "el-salvador-general-2027",
         "country": "SV",
@@ -6936,7 +6936,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/micronesia-legislative-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.610843+00:00",
+      "last_seen": "2026-12-31T22:57:46.016945+00:00",
       "raw": {
         "id": "micronesia-legislative-2027",
         "country": "FM",
@@ -7250,7 +7250,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/estonia-legislative-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.610846+00:00",
+      "last_seen": "2026-12-31T22:57:46.016948+00:00",
       "raw": {
         "id": "estonia-legislative-2027",
         "country": "EE",
@@ -7588,7 +7588,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/kyrgyzstan-presidential-2027-r2",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.610848+00:00",
+      "last_seen": "2026-12-31T22:57:46.016951+00:00",
       "raw": {
         "id": "kyrgyzstan-presidential-2027-r2",
         "country": "KG",
@@ -7875,7 +7875,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/mongolia-presidential-2027-r2",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.610851+00:00",
+      "last_seen": "2026-12-31T22:57:46.016954+00:00",
       "raw": {
         "id": "mongolia-presidential-2027-r2",
         "country": "MN",
@@ -8108,7 +8108,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/netherlands-drenthe-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.610854+00:00",
+      "last_seen": "2026-12-31T22:57:46.016956+00:00",
       "raw": {
         "id": "netherlands-drenthe-2027",
         "country": "NL",
@@ -8483,7 +8483,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/netherlands-flevoland-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.610856+00:00",
+      "last_seen": "2026-12-31T22:57:46.016959+00:00",
       "raw": {
         "id": "netherlands-flevoland-2027",
         "country": "NL",
@@ -8858,7 +8858,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/netherlands-friesland-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.610859+00:00",
+      "last_seen": "2026-12-31T22:57:46.016962+00:00",
       "raw": {
         "id": "netherlands-friesland-2027",
         "country": "NL",
@@ -9233,7 +9233,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/netherlands-gelderland-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.610863+00:00",
+      "last_seen": "2026-12-31T22:57:46.016967+00:00",
       "raw": {
         "id": "netherlands-gelderland-2027",
         "country": "NL",
@@ -9608,7 +9608,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/netherlands-groningen-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.610866+00:00",
+      "last_seen": "2026-12-31T22:57:46.016969+00:00",
       "raw": {
         "id": "netherlands-groningen-2027",
         "country": "NL",
@@ -9983,7 +9983,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/netherlands-limburg-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.610869+00:00",
+      "last_seen": "2026-12-31T22:57:46.016972+00:00",
       "raw": {
         "id": "netherlands-limburg-2027",
         "country": "NL",
@@ -10358,7 +10358,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/netherlands-north-brabant-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.610871+00:00",
+      "last_seen": "2026-12-31T22:57:46.016975+00:00",
       "raw": {
         "id": "netherlands-north-brabant-2027",
         "country": "NL",
@@ -10733,7 +10733,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/netherlands-north-holland-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.610874+00:00",
+      "last_seen": "2026-12-31T22:57:46.016978+00:00",
       "raw": {
         "id": "netherlands-north-holland-2027",
         "country": "NL",
@@ -11108,7 +11108,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/netherlands-overijssel-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.610877+00:00",
+      "last_seen": "2026-12-31T22:57:46.016981+00:00",
       "raw": {
         "id": "netherlands-overijssel-2027",
         "country": "NL",
@@ -11483,7 +11483,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/netherlands-south-holland-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.610879+00:00",
+      "last_seen": "2026-12-31T22:57:46.016983+00:00",
       "raw": {
         "id": "netherlands-south-holland-2027",
         "country": "NL",
@@ -11858,7 +11858,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/netherlands-utrecht-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.610882+00:00",
+      "last_seen": "2026-12-31T22:57:46.016986+00:00",
       "raw": {
         "id": "netherlands-utrecht-2027",
         "country": "NL",
@@ -12233,7 +12233,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/netherlands-zeeland-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.610885+00:00",
+      "last_seen": "2026-12-31T22:57:46.016988+00:00",
       "raw": {
         "id": "netherlands-zeeland-2027",
         "country": "NL",
@@ -12608,7 +12608,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/gambia-legislative-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.610888+00:00",
+      "last_seen": "2026-12-31T22:57:46.016991+00:00",
       "raw": {
         "id": "gambia-legislative-2027",
         "country": "GM",
@@ -12857,7 +12857,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/south-sudan-presidential-2027-r2",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.610890+00:00",
+      "last_seen": "2026-12-31T22:57:46.016994+00:00",
       "raw": {
         "id": "south-sudan-presidential-2027-r2",
         "country": "SS",
@@ -13155,7 +13155,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/cameroon-legislative-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.610893+00:00",
+      "last_seen": "2026-12-31T22:57:46.016997+00:00",
       "raw": {
         "id": "cameroon-legislative-2027",
         "country": "CM",
@@ -13469,7 +13469,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/finland-parliamentary-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.610896+00:00",
+      "last_seen": "2026-12-31T22:57:46.016999+00:00",
       "raw": {
         "id": "finland-parliamentary-2027",
         "country": "FI",
@@ -13745,7 +13745,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/france-presidential-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.610899+00:00",
+      "last_seen": "2026-12-31T22:57:46.017002+00:00",
       "raw": {
         "id": "france-presidential-2027",
         "country": "FR",
@@ -14098,7 +14098,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/germany-saarland-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.610903+00:00",
+      "last_seen": "2026-12-31T22:57:46.017005+00:00",
       "raw": {
         "id": "germany-saarland-2027",
         "country": "DE",
@@ -14481,7 +14481,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/germany-schleswig-holstein-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.610906+00:00",
+      "last_seen": "2026-12-31T22:57:46.017008+00:00",
       "raw": {
         "id": "germany-schleswig-holstein-2027",
         "country": "DE",
@@ -14885,7 +14885,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/germany-north-rhine-westphalia-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.610910+00:00",
+      "last_seen": "2026-12-31T22:57:46.017014+00:00",
       "raw": {
         "id": "germany-north-rhine-westphalia-2027",
         "country": "DE",
@@ -15303,7 +15303,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/france-presidential-2027-r2",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.610912+00:00",
+      "last_seen": "2026-12-31T22:57:46.017017+00:00",
       "raw": {
         "id": "france-presidential-2027-r2",
         "country": "FR",
@@ -15622,7 +15622,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/burundi-presidential-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.610915+00:00",
+      "last_seen": "2026-12-31T22:57:46.017019+00:00",
       "raw": {
         "id": "burundi-presidential-2027",
         "country": "BI",
@@ -15871,7 +15871,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/spain-asturias-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.610918+00:00",
+      "last_seen": "2026-12-31T22:57:46.017022+00:00",
       "raw": {
         "id": "spain-asturias-2027",
         "country": "ES",
@@ -16241,7 +16241,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/spain-balearic-islands-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.610922+00:00",
+      "last_seen": "2026-12-31T22:57:46.017027+00:00",
       "raw": {
         "id": "spain-balearic-islands-2027",
         "country": "ES",
@@ -16608,7 +16608,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/spain-canary-islands-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.610924+00:00",
+      "last_seen": "2026-12-31T22:57:46.017030+00:00",
       "raw": {
         "id": "spain-canary-islands-2027",
         "country": "ES",
@@ -16958,7 +16958,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/spain-cantabria-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.610927+00:00",
+      "last_seen": "2026-12-31T22:57:46.017032+00:00",
       "raw": {
         "id": "spain-cantabria-2027",
         "country": "ES",
@@ -17292,7 +17292,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/spain-castilla-la-mancha-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.610930+00:00",
+      "last_seen": "2026-12-31T22:57:46.017035+00:00",
       "raw": {
         "id": "spain-castilla-la-mancha-2027",
         "country": "ES",
@@ -17642,7 +17642,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/spain-ceuta-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.610932+00:00",
+      "last_seen": "2026-12-31T22:57:46.017038+00:00",
       "raw": {
         "id": "spain-ceuta-2027",
         "country": "ES",
@@ -17949,7 +17949,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/spain-la-rioja-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.610935+00:00",
+      "last_seen": "2026-12-31T22:57:46.017041+00:00",
       "raw": {
         "id": "spain-la-rioja-2027",
         "country": "ES",
@@ -18266,7 +18266,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/spain-madrid-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.610937+00:00",
+      "last_seen": "2026-12-31T22:57:46.017044+00:00",
       "raw": {
         "id": "spain-madrid-2027",
         "country": "ES",
@@ -18667,7 +18667,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/spain-melilla-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.610940+00:00",
+      "last_seen": "2026-12-31T22:57:46.017046+00:00",
       "raw": {
         "id": "spain-melilla-2027",
         "country": "ES",
@@ -18974,7 +18974,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/spain-murcia-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.610943+00:00",
+      "last_seen": "2026-12-31T22:57:46.017049+00:00",
       "raw": {
         "id": "spain-murcia-2027",
         "country": "ES",
@@ -19308,7 +19308,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/spain-navarre-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.610946+00:00",
+      "last_seen": "2026-12-31T22:57:46.017052+00:00",
       "raw": {
         "id": "spain-navarre-2027",
         "country": "ES",
@@ -19617,7 +19617,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/spain-valencia-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.610948+00:00",
+      "last_seen": "2026-12-31T22:57:46.017055+00:00",
       "raw": {
         "id": "spain-valencia-2027",
         "country": "ES",
@@ -19985,7 +19985,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/andorra-legislative-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.610951+00:00",
+      "last_seen": "2026-12-31T22:57:46.017058+00:00",
       "raw": {
         "id": "andorra-legislative-2027",
         "country": "AD",
@@ -20236,7 +20236,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/germany-bremen-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.610954+00:00",
+      "last_seen": "2026-12-31T22:57:46.017060+00:00",
       "raw": {
         "id": "germany-bremen-2027",
         "country": "DE",
@@ -20648,7 +20648,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/burundi-presidential-2027-r2",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.610956+00:00",
+      "last_seen": "2026-12-31T22:57:46.017063+00:00",
       "raw": {
         "id": "burundi-presidential-2027-r2",
         "country": "BI",
@@ -20880,7 +20880,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/mexico-legislative-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.610959+00:00",
+      "last_seen": "2026-12-31T22:57:46.017066+00:00",
       "raw": {
         "id": "mexico-legislative-2027",
         "country": "MX",
@@ -21217,7 +21217,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/papua-new-guinea-general-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.610962+00:00",
+      "last_seen": "2026-12-31T22:57:46.017069+00:00",
       "raw": {
         "id": "papua-new-guinea-general-2027",
         "country": "PG",
@@ -21457,7 +21457,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/guatemala-general-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.610965+00:00",
+      "last_seen": "2026-12-31T22:57:46.017072+00:00",
       "raw": {
         "id": "guatemala-general-2027",
         "country": "GT",
@@ -21999,7 +21999,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/montenegro-legislative-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.610967+00:00",
+      "last_seen": "2026-12-31T22:57:46.017074+00:00",
       "raw": {
         "id": "montenegro-legislative-2027",
         "country": "ME",
@@ -22289,7 +22289,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/republic-of-the-congo-legislative-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.610970+00:00",
+      "last_seen": "2026-12-31T22:57:46.017077+00:00",
       "raw": {
         "id": "republic-of-the-congo-legislative-2027",
         "country": "CG",
@@ -22544,7 +22544,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/haiti-general-2026",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.610974+00:00",
+      "last_seen": "2026-12-31T22:57:46.017081+00:00",
       "raw": {
         "id": "haiti-general-2026",
         "country": "HT",
@@ -23118,7 +23118,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/greece-legislative-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.610976+00:00",
+      "last_seen": "2026-12-31T22:57:46.017084+00:00",
       "raw": {
         "id": "greece-legislative-2027",
         "country": "GR",
@@ -23443,7 +23443,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/republic-of-the-congo-legislative-2027-r2",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.610979+00:00",
+      "last_seen": "2026-12-31T22:57:46.017087+00:00",
       "raw": {
         "id": "republic-of-the-congo-legislative-2027-r2",
         "country": "CG",
@@ -23715,7 +23715,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/argentina-primaries-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.610982+00:00",
+      "last_seen": "2026-12-31T22:57:46.017090+00:00",
       "raw": {
         "id": "argentina-primaries-2027",
         "country": "AR",
@@ -24251,7 +24251,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/kenya-general-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.610985+00:00",
+      "last_seen": "2026-12-31T22:57:46.017093+00:00",
       "raw": {
         "id": "kenya-general-2027",
         "country": "KE",
@@ -24919,7 +24919,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/guatemala-general-2027-r2",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.610988+00:00",
+      "last_seen": "2026-12-31T22:57:46.017096+00:00",
       "raw": {
         "id": "guatemala-general-2027-r2",
         "country": "GT",
@@ -25151,7 +25151,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/angola-general-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.610990+00:00",
+      "last_seen": "2026-12-31T22:57:46.017099+00:00",
       "raw": {
         "id": "angola-general-2027",
         "country": "AO",
@@ -25416,7 +25416,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/kenya-presidential-2027-r2",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.610994+00:00",
+      "last_seen": "2026-12-31T22:57:46.017101+00:00",
       "raw": {
         "id": "kenya-presidential-2027-r2",
         "country": "KE",
@@ -25694,7 +25694,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/slovakia-legislative-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.610997+00:00",
+      "last_seen": "2026-12-31T22:57:46.017104+00:00",
       "raw": {
         "id": "slovakia-legislative-2027",
         "country": "SK",
@@ -25946,7 +25946,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/austria-upper-austria-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.610999+00:00",
+      "last_seen": "2026-12-31T22:57:46.017108+00:00",
       "raw": {
         "id": "austria-upper-austria-2027",
         "country": "AT",
@@ -26246,7 +26246,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/germany-lower-saxony-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.611002+00:00",
+      "last_seen": "2026-12-31T22:57:46.017111+00:00",
       "raw": {
         "id": "germany-lower-saxony-2027",
         "country": "DE",
@@ -26579,7 +26579,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/italy-sicily-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.611005+00:00",
+      "last_seen": "2026-12-31T22:57:46.017114+00:00",
       "raw": {
         "id": "italy-sicily-2027",
         "country": "IT",
@@ -27116,7 +27116,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/haiti-general-2026-r2",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.611007+00:00",
+      "last_seen": "2026-12-31T22:57:46.017117+00:00",
       "raw": {
         "id": "haiti-general-2026-r2",
         "country": "HT",
@@ -27690,7 +27690,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/finland-aland-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.611010+00:00",
+      "last_seen": "2026-12-31T22:57:46.017120+00:00",
       "raw": {
         "id": "finland-aland-2027",
         "country": "FI",
@@ -28000,7 +28000,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/argentina-general-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.611013+00:00",
+      "last_seen": "2026-12-31T22:57:46.017122+00:00",
       "raw": {
         "id": "argentina-general-2027",
         "country": "AR",
@@ -28619,7 +28619,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/switzerland-general-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.611016+00:00",
+      "last_seen": "2026-12-31T22:57:46.017125+00:00",
       "raw": {
         "id": "switzerland-general-2027",
         "country": "CH",
@@ -29230,7 +29230,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/nicaragua-general-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.611018+00:00",
+      "last_seen": "2026-12-31T22:57:46.017128+00:00",
       "raw": {
         "id": "nicaragua-general-2027",
         "country": "NI",
@@ -29712,7 +29712,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/poland-legislative-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.611021+00:00",
+      "last_seen": "2026-12-31T22:57:46.017131+00:00",
       "raw": {
         "id": "poland-legislative-2027",
         "country": "PL",
@@ -30213,7 +30213,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/slovenia-presidential-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.611024+00:00",
+      "last_seen": "2026-12-31T22:57:46.017134+00:00",
       "raw": {
         "id": "slovenia-presidential-2027",
         "country": "SI",
@@ -30473,7 +30473,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/argentina-general-2027-r2",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.611026+00:00",
+      "last_seen": "2026-12-31T22:57:46.017137+00:00",
       "raw": {
         "id": "argentina-general-2027-r2",
         "country": "AR",
@@ -30717,7 +30717,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/austria-tyrol-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.611030+00:00",
+      "last_seen": "2026-12-31T22:57:46.017141+00:00",
       "raw": {
         "id": "austria-tyrol-2027",
         "country": "AT",
@@ -31051,7 +31051,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/slovenia-presidential-2027-r2",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.611033+00:00",
+      "last_seen": "2026-12-31T22:57:46.017144+00:00",
       "raw": {
         "id": "slovenia-presidential-2027-r2",
         "country": "SI",
@@ -31294,7 +31294,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/italy-legislative-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.611056+00:00",
+      "last_seen": "2026-12-31T22:57:46.017147+00:00",
       "raw": {
         "id": "italy-legislative-2027",
         "country": "IT",
@@ -31832,7 +31832,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/czech-republic-presidential-2028",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.611062+00:00",
+      "last_seen": "2026-12-31T22:57:46.017150+00:00",
       "raw": {
         "id": "czech-republic-presidential-2028",
         "country": "CZ",
@@ -32114,7 +32114,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/taiwan-general-2028",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.611066+00:00",
+      "last_seen": "2026-12-31T22:57:46.017153+00:00",
       "raw": {
         "id": "taiwan-general-2028",
         "country": "TW",
@@ -32602,7 +32602,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/czech-republic-presidential-2028-r2",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.611071+00:00",
+      "last_seen": "2026-12-31T22:57:46.017155+00:00",
       "raw": {
         "id": "czech-republic-presidential-2028-r2",
         "country": "CZ",
@@ -32867,7 +32867,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/malaysia-general-2028",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.611075+00:00",
+      "last_seen": "2026-12-31T22:57:46.017158+00:00",
       "raw": {
         "id": "malaysia-general-2028",
         "country": "MY",
@@ -33124,7 +33124,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/cyprus-presidential-2028",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.611079+00:00",
+      "last_seen": "2026-12-31T22:57:46.017161+00:00",
       "raw": {
         "id": "cyprus-presidential-2028",
         "country": "CY",
@@ -33373,7 +33373,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/cyprus-presidential-2028-r2",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.611083+00:00",
+      "last_seen": "2026-12-31T22:57:46.017166+00:00",
       "raw": {
         "id": "cyprus-presidential-2028-r2",
         "country": "CY",
@@ -33605,7 +33605,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/tunisia-legislative-2028",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.611086+00:00",
+      "last_seen": "2026-12-31T22:57:46.017168+00:00",
       "raw": {
         "id": "tunisia-legislative-2028",
         "country": "TN",
@@ -33855,7 +33855,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/iran-legislative-2028",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.611088+00:00",
+      "last_seen": "2026-12-31T22:57:46.017171+00:00",
       "raw": {
         "id": "iran-legislative-2028",
         "country": "IR",
@@ -34124,7 +34124,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/south-korea-legislative-2028",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.611091+00:00",
+      "last_seen": "2026-12-31T22:57:46.017174+00:00",
       "raw": {
         "id": "south-korea-legislative-2028",
         "country": "KR",
@@ -34377,7 +34377,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/turkey-general-2028",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.611094+00:00",
+      "last_seen": "2026-12-31T22:57:46.017177+00:00",
       "raw": {
         "id": "turkey-general-2028",
         "country": "TR",
@@ -34825,7 +34825,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/philippines-general-2028",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.611097+00:00",
+      "last_seen": "2026-12-31T22:57:46.017179+00:00",
       "raw": {
         "id": "philippines-general-2028",
         "country": "PH",
@@ -35958,7 +35958,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/paraguay-general-2028",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.611099+00:00",
+      "last_seen": "2026-12-31T22:57:46.017182+00:00",
       "raw": {
         "id": "paraguay-general-2028",
         "country": "PY",
@@ -36627,7 +36627,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/australia-legislative-2028",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.611102+00:00",
+      "last_seen": "2026-12-31T22:57:46.017185+00:00",
       "raw": {
         "id": "australia-legislative-2028",
         "country": "AU",
@@ -37199,7 +37199,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/dominican-republic-general-2028",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.611105+00:00",
+      "last_seen": "2026-12-31T22:57:46.017188+00:00",
       "raw": {
         "id": "dominican-republic-general-2028",
         "country": "DO",
@@ -38046,7 +38046,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/turkey-presidential-2028-r2",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.611107+00:00",
+      "last_seen": "2026-12-31T22:57:46.017191+00:00",
       "raw": {
         "id": "turkey-presidential-2028-r2",
         "country": "TR",
@@ -38300,7 +38300,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/north-macedonia-legislative-2028",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.611110+00:00",
+      "last_seen": "2026-12-31T22:57:46.017194+00:00",
       "raw": {
         "id": "north-macedonia-legislative-2028",
         "country": "MK",
@@ -38558,7 +38558,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/iran-presidential-2028",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.611116+00:00",
+      "last_seen": "2026-12-31T22:57:46.017198+00:00",
       "raw": {
         "id": "iran-presidential-2028",
         "country": "IR",
@@ -38836,7 +38836,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/iran-presidential-2028-r2",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.611120+00:00",
+      "last_seen": "2026-12-31T22:57:46.017201+00:00",
       "raw": {
         "id": "iran-presidential-2028-r2",
         "country": "IR",
@@ -39114,7 +39114,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/dominican-republic-general-2028-r2",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.611123+00:00",
+      "last_seen": "2026-12-31T22:57:46.017206+00:00",
       "raw": {
         "id": "dominican-republic-general-2028-r2",
         "country": "DO",
@@ -39386,7 +39386,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/croatia-legislative-2028",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.611125+00:00",
+      "last_seen": "2026-12-31T22:57:46.017208+00:00",
       "raw": {
         "id": "croatia-legislative-2028",
         "country": "HR",
@@ -39664,7 +39664,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/japan-legislative-2028",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.611128+00:00",
+      "last_seen": "2026-12-31T22:57:46.017211+00:00",
       "raw": {
         "id": "japan-legislative-2028",
         "country": "JP",
@@ -39903,7 +39903,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/austria-presidential-2028",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.611131+00:00",
+      "last_seen": "2026-12-31T22:57:46.017214+00:00",
       "raw": {
         "id": "austria-presidential-2028",
         "country": "AT",
@@ -40162,7 +40162,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/lithuania-legislative-2028",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.611133+00:00",
+      "last_seen": "2026-12-31T22:57:46.017217+00:00",
       "raw": {
         "id": "lithuania-legislative-2028",
         "country": "LT",
@@ -40423,7 +40423,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/luxembourg-legislative-2028",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.611136+00:00",
+      "last_seen": "2026-12-31T22:57:46.017220+00:00",
       "raw": {
         "id": "luxembourg-legislative-2028",
         "country": "LU",
@@ -40702,7 +40702,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/sierra-leone-general-2028",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.611139+00:00",
+      "last_seen": "2026-12-31T22:57:46.017222+00:00",
       "raw": {
         "id": "sierra-leone-general-2028",
         "country": "SL",
@@ -41191,7 +41191,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/maldives-presidential-2028",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.611141+00:00",
+      "last_seen": "2026-12-31T22:57:46.017225+00:00",
       "raw": {
         "id": "maldives-presidential-2028",
         "country": "MV",
@@ -41462,7 +41462,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/lithuania-legislative-2028-r2",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.611144+00:00",
+      "last_seen": "2026-12-31T22:57:46.017228+00:00",
       "raw": {
         "id": "lithuania-legislative-2028-r2",
         "country": "LT",
@@ -41694,7 +41694,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/georgia-legislative-2028",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.611147+00:00",
+      "last_seen": "2026-12-31T22:57:46.017231+00:00",
       "raw": {
         "id": "georgia-legislative-2028",
         "country": "GE",
@@ -41948,7 +41948,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/sierra-leone-general-2028-r2",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.611150+00:00",
+      "last_seen": "2026-12-31T22:57:46.017234+00:00",
       "raw": {
         "id": "sierra-leone-general-2028-r2",
         "country": "SL",
@@ -42219,7 +42219,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/austria-presidential-2028-r2",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.611152+00:00",
+      "last_seen": "2026-12-31T22:57:46.017236+00:00",
       "raw": {
         "id": "austria-presidential-2028-r2",
         "country": "AT",
@@ -42478,7 +42478,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/maldives-presidential-2028-r2",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.611155+00:00",
+      "last_seen": "2026-12-31T22:57:46.017239+00:00",
       "raw": {
         "id": "maldives-presidential-2028-r2",
         "country": "MV",
@@ -42749,7 +42749,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/guinea-bissau-general-2026",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.611158+00:00",
+      "last_seen": "2026-12-31T22:57:46.017241+00:00",
       "raw": {
         "id": "guinea-bissau-general-2026",
         "country": "GW",
@@ -43229,7 +43229,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/ghana-general-2028",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.611161+00:00",
+      "last_seen": "2026-12-31T22:57:46.017244+00:00",
       "raw": {
         "id": "ghana-general-2028",
         "country": "GH",
@@ -43755,7 +43755,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/democratic-republic-of-the-congo-general-2028",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.611163+00:00",
+      "last_seen": "2026-12-31T22:57:46.017247+00:00",
       "raw": {
         "id": "democratic-republic-of-the-congo-general-2028",
         "country": "CD",
@@ -44203,7 +44203,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/guinea-bissau-general-2026-r2",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.611166+00:00",
+      "last_seen": "2026-12-31T22:57:46.017249+00:00",
       "raw": {
         "id": "guinea-bissau-general-2026-r2",
         "country": "GW",
@@ -44487,7 +44487,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/ghana-presidential-2028-r2",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.611169+00:00",
+      "last_seen": "2026-12-31T22:57:46.017252+00:00",
       "raw": {
         "id": "ghana-presidential-2028-r2",
         "country": "GH",
@@ -44742,7 +44742,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/moldova-presidential-2029",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.611172+00:00",
+      "last_seen": "2026-12-31T22:57:46.017257+00:00",
       "raw": {
         "id": "moldova-presidential-2029",
         "country": "MD",
@@ -45059,7 +45059,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/moldova-presidential-2029-r2",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.611175+00:00",
+      "last_seen": "2026-12-31T22:57:46.017260+00:00",
       "raw": {
         "id": "moldova-presidential-2029-r2",
         "country": "MD",
@@ -45359,7 +45359,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/senegal-presidential-2029",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.611178+00:00",
+      "last_seen": "2026-12-31T22:57:46.017263+00:00",
       "raw": {
         "id": "senegal-presidential-2029",
         "country": "SN",
@@ -45643,7 +45643,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/ecuador-general-2029",
       "source_name": "Global Election Index",
-      "last_seen": "2026-12-31T22:51:32.611181+00:00",
+      "last_seen": "2026-12-31T22:57:46.017265+00:00",
       "raw": {
         "id": "ecuador-general-2029",
         "country": "EC",
