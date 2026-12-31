@@ -1,6 +1,997 @@
 {
   "updated_at": null,
-  "editorial_standard": "Curated records only. Every position must link to a primary statement, manifesto, parliamentary vote, official policy or credible original reporting.",
-  "fact_types": ["public_statement", "manifesto_promise", "parliamentary_vote", "enacted_policy", "measured_outcome"],
-  "positions": []
+  "source": "Manifesto Project Main Dataset",
+  "source_url": "https://manifesto-project.wzb.eu/datasets",
+  "dataset_version": "MPDS2026a",
+  "coverage_note": "Waiting for the Manifesto Project API key. Manifesto dataset is a coded party-platform dataset, not an all-country database of leaders' personal opinions.",
+  "methodology": "Manifesto Project codes manifesto quasi-sentences into policy categories. Percentages indicate topic emphasis only.",
+  "manifesto_emphasis": [],
+  "curated_positions": [],
+  "country_coverage": [
+    {
+      "country": "Afghanistan",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Albania",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Algeria",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Andorra",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Angola",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Antigua and Barbuda",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Argentina",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Armenia",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Australia",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Austria",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Azerbaijan",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Bahamas",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Bahrain",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Bangladesh",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Barbados",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Belarus",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Belgium",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Belize",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Benin",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Bhutan",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Bolivia",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Bosnia and Herzegovina",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Botswana",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Brazil",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Brunei",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Bulgaria",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Burkina Faso",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Burundi",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Cabo Verde",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Cambodia",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Cameroon",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Canada",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Central African Republic",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Chad",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Chile",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "China",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Colombia",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Comoros",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Congo",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Costa Rica",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Côte d’Ivoire",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Croatia",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Cuba",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Cyprus",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Czechia",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Democratic Republic of the Congo",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Denmark",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Djibouti",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Dominica",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Dominican Republic",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Ecuador",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Egypt",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "El Salvador",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Equatorial Guinea",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Eritrea",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Estonia",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Eswatini",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Ethiopia",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Fiji",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Finland",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "France",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Gabon",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Gambia",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Georgia",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Germany",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Ghana",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Greece",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Grenada",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Guatemala",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Guinea",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Guinea-Bissau",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Guyana",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Haiti",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Honduras",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Hungary",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Iceland",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "India",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Indonesia",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Iran",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Iraq",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Ireland",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Israel",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Italy",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Jamaica",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Japan",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Jordan",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Kazakhstan",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Kenya",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Kiribati",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Kosovo",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Kuwait",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Kyrgyzstan",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Laos",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Latvia",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Lebanon",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Lesotho",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Liberia",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Libya",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Liechtenstein",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Lithuania",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Luxembourg",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Madagascar",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Malawi",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Malaysia",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Maldives",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Mali",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Malta",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Marshall Islands",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Mauritania",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Mauritius",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Mexico",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Micronesia",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Moldova",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Monaco",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Mongolia",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Montenegro",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Morocco",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Mozambique",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Myanmar",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Namibia",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Nauru",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Nepal",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Netherlands",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "New Zealand",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Nicaragua",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Niger",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Nigeria",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "North Korea",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "North Macedonia",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Norway",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Oman",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Pakistan",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Palau",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Palestine",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Panama",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Papua New Guinea",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Paraguay",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Peru",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Philippines",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Poland",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Portugal",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Qatar",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Romania",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Russia",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Rwanda",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Saint Kitts and Nevis",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Saint Lucia",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Saint Vincent and the Grenadines",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Samoa",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "San Marino",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Sao Tome and Principe",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Saudi Arabia",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Senegal",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Serbia",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Seychelles",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Sierra Leone",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Singapore",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Slovakia",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Slovenia",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Solomon Islands",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Somalia",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "South Africa",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "South Korea",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "South Sudan",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Spain",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Sri Lanka",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Sudan",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Suriname",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Sweden",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Switzerland",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Syria",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Taiwan",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Tajikistan",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Tanzania",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Thailand",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Timor-Leste",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Togo",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Tonga",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Trinidad and Tobago",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Tunisia",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Türkiye",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Turkmenistan",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Tuvalu",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Uganda",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Ukraine",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "United Arab Emirates",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "United Kingdom",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "United States",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Uruguay",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Uzbekistan",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Vanuatu",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Vatican City",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Venezuela",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Vietnam",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Yemen",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Zambia",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    },
+    {
+      "country": "Zimbabwe",
+      "status": "awaiting_manifesto_api_key",
+      "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
+    }
+  ]
 }
