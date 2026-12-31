@@ -24,13 +24,6 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Refresh public election and polling feeds
-        run: python scripts/refresh_public_data.py
-      - name: Refresh manifesto policy data when API key is configured
-        env:
-          MANIFESTO_API_KEY: ${{ secrets.MANIFESTO_API_KEY }}
-          MANIFESTO_DATASET: MPDS2026a
-        run: python scripts/refresh_policies.py
       - name: Commit refreshed data with safe retry on concurrent updates
         env:
           MANIFESTO_API_KEY: ${{ secrets.MANIFESTO_API_KEY }}
