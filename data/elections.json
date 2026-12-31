@@ -1,0 +1,9 @@
+{
+  "updated_at": null,
+  "source": "Global Election Index",
+  "source_url": "https://electionindex.org/",
+  "license": "CC BY 4.0",
+  "attribution": "Global Election Index (electionindex.org)",
+  "coverage_note": "National elections and referendums in the source dataset; not a guarantee of every local election worldwide.",
+  "events": []
+}
