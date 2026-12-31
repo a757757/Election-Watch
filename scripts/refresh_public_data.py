@@ -115,8 +115,6 @@ def refresh_polls():
         meta = payload.get("pagination", {}) if isinstance(payload, dict) else {}
         if isinstance(meta, dict) and meta.get("last_page") and page >= int(meta["last_page"]):
             break
-        if len(batch) < 20:
-            break
     if not all_rows:
         raise ValueError("No poll records found; previous snapshot preserved")
     polls = []
