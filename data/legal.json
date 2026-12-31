@@ -1,0 +1,6 @@
+{
+  "updated_at": null,
+  "editorial_standard": "No allegation is presented as a finding or conviction. Each record must identify the source body, date, procedural status, subject and source URL.",
+  "statuses": ["allegation", "investigation", "arrest_warrant", "indictment", "pending_proceeding", "official_finding", "final_judgment", "conviction", "dismissed_or_acquitted"],
+  "records": []
+}
