@@ -1,0 +1,20 @@
+{
+  "coverage_policy": {
+    "major_powers": ["United States","Israel","Russia","Ukraine","China","France","Germany","United Kingdom","India","Iran","Turkey","Saudi Arabia","Japan","Brazil"],
+    "major_power_scope": ["head of state","head of government","cabinet and senior ministers","foreign affairs and defence leadership","governing and major opposition party leaders","parliamentary leadership","broad legislature directory where structured public records are available"],
+    "other_country_scope": ["head of state","head of government","key ministers","major party leaders","influential legislators and senior political figures"],
+    "selection_rule": "Prioritise institutional authority, national influence, public visibility and decision-making responsibility. Do not add obscure officeholders merely to inflate counts."
+  },
+  "polling_policy": {
+    "before_election": "Display published polls and transparent averages with pollster, field dates, sample, sponsor, methodology and source URL.",
+    "during_count": "Display official partial results as provisional, with reporting percentage and timestamp.",
+    "after_certification": "Display certified official vote shares and seats.",
+    "probability": "Do not manufacture a win probability. Only publish one when a documented, validated model and adequate polling data support it.",
+    "comparability": "Respect each country's electoral system, including two-round, parliamentary, proportional, ranked-choice and coalition systems."
+  },
+  "editorial_policy": {
+    "israel": "Publicly documented support for Israeli government policy or actions is recorded in Pros & Cons as the site's declared editorial classification, with exact evidence and relevant UN context. It is not proof of criminal responsibility.",
+    "fact_types": ["stated position","manifesto promise","parliamentary vote","enacted policy","measured outcome","official finding","allegation","response"],
+    "legal_statuses_must_remain_distinct": true
+  }
+}
