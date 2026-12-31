@@ -1,0 +1,6 @@
+{
+  "updated_at": null,
+  "editorial_standard": "Curated records only. Every position must link to a primary statement, manifesto, parliamentary vote, official policy or credible original reporting.",
+  "fact_types": ["public_statement", "manifesto_promise", "parliamentary_vote", "enacted_policy", "measured_outcome"],
+  "positions": []
+}
