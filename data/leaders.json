@@ -1,0 +1,6 @@
+{
+  "updated_at": null,
+  "source": "Wikidata Query Service",
+  "methodology": "Initial empty file. Run the weekly-refresh GitHub Action to populate a discovery index; verify entries against official sources.",
+  "leaders": []
+}
