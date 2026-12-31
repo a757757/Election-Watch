@@ -2,31 +2,40 @@
 
 A source-led global political and election information platform.
 
-## Current implementation
-- Responsive dark interface with country directory and six dossier sections: Overview, People, Elections & Polls, Policies, Pros & Cons, and War Crimes & Legal Record.
-- Expanded-coverage policy for major political powers and leadership-focused coverage elsewhere.
-- A weekly GitHub Actions workflow refreshes a structured officeholder index from Wikidata.
-- Adsterra 320×50 banner and native placement supplied by the site owner are installed.
-- Polling methodology distinguishes published polling, provisional election counts and certified results. It does not invent predictions or probabilities.
+## Live data connections
 
-## Important limitations
-The Wikidata feed is an automatically refreshed discovery index, not a complete or authoritative global cabinet/parliament database. Wikidata coverage, qualifiers and country/office mapping can be incomplete. Each profile must be verified against official government, parliamentary and election-authority sources. The workflow only updates the officeholder index; it does not magically discover every election, poll, vote, legal proceeding or policy change worldwide.
+- **Global Election Index**: public REST API for national elections and referendums. Election Watch refreshes the feed every six hours and keeps records for recently passed dates as well as upcoming elections. Data is CC BY 4.0 and attributed to Global Election Index.
+- **ADAFP Pan-African Polls**: public API for published polling records. The connected feed is regional, with voting-intention coverage limited to the countries and polls the provider has published. It is not a global poll feed. Data is CC BY 4.0 and attributed to ADAFP.
+- **Wikidata**: weekly discovery index for heads of state and government only. It is not authoritative and is not a complete cabinet or parliament feed.
 
-A reliable global polling feed is not universally available as a free open API. Polls must be entered or integrated from identifiable pollsters and reputable aggregators with field dates, sample size, sponsor, methodology and source links. A percentage is not a win probability. Election-night results remain provisional until certified.
+## Refresh and limitations
+
+The GitHub Actions workflow is scheduled every six hours. GitHub may delay scheduled jobs, and the site can only update after a workflow successfully fetches the upstream source and commits changed JSON. A scheduled workflow is not a guarantee of instant breaking-news detection. Users should check the source links, particularly when an election date changes or voting is underway.
+
+The election feed is primarily national-level. Local elections and snap elections may be absent or added after announcement. The UI marks past election dates as past and does not treat them as future events; a passed date is not itself a verified result.
+
+The open poll feed currently covers Africa, and actual voting-intention poll coverage is narrower than the election calendar. No polls are fabricated to fill countries with missing data. Poll figures are kept separate from vote counts and certified results. No win probabilities are generated without a documented validated model.
+
+## Policies and political positions
+
+`data/policies.json` is the curated evidence dataset. It is intentionally not auto-filled from party labels or inferred ideology. Each record must include the political actor, topic, date, fact type (public statement, manifesto promise, parliamentary vote, enacted policy or measured outcome), a factual description and source URL. It is currently an empty starter dataset: country-by-country policy research and verification still needs to be populated.
+
+## Legal records
+
+`data/legal.json` is the curated legal-record dataset. It is currently an empty starter dataset. Entries must cite the issuing body and distinguish allegations, investigations, warrants, indictments, pending proceedings, official findings, final judgments and convictions. An empty record set is not evidence that no proceedings exist.
 
 ## Coverage priorities
-Major powers: leaders, cabinet, senior foreign/defence officials, party leaders, parliamentary leadership and broad legislature records where available.
+
+Major powers: leaders, cabinet, senior foreign/defence officials, party leaders, parliamentary leadership and broad legislature records where structured sources are available.
 Other countries: national leaders, key ministers, major party leaders and influential legislators.
 
-## Editorial and evidence rules
+## Editorial standards
+
 - Record what politicians state, promise, vote for and implement as separate fact types.
-- Public support for Israeli government policy/actions is placed in Pros & Cons under the site's declared editorial classification, supported by exact statements/votes and relevant UN context. It is not proof of personal criminal responsibility.
+- Public support for Israeli government policy/actions is placed in Pros & Cons under the site's declared editorial classification, supported by exact statements/votes and relevant UN context. This classification is not proof of personal criminal responsibility.
 - Distinguish direct campaign contributions, independent expenditures, Super PAC spending, endorsements and individual donors.
-- Distinguish convictions, warrants, proceedings, UN findings, allegations and denials.
-- Never invent dates, polling figures, vote shares or legal findings.
+- Never invent election dates, polling figures, vote shares, policy positions or legal findings.
 
-## Data refresh
-GitHub Actions runs every Monday at 05:17 UTC and can also be started manually from the Actions tab. It writes `data/leaders.json` when the Wikidata query succeeds. Enable GitHub Actions for the repository. The site remains static and lightweight.
+## Deployment
 
-## Run locally
-Serve the repository root with a static web server. Deploy on Netlify or GitHub Pages.
+Serve the repository root with a static web server. Deploy on Netlify or GitHub Pages. Enable GitHub Actions in repository settings. The site is static and the browser fetches the latest committed JSON without reusing a stale cached copy.
