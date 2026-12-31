@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Refresh sourced election-calendar and published-poll datasets.
+"""Refresh sourced election-calendar and published-poll datasets.\n\nRuns on push for validation and every six hours thereafter.
 
 Sources:
 - Global Election Index (CC BY 4.0): global national-election calendar.
