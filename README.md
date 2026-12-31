@@ -25,6 +25,16 @@ The importer writes manifesto topic percentages, party, country, election date, 
 
 The site separately supports curated leader/minister statements, manifesto promises, parliamentary votes and enacted policies in `curated_positions`. Those require individual primary-source verification and are not fabricated from manifesto category scores.
 
+## Editorial source policy and curated positions
+
+The site prioritises Al Jazeera reporting for political and international-affairs research. Each published entry must state who made the claim, what was actually said or done, the date, the evidence type, and a direct source link. Where possible, link the primary record as well (official government statement, parliamentary vote, gazette, court document, UN record or election authority).
+
+Do not use partisan lobbying organisations, advocacy campaigns, or explicitly pro-Israel political agencies as the sole authority for a factual claim. Advocacy material is not a substitute for a primary record or independent corroboration. Sources are assessed for traceability and evidential quality, not simply accepted or rejected based on whether their conclusions align with a political viewpoint.
+
+The site’s rule classifies documented public support for Israeli government policy or actions as a **con**. This is a disclosed editorial judgement, not an objective scientific score and not evidence of criminal responsibility. Candidate proposals, government policy, statements, votes and implemented actions must be labelled separately.
+
+Manually researched entries live in `curated_positions` inside `data/policies.json`. The automated Manifesto Project importer preserves those records and must not overwrite them.
+
 ## Legal records
 
 `data/legal.json` remains a curated dataset. Entries must distinguish allegations, investigations, warrants, indictments, pending proceedings, official findings, final judgments and convictions. Empty coverage does not mean no proceedings exist.
