@@ -1,6 +1,67 @@
 {
-  "updated_at": null,
-  "editorial_standard": "No allegation is presented as a finding or conviction. Each record must identify the source body, date, procedural status, subject and source URL.",
-  "statuses": ["allegation", "investigation", "arrest_warrant", "indictment", "pending_proceeding", "official_finding", "final_judgment", "conviction", "dismissed_or_acquitted"],
-  "records": []
+  "updated_at": "2027-01-01",
+  "editorial_standard": "Records identify the responsible institution, date and procedural status. ICC investigations and charges are not convictions; UN commissions and fact-finding reports are not criminal judgments. Allegations, investigations, confirmed charges, arrest warrants, final judgments and convictions are labelled separately.",
+  "statuses": [
+    "allegation",
+    "investigation",
+    "arrest_warrant",
+    "indictment",
+    "pending_proceeding",
+    "official_finding",
+    "final_judgment",
+    "conviction",
+    "dismissed_or_acquitted"
+  ],
+  "records": [
+    {
+      "country": "Democratic Republic of the Congo",
+      "subject": "ICC investigation — situation in the DRC",
+      "case": "Alleged war crimes and crimes against humanity in the context of armed conflict",
+      "status": "Investigation ongoing",
+      "date": "2004-06",
+      "issuing_body": "International Criminal Court — Office of the Prosecutor",
+      "summary": "The DRC government referred the situation to the ICC in March 2004 and the Court opened its investigation in June 2004. The ICC states that its current regional focus includes alleged crimes in North and South Kivu since 1 January 2022. An investigation is not a finding of guilt against any individual.",
+      "source_url": "https://www.icc-cpi.int/drc"
+    },
+    {
+      "country": "Sudan",
+      "subject": "ICC investigation — Darfur situation",
+      "case": "Alleged genocide, war crimes and crimes against humanity in Darfur",
+      "status": "Investigation ongoing; referred by the UN Security Council",
+      "date": "2005-03",
+      "issuing_body": "International Criminal Court / UN Security Council",
+      "summary": "The UN Security Council referred the Darfur situation to the ICC through Resolution 1593 (2005) on 31 March 2005. The ICC opened its investigation in June 2005. The Court's jurisdiction arises from that referral; this entry records the formal investigation, not a finding against Sudan's population or government as a whole.",
+      "source_url": "https://www.icc-cpi.int/darfur"
+    },
+    {
+      "country": "Libya",
+      "subject": "ICC proceedings — Khaled Mohamed Ali El Hishri",
+      "case": "War-crimes and crimes-against-humanity charges",
+      "status": "Charges confirmed; committed to trial",
+      "date": "2026-07-16",
+      "issuing_body": "International Criminal Court — Pre-Trial Chamber I",
+      "summary": "The ICC confirmed all charges of crimes against humanity and war crimes against Khaled Mohamed Ali El Hishri on 16 July 2026 and committed the case to trial. The Court reported that the trial is scheduled to open on 4 May 2027. These are charges against an individual and are not a final conviction.",
+      "source_url": "https://www.icc-cpi.int/cases"
+    },
+    {
+      "country": "Ukraine",
+      "subject": "ICC investigation — situation in Ukraine",
+      "case": "Alleged crimes within the ICC's jurisdiction in the context of the situation in Ukraine",
+      "status": "Investigation ongoing",
+      "date": "2022-03-02",
+      "issuing_body": "International Criminal Court — Office of the Prosecutor",
+      "summary": "The ICC opened its investigation on 2 March 2022 following referrals by 43 States Parties. The Court's published description states that the investigation concerns alleged crimes in the context of the situation in Ukraine since 21 November 2013. The existence of an investigation does not itself establish the guilt of any person.",
+      "source_url": "https://www.icc-cpi.int/ukraine"
+    },
+    {
+      "country": "Afghanistan",
+      "subject": "ICC investigation — situation in Afghanistan",
+      "case": "Alleged crimes against humanity and war crimes",
+      "status": "Investigation ongoing",
+      "date": "2020-03",
+      "issuing_body": "International Criminal Court — Office of the Prosecutor",
+      "summary": "The ICC's Afghanistan situation concerns alleged crimes against humanity and war crimes committed in Afghanistan since 1 May 2003. This is an investigation into alleged conduct by individuals; it is not a finding that all parties or the state as a whole are criminally responsible.",
+      "source_url": "https://www.icc-cpi.int/afghanistan"
+    }
+  ]
 }
