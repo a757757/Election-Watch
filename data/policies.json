@@ -1,12 +1,125 @@
 {
-  "updated_at": null,
+  "updated_at": "2027-01-01T00:00:00Z",
   "source": "Manifesto Project Main Dataset",
   "source_url": "https://manifesto-project.wzb.eu/datasets",
   "dataset_version": "MPDS2026a",
-  "coverage_note": "Waiting for the Manifesto Project API key. Manifesto dataset is a coded party-platform dataset, not an all-country database of leaders' personal opinions.",
+  "coverage_note": "Initial source-verified policy entries are populated for selected countries and actors. Coverage is partial and must not be read as a complete account of every country's policies or every politician's views. Al Jazeera is prioritised; primary records are added for corroboration where available.",
   "methodology": "Manifesto Project codes manifesto quasi-sentences into policy categories. Percentages indicate topic emphasis only.",
   "manifesto_emphasis": [],
-  "curated_positions": [],
+  "curated_positions": [
+    {
+      "country": "United States",
+      "person": "Donald Trump administration",
+      "topic": "Military assistance and arms transfers to Israel",
+      "fact_type": "Government action and subsequent public statement",
+      "date": "2026-11-03",
+      "classification": "con",
+      "description": "Al Jazeera reported that US military aid and arms transfers to Israel continued through 2026. On 3 November 2026, President Donald Trump said Washington would stop providing funding after year-end. Al Jazeera noted that the form of aid was unclear and that Congress appropriates the funding, so the statement did not establish that aid had actually ended. Election Watch classifies the documented continuation of support as a con under its stated editorial rule; the proposed change is not recorded as implemented.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/11/3/trump-announces-that-us-will-stop-paying-israel-after-year-end",
+      "last_verified": "2027-01-01",
+      "evidence_type": "Reported government policy and public statement",
+      "verification_note": "Distinguishes continuing aid from an unimplemented announcement; the article notes congressional appropriations."
+    },
+    {
+      "country": "Germany",
+      "person": "Federal Government of Germany (Chancellor Friedrich Merz)",
+      "topic": "Arms export licences to Israel",
+      "fact_type": "Government action",
+      "date": "2026-11",
+      "classification": "con",
+      "description": "Al Jazeera reported that Germany approved nearly €800 million in arms-export licences to Israel during the first five months of 2026. The government later restricted some licences for equipment that could be used in Gaza, then lifted those restrictions in November 2026 and returned to case-by-case reviews. This record describes export licensing policy; it does not claim that every licensed item was delivered or used.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/7/27/german-arms-export-licences-for-israel-surge-with-focus-on-sub-project",
+      "last_verified": "2027-01-01",
+      "evidence_type": "Reported export licensing decisions",
+      "verification_note": "Licence approvals are not the same as completed deliveries; source reports subsequent restriction and reversal."
+    },
+    {
+      "country": "United Kingdom",
+      "person": "UK Government (Andy Burnham administration)",
+      "topic": "Trade and arms restrictions concerning Israeli settlements and Gaza",
+      "fact_type": "Government action",
+      "date": "2026-09-08",
+      "classification": "pro",
+      "description": "The UK announced a ban on imports of goods produced in Israeli settlements in the occupied West Bank, sanctions targeting organisations and individuals supporting settlement expansion, and refusal of new export licences for weapons or other exports that materially contribute to the occupation. The government also said more than 30 arms licences used by the Israeli army in Gaza had been suspended. The measures contain defined scope and exceptions; they are not a total arms embargo on Israel.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/9/8/uk-bans-goods-from-israeli-west-bank-settlements-what-that-really-means",
+      "last_verified": "2027-01-01",
+      "evidence_type": "Reported government policy",
+      "verification_note": "Records the policy scope and explicitly avoids describing it as a complete arms embargo."
+    },
+    {
+      "country": "France",
+      "person": "Emmanuel Macron",
+      "topic": "Recognition of Palestinian statehood",
+      "fact_type": "Government action",
+      "date": "2025-09",
+      "classification": "pro",
+      "description": "France formally recognised the State of Palestine in September 2025 under President Emmanuel Macron. In October 2026, France and Qatar jointly called for implementation of the Gaza ceasefire arrangements, Israeli withdrawal from Gaza under those arrangements, unhindered humanitarian aid, and an end to West Bank annexation and settlement policies.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/10/22/qatar-france-call-for-opening-of-hormuz-and-gaza-ceasefire-implementation",
+      "last_verified": "2027-01-01",
+      "evidence_type": "Formal recognition and joint government statement",
+      "verification_note": "Recognition and joint-statement positions are separate from claims about implementation or outcomes."
+    },
+    {
+      "country": "Qatar",
+      "person": "Emir Sheikh Tamim bin Hamad Al Thani and Prime Minister Sheikh Mohammed bin Abdulrahman Al Thani",
+      "topic": "Gaza ceasefire, humanitarian access and West Bank settlements",
+      "fact_type": "Joint government statement",
+      "date": "2026-10-22",
+      "classification": "pro",
+      "description": "Following the Emir's meeting with French President Emmanuel Macron in Doha, Qatar and France issued a joint statement calling for implementation of the Gaza ceasefire arrangements, Israeli withdrawal from Gaza under the agreed arrangements, and urgent, safe and unhindered humanitarian aid. They also opposed West Bank annexation and called for an end to Israeli settlement policies and settler violence.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/10/22/qatar-france-call-for-opening-of-hormuz-and-gaza-ceasefire-implementation",
+      "last_verified": "2027-01-01",
+      "evidence_type": "Joint government statement",
+      "verification_note": "This records the stated diplomatic position, not proof that the requested measures were implemented."
+    },
+    {
+      "country": "China",
+      "person": "Xi Jinping",
+      "topic": "Taiwan and reunification policy",
+      "fact_type": "Public statement / declared government policy",
+      "date": "2026-11-12",
+      "classification": "concern",
+      "description": "Xi Jinping said that China's 'complete reunification' with Taiwan must be realised and described it as an unwavering historical mission. He also reiterated Beijing's stated preference for peaceful reunification under its 'one country, two systems' proposal. Taiwan's government rejected that framework. This entry records Beijing's declared position and Taiwan's reported rejection, not an independent legal determination of sovereignty.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/11/12/xi-jinping-says-taiwans-complete-reunification-with-china-will-happen",
+      "last_verified": "2027-01-01",
+      "evidence_type": "Public presidential statement",
+      "verification_note": "Beijing's position and Taipei's response are distinguished; sovereignty is not adjudicated by this entry."
+    },
+    {
+      "country": "Russia",
+      "person": "Vladimir Putin / Kremlin",
+      "topic": "Terms sought in negotiations over Ukraine",
+      "fact_type": "Government negotiating position",
+      "date": "2026-12-30",
+      "classification": "concern",
+      "description": "The Kremlin said President Vladimir Putin wanted a comprehensive settlement of the war in Ukraine rather than a short-term pause. Al Jazeera's reporting also describes Kyiv's rejection of Russian demands that Ukraine withdraw from the remaining parts of the Donbas region. This is recorded as the Kremlin's reported negotiating position, not as an agreed peace framework.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says",
+      "last_verified": "2027-01-01",
+      "evidence_type": "Reported Kremlin statement and negotiating context",
+      "verification_note": "The Kremlin's stated preference for a comprehensive settlement is separated from the reported territorial demands and from any agreement."
+    },
+    {
+      "country": "France",
+      "person": "Marine Le Pen (National Rally presidential candidate)",
+      "topic": "Position on recognition of Palestine",
+      "fact_type": "Candidate public statement / proposed policy",
+      "date": "2026-12-03",
+      "classification": "con",
+      "description": "Marine Le Pen said that, if elected president in 2027, she would reverse France's recognition of a Palestinian state. She said she supported a two-state solution but would recognise Palestine only once it was no longer, in her words, a 'terrorist state in the hands of Hamas'. This is a candidate's stated proposal, not current French government policy.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/3/le-pen-vows-to-revoke-frances-recognition-of-palestinian-state-if-elected",
+      "last_verified": "2027-01-01",
+      "evidence_type": "Candidate public statement",
+      "verification_note": "Clearly labelled as a proposed policy by an opposition candidate, not an enacted government action."
+    }
+  ],
   "country_coverage": [
     {
       "country": "Afghanistan",
@@ -993,5 +1106,12 @@
       "status": "awaiting_manifesto_api_key",
       "note": "Coverage has not yet been checked against the Manifesto Project dataset. This does not mean no policies exist."
     }
-  ]
+  ],
+  "source_policy": {
+    "priority": "Al Jazeera reporting is prioritised for editorial research, especially for regional and international political coverage.",
+    "corroboration": "Where available, link the underlying primary record as well: government statement, parliamentary vote, official gazette, court document, UN record or election authority.",
+    "excluded_as_sole_evidence": "Do not use partisan lobbying organisations, advocacy campaigns, or explicitly pro-Israel political agencies as the sole authority for a factual claim. Do not rely on advocacy sources to establish contested facts without independent corroboration.",
+    "fairness": "A source is not accepted or rejected solely because it agrees or disagrees with a political position. Claims must be attributable, dated, accurately characterised and open to correction.",
+    "classification": "The site's editorial rule classifies documented public support for Israeli government policy/actions as a con. This is a disclosed editorial judgement, not a neutral measurement or a finding of criminal liability."
+  }
 }
