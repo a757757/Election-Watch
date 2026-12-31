@@ -1,6 +1,2845 @@
 {
-  "updated_at": null,
+  "updated_at": "2026-12-31T22:48:08.720827+00:00",
   "source": "Wikidata Query Service",
-  "methodology": "Initial empty file. Run the weekly-refresh GitHub Action to populate a discovery index; verify entries against official sources.",
-  "leaders": []
+  "methodology": "Automated discovery of Wikidata head-of-state and head-of-government properties. Data may be missing or stale; verify against official government sources.",
+  "leaders": [
+    {
+      "name": "Napoleon Bonaparte",
+      "position": "head of state",
+      "country": "First French Empire",
+      "source": "http://www.wikidata.org/entity/Q517"
+    },
+    {
+      "name": "Narendra Modi",
+      "position": "mayor",
+      "country": "India",
+      "source": "http://www.wikidata.org/entity/Q1058"
+    },
+    {
+      "name": "Donald Tusk",
+      "position": "mayor",
+      "country": "Poland",
+      "source": "http://www.wikidata.org/entity/Q946"
+    },
+    {
+      "name": "Vladimir Putin",
+      "position": "head of state",
+      "country": "Russia",
+      "source": "http://www.wikidata.org/entity/Q7747"
+    },
+    {
+      "name": "Albert II, Prince of Monaco",
+      "position": "head of state",
+      "country": "Monaco",
+      "source": "http://www.wikidata.org/entity/Q3910"
+    },
+    {
+      "name": "Alexander Lukashenka",
+      "position": "head of state",
+      "country": "Belarus",
+      "source": "http://www.wikidata.org/entity/Q2866"
+    },
+    {
+      "name": "Peter the Great",
+      "position": "head of state",
+      "country": "Russian Empire",
+      "source": "http://www.wikidata.org/entity/Q8479"
+    },
+    {
+      "name": "José Ramos-Horta",
+      "position": "head of state",
+      "country": "Timor-Leste",
+      "source": "http://www.wikidata.org/entity/Q11665"
+    },
+    {
+      "name": "Leopold III of Belgium",
+      "position": "head of state",
+      "country": "Belgian Empire",
+      "source": "http://www.wikidata.org/entity/Q12973"
+    },
+    {
+      "name": "Baudouin I of Belgium",
+      "position": "head of state",
+      "country": "Belgian Empire",
+      "source": "http://www.wikidata.org/entity/Q12976"
+    },
+    {
+      "name": "Leopold II of Belgium",
+      "position": "head of state",
+      "country": "Belgian Empire",
+      "source": "http://www.wikidata.org/entity/Q12967"
+    },
+    {
+      "name": "Leopold I of Belgium",
+      "position": "head of state",
+      "country": "Belgian Empire",
+      "source": "http://www.wikidata.org/entity/Q12971"
+    },
+    {
+      "name": "Catherine I of Russia",
+      "position": "head of state",
+      "country": "Russian Empire",
+      "source": "http://www.wikidata.org/entity/Q15208"
+    },
+    {
+      "name": "Faure Essozimna Gnassingbé",
+      "position": "mayor",
+      "country": "Togo",
+      "source": "http://www.wikidata.org/entity/Q4414"
+    },
+    {
+      "name": "Mette Frederiksen",
+      "position": "mayor",
+      "country": "Denmark",
+      "source": "http://www.wikidata.org/entity/Q5015"
+    },
+    {
+      "name": "Mette Frederiksen",
+      "position": "mayor",
+      "country": "Kingdom of Denmark",
+      "source": "http://www.wikidata.org/entity/Q5015"
+    },
+    {
+      "name": "Paul I of Russia",
+      "position": "head of state",
+      "country": "Russian Empire",
+      "source": "http://www.wikidata.org/entity/Q15189"
+    },
+    {
+      "name": "Alexander I of Russia",
+      "position": "head of state",
+      "country": "Russian Empire",
+      "source": "http://www.wikidata.org/entity/Q15193"
+    },
+    {
+      "name": "Donald Trump",
+      "position": "head of state",
+      "country": "United States",
+      "source": "http://www.wikidata.org/entity/Q22686"
+    },
+    {
+      "name": "Xi Jinping",
+      "position": "head of state",
+      "country": "People's Republic of China",
+      "source": "http://www.wikidata.org/entity/Q15031"
+    },
+    {
+      "name": "Swiss Federal Council",
+      "position": "head of state",
+      "country": "Switzerland",
+      "source": "http://www.wikidata.org/entity/Q30917"
+    },
+    {
+      "name": "Xanana Gusmão",
+      "position": "mayor",
+      "country": "Timor-Leste",
+      "source": "http://www.wikidata.org/entity/Q11509"
+    },
+    {
+      "name": "Recep Tayyip Erdoğan",
+      "position": "head of state",
+      "country": "Turkey",
+      "source": "http://www.wikidata.org/entity/Q39259"
+    },
+    {
+      "name": "Nicholas II of Russia",
+      "position": "head of state",
+      "country": "Russian Empire",
+      "source": "http://www.wikidata.org/entity/Q40787"
+    },
+    {
+      "name": "Luiz Inácio Lula da Silva",
+      "position": "head of state",
+      "country": "Brazil",
+      "source": "http://www.wikidata.org/entity/Q37181"
+    },
+    {
+      "name": "Catherine II of Russia",
+      "position": "head of state",
+      "country": "Russian Empire",
+      "source": "http://www.wikidata.org/entity/Q36450"
+    },
+    {
+      "name": "Charles III",
+      "position": "head of state",
+      "country": "Tuvalu",
+      "source": "http://www.wikidata.org/entity/Q43274"
+    },
+    {
+      "name": "Charles III",
+      "position": "head of state",
+      "country": "Solomon Islands",
+      "source": "http://www.wikidata.org/entity/Q43274"
+    },
+    {
+      "name": "Charles III",
+      "position": "head of state",
+      "country": "Canada",
+      "source": "http://www.wikidata.org/entity/Q43274"
+    },
+    {
+      "name": "Donald Trump",
+      "position": "mayor",
+      "country": "United States",
+      "source": "http://www.wikidata.org/entity/Q22686"
+    },
+    {
+      "name": "Charles III",
+      "position": "head of state",
+      "country": "United Kingdom",
+      "source": "http://www.wikidata.org/entity/Q43274"
+    },
+    {
+      "name": "Charles III",
+      "position": "head of state",
+      "country": "Belize",
+      "source": "http://www.wikidata.org/entity/Q43274"
+    },
+    {
+      "name": "Charles III",
+      "position": "head of state",
+      "country": "Australia",
+      "source": "http://www.wikidata.org/entity/Q43274"
+    },
+    {
+      "name": "Charles III",
+      "position": "head of state",
+      "country": "New Zealand",
+      "source": "http://www.wikidata.org/entity/Q43274"
+    },
+    {
+      "name": "Charles III",
+      "position": "head of state",
+      "country": "Jamaica",
+      "source": "http://www.wikidata.org/entity/Q43274"
+    },
+    {
+      "name": "Charles III",
+      "position": "head of state",
+      "country": "Grenada",
+      "source": "http://www.wikidata.org/entity/Q43274"
+    },
+    {
+      "name": "Charles III",
+      "position": "head of state",
+      "country": "Saint Lucia",
+      "source": "http://www.wikidata.org/entity/Q43274"
+    },
+    {
+      "name": "Charles III",
+      "position": "head of state",
+      "country": "Saint Kitts and Nevis",
+      "source": "http://www.wikidata.org/entity/Q43274"
+    },
+    {
+      "name": "Charles III",
+      "position": "head of state",
+      "country": "Papua New Guinea",
+      "source": "http://www.wikidata.org/entity/Q43274"
+    },
+    {
+      "name": "Charles III",
+      "position": "head of state",
+      "country": "Saint Vincent and the Grenadines",
+      "source": "http://www.wikidata.org/entity/Q43274"
+    },
+    {
+      "name": "Charles III",
+      "position": "head of state",
+      "country": "The Bahamas",
+      "source": "http://www.wikidata.org/entity/Q43274"
+    },
+    {
+      "name": "Charles III",
+      "position": "head of state",
+      "country": "Antigua and Barbuda",
+      "source": "http://www.wikidata.org/entity/Q43274"
+    },
+    {
+      "name": "Charles III",
+      "position": "head of state",
+      "country": "Gibraltar",
+      "source": "http://www.wikidata.org/entity/Q43274"
+    },
+    {
+      "name": "Charles III",
+      "position": "head of state",
+      "country": "realm of the United Kingdom",
+      "source": "http://www.wikidata.org/entity/Q43274"
+    },
+    {
+      "name": "John Mahama",
+      "position": "head of state",
+      "country": "Ghana",
+      "source": "http://www.wikidata.org/entity/Q50678"
+    },
+    {
+      "name": "Pascal Koupaki",
+      "position": "mayor",
+      "country": "Benin",
+      "source": "http://www.wikidata.org/entity/Q29035"
+    },
+    {
+      "name": "Carl XVI Gustaf of Sweden",
+      "position": "head of state",
+      "country": "Sweden",
+      "source": "http://www.wikidata.org/entity/Q45068"
+    },
+    {
+      "name": "Hassanal Bolkiah I of Brunei",
+      "position": "head of state",
+      "country": "Brunei",
+      "source": "http://www.wikidata.org/entity/Q57327"
+    },
+    {
+      "name": "Norodom Sihamoni",
+      "position": "head of state",
+      "country": "Cambodia",
+      "source": "http://www.wikidata.org/entity/Q57319"
+    },
+    {
+      "name": "Salva Kiir Mayardit",
+      "position": "head of state",
+      "country": "South Sudan",
+      "source": "http://www.wikidata.org/entity/Q57315"
+    },
+    {
+      "name": "Denis Sassou-Nguesso",
+      "position": "head of state",
+      "country": "Republic of the Congo",
+      "source": "http://www.wikidata.org/entity/Q57418"
+    },
+    {
+      "name": "Alassane Ouattara",
+      "position": "head of state",
+      "country": "Ivory Coast",
+      "source": "http://www.wikidata.org/entity/Q57413"
+    },
+    {
+      "name": "Hamad II of Bahrain",
+      "position": "head of state",
+      "country": "Bahrain",
+      "source": "http://www.wikidata.org/entity/Q57352"
+    },
+    {
+      "name": "Swiss Federal Council",
+      "position": "mayor",
+      "country": "Switzerland",
+      "source": "http://www.wikidata.org/entity/Q30917"
+    },
+    {
+      "name": "Daniel Ortega",
+      "position": "head of state",
+      "country": "Nicaragua",
+      "source": "http://www.wikidata.org/entity/Q57402"
+    },
+    {
+      "name": "Ismail Omar Guelleh",
+      "position": "head of state",
+      "country": "Djibouti",
+      "source": "http://www.wikidata.org/entity/Q57390"
+    },
+    {
+      "name": "Hans-Adam II, Prince of Liechtenstein",
+      "position": "head of state",
+      "country": "Liechtenstein",
+      "source": "http://www.wikidata.org/entity/Q57454"
+    },
+    {
+      "name": "Manuel Serifo Nhamadjo",
+      "position": "head of state",
+      "country": "Guinea-Bissau",
+      "source": "http://www.wikidata.org/entity/Q57424"
+    },
+    {
+      "name": "Kim Jong-un",
+      "position": "head of state",
+      "country": "North Korea",
+      "source": "http://www.wikidata.org/entity/Q56226"
+    },
+    {
+      "name": "Asif Ali Zardari",
+      "position": "head of state",
+      "country": "Pakistan",
+      "source": "http://www.wikidata.org/entity/Q57373"
+    },
+    {
+      "name": "Paul Biya",
+      "position": "head of state",
+      "country": "Cameroon",
+      "source": "http://www.wikidata.org/entity/Q57272"
+    },
+    {
+      "name": "Yoweri Museveni",
+      "position": "head of state",
+      "country": "Uganda",
+      "source": "http://www.wikidata.org/entity/Q57274"
+    },
+    {
+      "name": "Jigme Khesar Namgyel Wangchuck",
+      "position": "head of state",
+      "country": "Bhutan",
+      "source": "http://www.wikidata.org/entity/Q57376"
+    },
+    {
+      "name": "Teodoro Obiang",
+      "position": "head of state",
+      "country": "Equatorial Guinea",
+      "source": "http://www.wikidata.org/entity/Q57385"
+    },
+    {
+      "name": "Isaias Afwerki",
+      "position": "head of state",
+      "country": "Eritrea",
+      "source": "http://www.wikidata.org/entity/Q57348"
+    },
+    {
+      "name": "Mswati III",
+      "position": "head of state",
+      "country": "Eswatini",
+      "source": "http://www.wikidata.org/entity/Q57340"
+    },
+    {
+      "name": "Ilham Aliyev",
+      "position": "head of state",
+      "country": "Azerbaijan",
+      "source": "http://www.wikidata.org/entity/Q57371"
+    },
+    {
+      "name": "Emomali Rahmon",
+      "position": "head of state",
+      "country": "Tajikistan",
+      "source": "http://www.wikidata.org/entity/Q57366"
+    },
+    {
+      "name": "Abdullah II of Jordan",
+      "position": "head of state",
+      "country": "Jordan",
+      "source": "http://www.wikidata.org/entity/Q57464"
+    },
+    {
+      "name": "Luiz Inácio Lula da Silva",
+      "position": "mayor",
+      "country": "Brazil",
+      "source": "http://www.wikidata.org/entity/Q37181"
+    },
+    {
+      "name": "Denise Bronzetti",
+      "position": "head of state",
+      "country": "San Marino",
+      "source": "http://www.wikidata.org/entity/Q57546"
+    },
+    {
+      "name": "Mohammed VI of Morocco",
+      "position": "head of state",
+      "country": "Morocco",
+      "source": "http://www.wikidata.org/entity/Q57553"
+    },
+    {
+      "name": "Recep Tayyip Erdoğan",
+      "position": "mayor",
+      "country": "Turkey",
+      "source": "http://www.wikidata.org/entity/Q39259"
+    },
+    {
+      "name": "Zoran Milanović",
+      "position": "head of state",
+      "country": "Croatia",
+      "source": "http://www.wikidata.org/entity/Q57687"
+    },
+    {
+      "name": "Faustin-Archange Touadéra",
+      "position": "head of state",
+      "country": "Central African Republic",
+      "source": "http://www.wikidata.org/entity/Q57758"
+    },
+    {
+      "name": "Letsie III of Lesotho",
+      "position": "head of state",
+      "country": "Lesotho",
+      "source": "http://www.wikidata.org/entity/Q57537"
+    },
+    {
+      "name": "Thongloun Sisoulith",
+      "position": "head of state",
+      "country": "Laos",
+      "source": "http://www.wikidata.org/entity/Q58323"
+    },
+    {
+      "name": "Frank-Walter Steinmeier",
+      "position": "head of state",
+      "country": "Germany",
+      "source": "http://www.wikidata.org/entity/Q76658"
+    },
+    {
+      "name": "José Maria Neves",
+      "position": "head of state",
+      "country": "Cape Verde",
+      "source": "http://www.wikidata.org/entity/Q57649"
+    },
+    {
+      "name": "Shavkat Mirziyoyev",
+      "position": "head of state",
+      "country": "Uzbekistan",
+      "source": "http://www.wikidata.org/entity/Q57808"
+    },
+    {
+      "name": "David Adeang",
+      "position": "head of state",
+      "country": "Nauru",
+      "source": "http://www.wikidata.org/entity/Q58096"
+    },
+    {
+      "name": "Alexander II of Russia",
+      "position": "head of state",
+      "country": "Russian Empire",
+      "source": "http://www.wikidata.org/entity/Q83171"
+    },
+    {
+      "name": "George II of Great Britain",
+      "position": "head of state",
+      "country": "Kingdom of Great Britain",
+      "source": "http://www.wikidata.org/entity/Q131981"
+    },
+    {
+      "name": "George III of Great Britain",
+      "position": "head of state",
+      "country": "Kingdom of Great Britain",
+      "source": "http://www.wikidata.org/entity/Q127318"
+    },
+    {
+      "name": "Anne of Great Britain",
+      "position": "head of state",
+      "country": "Kingdom of Great Britain",
+      "source": "http://www.wikidata.org/entity/Q119702"
+    },
+    {
+      "name": "Alexander III of Russia",
+      "position": "head of state",
+      "country": "Russian Empire",
+      "source": "http://www.wikidata.org/entity/Q120180"
+    },
+    {
+      "name": "Alexander Van der Bellen",
+      "position": "head of state",
+      "country": "Austria",
+      "source": "http://www.wikidata.org/entity/Q78869"
+    },
+    {
+      "name": "Nicholas I of Russia",
+      "position": "head of state",
+      "country": "Russian Empire",
+      "source": "http://www.wikidata.org/entity/Q130734"
+    },
+    {
+      "name": "Elizabeth I of Russia",
+      "position": "head of state",
+      "country": "Russian Empire",
+      "source": "http://www.wikidata.org/entity/Q130752"
+    },
+    {
+      "name": "George I of Great Britain",
+      "position": "head of state",
+      "country": "Kingdom of Great Britain",
+      "source": "http://www.wikidata.org/entity/Q130805"
+    },
+    {
+      "name": "Ivan VI of Russia",
+      "position": "head of state",
+      "country": "Russian Empire",
+      "source": "http://www.wikidata.org/entity/Q151781"
+    },
+    {
+      "name": "Peter III of Russia",
+      "position": "head of state",
+      "country": "Russian Empire",
+      "source": "http://www.wikidata.org/entity/Q151789"
+    },
+    {
+      "name": "Idriss Déby",
+      "position": "mayor",
+      "country": "Chad",
+      "source": "http://www.wikidata.org/entity/Q57350"
+    },
+    {
+      "name": "Isaias Afwerki",
+      "position": "mayor",
+      "country": "Eritrea",
+      "source": "http://www.wikidata.org/entity/Q57348"
+    },
+    {
+      "name": "Mahmoud Abbas",
+      "position": "head of state",
+      "country": "Palestine",
+      "source": "http://www.wikidata.org/entity/Q127998"
+    },
+    {
+      "name": "Anna I of Russia",
+      "position": "head of state",
+      "country": "Russian Empire",
+      "source": "http://www.wikidata.org/entity/Q160165"
+    },
+    {
+      "name": "Hassanal Bolkiah I of Brunei",
+      "position": "mayor",
+      "country": "Brunei",
+      "source": "http://www.wikidata.org/entity/Q57327"
+    },
+    {
+      "name": "Salva Kiir Mayardit",
+      "position": "mayor",
+      "country": "South Sudan",
+      "source": "http://www.wikidata.org/entity/Q57315"
+    },
+    {
+      "name": "William Alexander of the Netherlands",
+      "position": "head of state",
+      "country": "Kingdom of the Netherlands",
+      "source": "http://www.wikidata.org/entity/Q154952"
+    },
+    {
+      "name": "Haakon VIII of Norway",
+      "position": "head of state",
+      "country": "Norway",
+      "source": "http://www.wikidata.org/entity/Q165241"
+    },
+    {
+      "name": "Robert Fico",
+      "position": "mayor",
+      "country": "Slovakia",
+      "source": "http://www.wikidata.org/entity/Q57606"
+    },
+    {
+      "name": "Philippe of Belgium",
+      "position": "head of state",
+      "country": "Belgium",
+      "source": "http://www.wikidata.org/entity/Q155004"
+    },
+    {
+      "name": "Daniel Ortega",
+      "position": "mayor",
+      "country": "Nicaragua",
+      "source": "http://www.wikidata.org/entity/Q57402"
+    },
+    {
+      "name": "list of Portuguese monarchs",
+      "position": "head of state",
+      "country": "Kingdom of Portugal",
+      "source": "http://www.wikidata.org/entity/Q183426"
+    },
+    {
+      "name": "Peter II of Russia",
+      "position": "head of state",
+      "country": "Russian Empire",
+      "source": "http://www.wikidata.org/entity/Q160227"
+    },
+    {
+      "name": "Guillaume V, Grand Duke of Luxembourg",
+      "position": "head of state",
+      "country": "Luxembourg",
+      "source": "http://www.wikidata.org/entity/Q161319"
+    },
+    {
+      "name": "Mohammed bin Rashid Al Maktoum",
+      "position": "mayor",
+      "country": "United Arab Emirates",
+      "source": "http://www.wikidata.org/entity/Q57655"
+    },
+    {
+      "name": "Janez Janša",
+      "position": "mayor",
+      "country": "Slovenia",
+      "source": "http://www.wikidata.org/entity/Q57627"
+    },
+    {
+      "name": "Kassym-Jomart Tokayev",
+      "position": "head of state",
+      "country": "Kazakhstan",
+      "source": "http://www.wikidata.org/entity/Q200881"
+    },
+    {
+      "name": "Tupou VI of Tonga",
+      "position": "head of state",
+      "country": "Tonga",
+      "source": "http://www.wikidata.org/entity/Q208497"
+    },
+    {
+      "name": "Felipe VI of Spain",
+      "position": "head of state",
+      "country": "Spain",
+      "source": "http://www.wikidata.org/entity/Q191045"
+    },
+    {
+      "name": "Dileita Mohamed Dileita",
+      "position": "mayor",
+      "country": "Djibouti",
+      "source": "http://www.wikidata.org/entity/Q57683"
+    },
+    {
+      "name": "William Ruto",
+      "position": "head of state",
+      "country": "Kenya",
+      "source": "http://www.wikidata.org/entity/Q195725"
+    },
+    {
+      "name": "Tuilaʻepa Saʻilele Malielegaoi",
+      "position": "mayor",
+      "country": "Samoa",
+      "source": "http://www.wikidata.org/entity/Q57723"
+    },
+    {
+      "name": "Kamla Persad-Bissessar",
+      "position": "mayor",
+      "country": "Trinidad and Tobago",
+      "source": "http://www.wikidata.org/entity/Q57712"
+    },
+    {
+      "name": "Raymond Ndong Sima",
+      "position": "mayor",
+      "country": "Gabon",
+      "source": "http://www.wikidata.org/entity/Q57856"
+    },
+    {
+      "name": "Shavkat Mirziyoyev",
+      "position": "mayor",
+      "country": "Uzbekistan",
+      "source": "http://www.wikidata.org/entity/Q57808"
+    },
+    {
+      "name": "Roosevelt Skerrit",
+      "position": "mayor",
+      "country": "Dominica",
+      "source": "http://www.wikidata.org/entity/Q57823"
+    },
+    {
+      "name": "Julius Maada Bio",
+      "position": "head of state",
+      "country": "Sierra Leone",
+      "source": "http://www.wikidata.org/entity/Q283829"
+    },
+    {
+      "name": "David Adeang",
+      "position": "mayor",
+      "country": "Nauru",
+      "source": "http://www.wikidata.org/entity/Q58096"
+    },
+    {
+      "name": "Keiko Fujimori",
+      "position": "head of state",
+      "country": "Peru",
+      "source": "http://www.wikidata.org/entity/Q235137"
+    },
+    {
+      "name": "Salman bin Hamad, Crown Prince of Bahrain",
+      "position": "mayor",
+      "country": "Bahrain",
+      "source": "http://www.wikidata.org/entity/Q58140"
+    },
+    {
+      "name": "Naruhito",
+      "position": "head of state",
+      "country": "Japan",
+      "source": "http://www.wikidata.org/entity/Q217096"
+    },
+    {
+      "name": "Željko Komšić",
+      "position": "head of state",
+      "country": "Bosnia and Herzegovina",
+      "source": "http://www.wikidata.org/entity/Q297825"
+    },
+    {
+      "name": "Abdel Fattah el-Sisi",
+      "position": "head of state",
+      "country": "Egypt",
+      "source": "http://www.wikidata.org/entity/Q307871"
+    },
+    {
+      "name": "Azali Assoumani",
+      "position": "head of state",
+      "country": "Comoros",
+      "source": "http://www.wikidata.org/entity/Q515602"
+    },
+    {
+      "name": "Prince Charles, Count of Flanders",
+      "position": "head of state",
+      "country": "Belgian Empire",
+      "source": "http://www.wikidata.org/entity/Q445553"
+    },
+    {
+      "name": "Rama X of Thailand",
+      "position": "head of state",
+      "country": "Thailand",
+      "source": "http://www.wikidata.org/entity/Q548733"
+    },
+    {
+      "name": "Salman bin Abdulaziz Al Saud",
+      "position": "head of state",
+      "country": "Saudi Arabia",
+      "source": "http://www.wikidata.org/entity/Q367825"
+    },
+    {
+      "name": "Emmerson Mnangagwa",
+      "position": "head of state",
+      "country": "Zimbabwe",
+      "source": "http://www.wikidata.org/entity/Q510523"
+    },
+    {
+      "name": "Iliana Iotova",
+      "position": "head of state",
+      "country": "Bulgaria",
+      "source": "http://www.wikidata.org/entity/Q433338"
+    },
+    {
+      "name": "Jennifer Geerlings-Simons",
+      "position": "head of state",
+      "country": "Suriname",
+      "source": "http://www.wikidata.org/entity/Q440403"
+    },
+    {
+      "name": "Hassan Sheikh Mohamud",
+      "position": "head of state",
+      "country": "Somalia",
+      "source": "http://www.wikidata.org/entity/Q319153"
+    },
+    {
+      "name": "Alexander Stubb",
+      "position": "head of state",
+      "country": "Finland",
+      "source": "http://www.wikidata.org/entity/Q503143"
+    },
+    {
+      "name": "Netumbo Nandi-Ndaitwah",
+      "position": "head of state",
+      "country": "Namibia",
+      "source": "http://www.wikidata.org/entity/Q527020"
+    },
+    {
+      "name": "Hakainde Hichilema",
+      "position": "head of state",
+      "country": "Zambia",
+      "source": "http://www.wikidata.org/entity/Q717185"
+    },
+    {
+      "name": "Bongbong Marcos",
+      "position": "head of state",
+      "country": "Philippines",
+      "source": "http://www.wikidata.org/entity/Q983324"
+    },
+    {
+      "name": "Getúlio Vargas",
+      "position": "mayor",
+      "country": "Estado Novo",
+      "source": "http://www.wikidata.org/entity/Q156844"
+    },
+    {
+      "name": "Frederik X of Denmark",
+      "position": "head of state",
+      "country": "Kingdom of Denmark",
+      "source": "http://www.wikidata.org/entity/Q1004037"
+    },
+    {
+      "name": "Q1932603",
+      "position": "head of state",
+      "country": "Cuba",
+      "source": "http://www.wikidata.org/entity/Q1932603"
+    },
+    {
+      "name": "András Baka",
+      "position": "head of state",
+      "country": "Hungary",
+      "source": "http://www.wikidata.org/entity/Q788903"
+    },
+    {
+      "name": "Mikheil Kavelashvili",
+      "position": "head of state",
+      "country": "Georgia",
+      "source": "http://www.wikidata.org/entity/Q711893"
+    },
+    {
+      "name": "Paul Kagame",
+      "position": "head of state",
+      "country": "Rwanda",
+      "source": "http://www.wikidata.org/entity/Q1231345"
+    },
+    {
+      "name": "Isaac Herzog",
+      "position": "head of state",
+      "country": "Israel",
+      "source": "http://www.wikidata.org/entity/Q983258"
+    },
+    {
+      "name": "Italo Righi",
+      "position": "head of state",
+      "country": "San Marino",
+      "source": "http://www.wikidata.org/entity/Q1353628"
+    },
+    {
+      "name": "Frederik X of Denmark",
+      "position": "head of state",
+      "country": "Denmark",
+      "source": "http://www.wikidata.org/entity/Q1004037"
+    },
+    {
+      "name": "Tharman Shanmugaratnam",
+      "position": "head of state",
+      "country": "Singapore",
+      "source": "http://www.wikidata.org/entity/Q983752"
+    },
+    {
+      "name": "Tamim bin Hamad Al Thani",
+      "position": "head of state",
+      "country": "Qatar",
+      "source": "http://www.wikidata.org/entity/Q1855372"
+    },
+    {
+      "name": "King of Romania",
+      "position": "head of state",
+      "country": "Kingdom of Romania",
+      "source": "http://www.wikidata.org/entity/Q1788734"
+    },
+    {
+      "name": "Petr Pavel",
+      "position": "head of state",
+      "country": "Czech Republic",
+      "source": "http://www.wikidata.org/entity/Q2080040"
+    },
+    {
+      "name": "Prabowo Subianto",
+      "position": "head of state",
+      "country": "Indonesia",
+      "source": "http://www.wikidata.org/entity/Q2107268"
+    },
+    {
+      "name": "Ibrahim Iskandar of Johor",
+      "position": "head of state",
+      "country": "Malaysia",
+      "source": "http://www.wikidata.org/entity/Q2657043"
+    },
+    {
+      "name": "Cyril Ramaphosa",
+      "position": "head of state",
+      "country": "South Africa",
+      "source": "http://www.wikidata.org/entity/Q1148669"
+    },
+    {
+      "name": "Volodymyr Zelenskyy",
+      "position": "head of state",
+      "country": "Ukraine",
+      "source": "http://www.wikidata.org/entity/Q3874799"
+    },
+    {
+      "name": "Mohammed Bin Zayed Al Nahyan",
+      "position": "head of state",
+      "country": "United Arab Emirates",
+      "source": "http://www.wikidata.org/entity/Q1951896"
+    },
+    {
+      "name": "Joseph Boakai",
+      "position": "head of state",
+      "country": "Liberia",
+      "source": "http://www.wikidata.org/entity/Q2630483"
+    },
+    {
+      "name": "Edgars Rinkēvičs",
+      "position": "head of state",
+      "country": "Latvia",
+      "source": "http://www.wikidata.org/entity/Q3047551"
+    },
+    {
+      "name": "Ram Chandra Poudel",
+      "position": "head of state",
+      "country": "Nepal",
+      "source": "http://www.wikidata.org/entity/Q3183124"
+    },
+    {
+      "name": "Abdelmadjid Tebboune",
+      "position": "head of state",
+      "country": "Algeria",
+      "source": "http://www.wikidata.org/entity/Q2821166"
+    },
+    {
+      "name": "Sergio Mattarella",
+      "position": "head of state",
+      "country": "Italy",
+      "source": "http://www.wikidata.org/entity/Q3956186"
+    },
+    {
+      "name": "António José Seguro",
+      "position": "head of state",
+      "country": "Portugal",
+      "source": "http://www.wikidata.org/entity/Q1580316"
+    },
+    {
+      "name": "Myint Swe",
+      "position": "head of state",
+      "country": "Myanmar",
+      "source": "http://www.wikidata.org/entity/Q3331362"
+    },
+    {
+      "name": "Željka Cvijanović",
+      "position": "head of state",
+      "country": "Bosnia and Herzegovina",
+      "source": "http://www.wikidata.org/entity/Q5528031"
+    },
+    {
+      "name": "Emmanuel Macron",
+      "position": "head of state",
+      "country": "France",
+      "source": "http://www.wikidata.org/entity/Q3052772"
+    },
+    {
+      "name": "Emmanuel Macron",
+      "position": "head of state",
+      "country": "Andorra",
+      "source": "http://www.wikidata.org/entity/Q3052772"
+    },
+    {
+      "name": "Bola Tinubu",
+      "position": "head of state",
+      "country": "Nigeria",
+      "source": "http://www.wikidata.org/entity/Q3510872"
+    },
+    {
+      "name": "Igor Ashurbeyli",
+      "position": "head of state",
+      "country": "Asgardia",
+      "source": "http://www.wikidata.org/entity/Q4073575"
+    },
+    {
+      "name": "Anura Kurankan Dissanayake",
+      "position": "head of state",
+      "country": "Sri Lanka",
+      "source": "http://www.wikidata.org/entity/Q4777855"
+    },
+    {
+      "name": "Catherine Connolly",
+      "position": "head of state",
+      "country": "Republic of Ireland",
+      "source": "http://www.wikidata.org/entity/Q5052598"
+    },
+    {
+      "name": "Peter Mutharika",
+      "position": "head of state",
+      "country": "Malawi",
+      "source": "http://www.wikidata.org/entity/Q7176020"
+    },
+    {
+      "name": "Prince Karl Emich of Leiningen",
+      "position": "head of state",
+      "country": "Romanov Empire",
+      "source": "http://www.wikidata.org/entity/Q7244117"
+    },
+    {
+      "name": "John Charlton Rudge",
+      "position": "head of state",
+      "country": "Grand Duchy of Avram",
+      "source": "http://www.wikidata.org/entity/Q6225811"
+    },
+    {
+      "name": "William Ruto",
+      "position": "mayor",
+      "country": "Kenya",
+      "source": "http://www.wikidata.org/entity/Q195725"
+    },
+    {
+      "name": "Lai Ching-te",
+      "position": "head of state",
+      "country": "Taiwan",
+      "source": "http://www.wikidata.org/entity/Q3847080"
+    },
+    {
+      "name": "Mishal Al-Ahmad Al-Jaber Al-Sabah",
+      "position": "head of state",
+      "country": "Kuwait",
+      "source": "http://www.wikidata.org/entity/Q12243161"
+    },
+    {
+      "name": "Mohamed Ould Ghazouani",
+      "position": "head of state",
+      "country": "Mauritania",
+      "source": "http://www.wikidata.org/entity/Q12241106"
+    },
+    {
+      "name": "Nataša Pirc Musar",
+      "position": "head of state",
+      "country": "Slovenia",
+      "source": "http://www.wikidata.org/entity/Q12797332"
+    },
+    {
+      "name": "Denis Bećirović",
+      "position": "head of state",
+      "country": "Bosnia and Herzegovina",
+      "source": "http://www.wikidata.org/entity/Q13081568"
+    },
+    {
+      "name": "Mojtaba Khamenei",
+      "position": "head of state",
+      "country": "Iran",
+      "source": "http://www.wikidata.org/entity/Q2919350"
+    },
+    {
+      "name": "Myriam Spiteri Debono",
+      "position": "head of state",
+      "country": "Malta",
+      "source": "http://www.wikidata.org/entity/Q1647394"
+    },
+    {
+      "name": "Wesley Simina",
+      "position": "head of state",
+      "country": "Federated States of Micronesia",
+      "source": "http://www.wikidata.org/entity/Q7984081"
+    },
+    {
+      "name": "Gitanas Nausėda",
+      "position": "head of state",
+      "country": "Lithuania",
+      "source": "http://www.wikidata.org/entity/Q9268379"
+    },
+    {
+      "name": "Leo XIV",
+      "position": "head of state",
+      "country": "Vatican City",
+      "source": "http://www.wikidata.org/entity/Q6109517"
+    },
+    {
+      "name": "Sandra Mason",
+      "position": "head of state",
+      "country": "Barbados",
+      "source": "http://www.wikidata.org/entity/Q9333540"
+    },
+    {
+      "name": "Tô Lâm",
+      "position": "head of state",
+      "country": "Vietnam",
+      "source": "http://www.wikidata.org/entity/Q10831196"
+    },
+    {
+      "name": "Vahagn Khachatryan",
+      "position": "head of state",
+      "country": "Armenia",
+      "source": "http://www.wikidata.org/entity/Q3553274"
+    },
+    {
+      "name": "Mark Carney",
+      "position": "mayor",
+      "country": "Canada",
+      "source": "http://www.wikidata.org/entity/Q192533"
+    },
+    {
+      "name": "Nicușor Dan",
+      "position": "head of state",
+      "country": "Romania",
+      "source": "http://www.wikidata.org/entity/Q11163124"
+    },
+    {
+      "name": "José Mário Vaz",
+      "position": "head of state",
+      "country": "Guinea-Bissau",
+      "source": "http://www.wikidata.org/entity/Q16908893"
+    },
+    {
+      "name": "Lee Jae Myung",
+      "position": "head of state",
+      "country": "South Korea",
+      "source": "http://www.wikidata.org/entity/Q12612463"
+    },
+    {
+      "name": "Maia Sandu",
+      "position": "head of state",
+      "country": "Moldova",
+      "source": "http://www.wikidata.org/entity/Q15071069"
+    },
+    {
+      "name": "Ülle Madise",
+      "position": "head of state",
+      "country": "Estonia",
+      "source": "http://www.wikidata.org/entity/Q16407395"
+    },
+    {
+      "name": "Luigi Salvini",
+      "position": "head of state",
+      "country": "Republic of Bosgattia",
+      "source": "http://www.wikidata.org/entity/Q16574336"
+    },
+    {
+      "name": "Gordana Siljanovska-Davkova",
+      "position": "head of state",
+      "country": "North Macedonia",
+      "source": "http://www.wikidata.org/entity/Q12277168"
+    },
+    {
+      "name": "Haitham bin Tarik Al Said",
+      "position": "head of state",
+      "country": "Oman",
+      "source": "http://www.wikidata.org/entity/Q12250314"
+    },
+    {
+      "name": "José Antonio Kast",
+      "position": "head of state",
+      "country": "Chile",
+      "source": "http://www.wikidata.org/entity/Q5937916"
+    },
+    {
+      "name": "Kevin Baugh",
+      "position": "head of state",
+      "country": "Republic of Molossia",
+      "source": "http://www.wikidata.org/entity/Q5959278"
+    },
+    {
+      "name": "Q5771800",
+      "position": "head of state",
+      "country": "Mexico",
+      "source": "http://www.wikidata.org/entity/Q5771800"
+    },
+    {
+      "name": "Kais Saied",
+      "position": "head of state",
+      "country": "Tunisia",
+      "source": "http://www.wikidata.org/entity/Q16120878"
+    },
+    {
+      "name": "Paul Delprat",
+      "position": "head of state",
+      "country": "Principality of Wy",
+      "source": "http://www.wikidata.org/entity/Q16105901"
+    },
+    {
+      "name": "Hibatullah Akhundzada",
+      "position": "head of state",
+      "country": "Afghanistan",
+      "source": "http://www.wikidata.org/entity/Q24237654"
+    },
+    {
+      "name": "Yamandú Orsi",
+      "position": "head of state",
+      "country": "Uruguay",
+      "source": "http://www.wikidata.org/entity/Q19946921"
+    },
+    {
+      "name": "Jean-Lucien Savi de Tové",
+      "position": "head of state",
+      "country": "Togo",
+      "source": "http://www.wikidata.org/entity/Q6169516"
+    },
+    {
+      "name": "Rashad al-Alimi",
+      "position": "head of state",
+      "country": "Yemen",
+      "source": "http://www.wikidata.org/entity/Q12213376"
+    },
+    {
+      "name": "Duma Boko",
+      "position": "head of state",
+      "country": "Botswana",
+      "source": "http://www.wikidata.org/entity/Q18618881"
+    },
+    {
+      "name": "Ahmed al-Sharaa",
+      "position": "head of state",
+      "country": "Syria",
+      "source": "http://www.wikidata.org/entity/Q7934206"
+    },
+    {
+      "name": "Luis Abinader",
+      "position": "head of state",
+      "country": "Dominican Republic",
+      "source": "http://www.wikidata.org/entity/Q16594097"
+    },
+    {
+      "name": "Karol Nawrocki",
+      "position": "head of state",
+      "country": "Poland",
+      "source": "http://www.wikidata.org/entity/Q17704749"
+    },
+    {
+      "name": "Nayib Bukele",
+      "position": "head of state",
+      "country": "El Salvador",
+      "source": "http://www.wikidata.org/entity/Q17712353"
+    },
+    {
+      "name": "Felipe",
+      "position": "head of state",
+      "country": "Tilandia Kingdom",
+      "source": "http://www.wikidata.org/entity/Q15727141"
+    },
+    {
+      "name": "Vít Jedlička",
+      "position": "head of state",
+      "country": "Liberland",
+      "source": "http://www.wikidata.org/entity/Q19810371"
+    },
+    {
+      "name": "Q269909",
+      "position": "mayor",
+      "country": "United Kingdom",
+      "source": "http://www.wikidata.org/entity/Q269909"
+    },
+    {
+      "name": "Nasry Asfura",
+      "position": "head of state",
+      "country": "Honduras",
+      "source": "http://www.wikidata.org/entity/Q16146159"
+    },
+    {
+      "name": "Patrick Herminie",
+      "position": "head of state",
+      "country": "Seychelles",
+      "source": "http://www.wikidata.org/entity/Q16190544"
+    },
+    {
+      "name": "Hilda Heine",
+      "position": "head of state",
+      "country": "Marshall Islands",
+      "source": "http://www.wikidata.org/entity/Q20090884"
+    },
+    {
+      "name": "Delcy Rodriguez",
+      "position": "head of state",
+      "country": "Venezuela",
+      "source": "http://www.wikidata.org/entity/Q15081116"
+    },
+    {
+      "name": "Peter Pellegrini",
+      "position": "head of state",
+      "country": "Slovakia",
+      "source": "http://www.wikidata.org/entity/Q17330556"
+    },
+    {
+      "name": "Félix Tshisekedi",
+      "position": "head of state",
+      "country": "Democratic Republic of the Congo",
+      "source": "http://www.wikidata.org/entity/Q29032770"
+    },
+    {
+      "name": "Joseph Aoun",
+      "position": "head of state",
+      "country": "Lebanon",
+      "source": "http://www.wikidata.org/entity/Q29033962"
+    },
+    {
+      "name": "Évariste Ndayishimiye",
+      "position": "head of state",
+      "country": "Burundi",
+      "source": "http://www.wikidata.org/entity/Q27329764"
+    },
+    {
+      "name": "Surangel Whipps Jr.",
+      "position": "head of state",
+      "country": "Palau",
+      "source": "http://www.wikidata.org/entity/Q26703072"
+    },
+    {
+      "name": "Khurelsukh Ukhnaa",
+      "position": "head of state",
+      "country": "Mongolia",
+      "source": "http://www.wikidata.org/entity/Q27058418"
+    },
+    {
+      "name": "Mahamat Déby",
+      "position": "head of state",
+      "country": "Chad",
+      "source": "http://www.wikidata.org/entity/Q16206405"
+    },
+    {
+      "name": "Samia Suluhu Hassan",
+      "position": "head of state",
+      "country": "Tanzania",
+      "source": "http://www.wikidata.org/entity/Q16193885"
+    },
+    {
+      "name": "Umaro Sissoco Embaló",
+      "position": "head of state",
+      "country": "Guinea-Bissau",
+      "source": "http://www.wikidata.org/entity/Q16855164"
+    },
+    {
+      "name": "Va'aletoa Sualauvi II",
+      "position": "head of state",
+      "country": "Samoa",
+      "source": "http://www.wikidata.org/entity/Q32014514"
+    },
+    {
+      "name": "John Woolley",
+      "position": "head of state",
+      "country": "Talossa",
+      "source": "http://www.wikidata.org/entity/Q19464383"
+    },
+    {
+      "name": "Albert I of Belgium",
+      "position": "head of state",
+      "country": "Belgian Empire",
+      "source": "http://www.wikidata.org/entity/Q55008046"
+    },
+    {
+      "name": "Halla Tómasdóttir",
+      "position": "head of state",
+      "country": "Iceland",
+      "source": "http://www.wikidata.org/entity/Q24494577"
+    },
+    {
+      "name": "Romuald Wadagni",
+      "position": "head of state",
+      "country": "Benin",
+      "source": "http://www.wikidata.org/entity/Q24951128"
+    },
+    {
+      "name": "Sadyr Japarov",
+      "position": "head of state",
+      "country": "Kyrgyzstan",
+      "source": "http://www.wikidata.org/entity/Q25597826"
+    },
+    {
+      "name": "Assimi Goïta",
+      "position": "head of state",
+      "country": "Mali",
+      "source": "http://www.wikidata.org/entity/Q98497406"
+    },
+    {
+      "name": "Taneti Maamau",
+      "position": "head of state",
+      "country": "Kiribati",
+      "source": "http://www.wikidata.org/entity/Q23034482"
+    },
+    {
+      "name": "Paolo II Bertoleoni",
+      "position": "head of state",
+      "country": "Kingdom of Tavolara",
+      "source": "http://www.wikidata.org/entity/Q19831449"
+    },
+    {
+      "name": "Carlo II Bertoleoni",
+      "position": "head of state",
+      "country": "Kingdom of Tavolara",
+      "source": "http://www.wikidata.org/entity/Q19831452"
+    },
+    {
+      "name": "Droupadi Murmu",
+      "position": "head of state",
+      "country": "India",
+      "source": "http://www.wikidata.org/entity/Q19901232"
+    },
+    {
+      "name": "Josep-Lluís Serrano Pentinat",
+      "position": "head of state",
+      "country": "Andorra",
+      "source": "http://www.wikidata.org/entity/Q93244592"
+    },
+    {
+      "name": "Javier Milei",
+      "position": "head of state",
+      "country": "Argentina",
+      "source": "http://www.wikidata.org/entity/Q52395487"
+    },
+    {
+      "name": "Nikenike Vurobaravu",
+      "position": "head of state",
+      "country": "Vanuatu",
+      "source": "http://www.wikidata.org/entity/Q113239716"
+    },
+    {
+      "name": "Adama Barrow",
+      "position": "head of state",
+      "country": "The Gambia",
+      "source": "http://www.wikidata.org/entity/Q27917049"
+    },
+    {
+      "name": "Carlos Vila Nova",
+      "position": "head of state",
+      "country": "São Tomé and Príncipe",
+      "source": "http://www.wikidata.org/entity/Q27982047"
+    },
+    {
+      "name": "Konstantinos Tasoulas",
+      "position": "head of state",
+      "country": "Greece",
+      "source": "http://www.wikidata.org/entity/Q20995518"
+    },
+    {
+      "name": "Georgette Bertin-Pourchet",
+      "position": "head of state",
+      "country": "Republic of Saugeais",
+      "source": "http://www.wikidata.org/entity/Q19831185"
+    },
+    {
+      "name": "Bernardo Arévalo de León",
+      "position": "head of state",
+      "country": "Guatemala",
+      "source": "http://www.wikidata.org/entity/Q107254030"
+    },
+    {
+      "name": "Carlo I Bertoleoni",
+      "position": "head of state",
+      "country": "Kingdom of Tavolara",
+      "source": "http://www.wikidata.org/entity/Q19831439"
+    },
+    {
+      "name": "Mariangela Bertoleoni",
+      "position": "head of state",
+      "country": "Kingdom of Tavolara",
+      "source": "http://www.wikidata.org/entity/Q19831445"
+    },
+    {
+      "name": "Pedro Alliana",
+      "position": "head of state",
+      "country": "Paraguay",
+      "source": "http://www.wikidata.org/entity/Q51885479"
+    },
+    {
+      "name": "Niels Vermeersch",
+      "position": "head of state",
+      "country": "Grand Duchy of Flandrensis",
+      "source": "http://www.wikidata.org/entity/Q19861344"
+    },
+    {
+      "name": "Tonino Bertoleoni",
+      "position": "head of state",
+      "country": "Kingdom of Tavolara",
+      "source": "http://www.wikidata.org/entity/Q19831457"
+    },
+    {
+      "name": "Irfaan Ali",
+      "position": "head of state",
+      "country": "Guyana",
+      "source": "http://www.wikidata.org/entity/Q64840184"
+    },
+    {
+      "name": "Abdel Fattah al-Burhan",
+      "position": "head of state",
+      "country": "Sudan",
+      "source": "http://www.wikidata.org/entity/Q63111184"
+    },
+    {
+      "name": "Serdar Berdimuhamedow",
+      "position": "head of state",
+      "country": "Turkmenistan",
+      "source": "http://www.wikidata.org/entity/Q51874548"
+    },
+    {
+      "name": "Anwar Ibrahim",
+      "position": "mayor",
+      "country": "Malaysia",
+      "source": "http://www.wikidata.org/entity/Q299574"
+    },
+    {
+      "name": "Christine Kangaloo",
+      "position": "head of state",
+      "country": "Trinidad and Tobago",
+      "source": "http://www.wikidata.org/entity/Q97400315"
+    },
+    {
+      "name": "Daniel Chapo",
+      "position": "head of state",
+      "country": "Mozambique",
+      "source": "http://www.wikidata.org/entity/Q97058466"
+    },
+    {
+      "name": "João Lourenço",
+      "position": "head of state",
+      "country": "Angola",
+      "source": "http://www.wikidata.org/entity/Q28650390"
+    },
+    {
+      "name": "Jonathan Austen",
+      "position": "head of state",
+      "country": "Austenasia",
+      "source": "http://www.wikidata.org/entity/Q99521435"
+    },
+    {
+      "name": "Wiliame Katonivere",
+      "position": "head of state",
+      "country": "Fiji",
+      "source": "http://www.wikidata.org/entity/Q109012733"
+    },
+    {
+      "name": "Rodrigo Paz",
+      "position": "head of state",
+      "country": "Bolivia",
+      "source": "http://www.wikidata.org/entity/Q110520817"
+    },
+    {
+      "name": "Nicos Christodoulides",
+      "position": "head of state",
+      "country": "Cyprus",
+      "source": "http://www.wikidata.org/entity/Q48905549"
+    },
+    {
+      "name": "Giuseppe Bertoleoni",
+      "position": "head of state",
+      "country": "Kingdom of Tavolara",
+      "source": "http://www.wikidata.org/entity/Q19831432"
+    },
+    {
+      "name": "Paolo I Bertoleoni",
+      "position": "head of state",
+      "country": "Kingdom of Tavolara",
+      "source": "http://www.wikidata.org/entity/Q19831437"
+    },
+    {
+      "name": "Jakov Milatović",
+      "position": "head of state",
+      "country": "Montenegro",
+      "source": "http://www.wikidata.org/entity/Q104417661"
+    },
+    {
+      "name": "Michael Bates",
+      "position": "head of state",
+      "country": "Principality of Sealand",
+      "source": "http://www.wikidata.org/entity/Q47026361"
+    },
+    {
+      "name": "Muhammad ben Suleiman",
+      "position": "head of state",
+      "country": "Taifa of Calatayud",
+      "source": "http://www.wikidata.org/entity/Q115556894"
+    },
+    {
+      "name": "Abdourahamane Tiani",
+      "position": "head of state",
+      "country": "Niger",
+      "source": "http://www.wikidata.org/entity/Q120965176"
+    },
+    {
+      "name": "Bajram Begaj",
+      "position": "head of state",
+      "country": "Albania",
+      "source": "http://www.wikidata.org/entity/Q107422711"
+    },
+    {
+      "name": "José Raúl Mulino",
+      "position": "head of state",
+      "country": "Panama",
+      "source": "http://www.wikidata.org/entity/Q108454869"
+    },
+    {
+      "name": "Daniel Noboa",
+      "position": "head of state",
+      "country": "Ecuador",
+      "source": "http://www.wikidata.org/entity/Q112075625"
+    },
+    {
+      "name": "Randy Williams",
+      "position": "head of state",
+      "country": "Slowjamastan",
+      "source": "http://www.wikidata.org/entity/Q121031365"
+    },
+    {
+      "name": "Taye Atske Selassie",
+      "position": "head of state",
+      "country": "Ethiopia",
+      "source": "http://www.wikidata.org/entity/Q124831090"
+    },
+    {
+      "name": "Mohamed al-Menfi",
+      "position": "head of state",
+      "country": "Libya",
+      "source": "http://www.wikidata.org/entity/Q105319610"
+    },
+    {
+      "name": "Bektashi Dedebabate",
+      "position": "head of state",
+      "country": "Sovereign State of the Bektashi Order",
+      "source": "http://www.wikidata.org/entity/Q108314606"
+    },
+    {
+      "name": "Dharam Gokhool",
+      "position": "head of state",
+      "country": "Mauritius",
+      "source": "http://www.wikidata.org/entity/Q131403499"
+    },
+    {
+      "name": "Pushpa Kamal Dahal",
+      "position": "mayor",
+      "country": "Nepal",
+      "source": "http://www.wikidata.org/entity/Q315500"
+    },
+    {
+      "name": "Bassirou Diomaye Faye",
+      "position": "head of state",
+      "country": "Senegal",
+      "source": "http://www.wikidata.org/entity/Q124382437"
+    },
+    {
+      "name": "Mamadi Doumbouya",
+      "position": "head of state",
+      "country": "Guinea",
+      "source": "http://www.wikidata.org/entity/Q108418519"
+    },
+    {
+      "name": "José Linhares",
+      "position": "mayor",
+      "country": "Estado Novo",
+      "source": "http://www.wikidata.org/entity/Q316200"
+    },
+    {
+      "name": "Mohamed Muizzu",
+      "position": "head of state",
+      "country": "Maldives",
+      "source": "http://www.wikidata.org/entity/Q116293030"
+    },
+    {
+      "name": "Mohammad Shahabuddin",
+      "position": "head of state",
+      "country": "Bangladesh",
+      "source": "http://www.wikidata.org/entity/Q116763154"
+    },
+    {
+      "name": "Laura Fernández Delgado",
+      "position": "head of state",
+      "country": "Costa Rica",
+      "source": "http://www.wikidata.org/entity/Q114705150"
+    },
+    {
+      "name": "Ibrahim Traoré",
+      "position": "head of state",
+      "country": "Burkina Faso",
+      "source": "http://www.wikidata.org/entity/Q114341246"
+    },
+    {
+      "name": "Carolyn Shelby",
+      "position": "head of state",
+      "country": "Ladonia",
+      "source": "http://www.wikidata.org/entity/Q111309102"
+    },
+    {
+      "name": "Michael Randrianirina",
+      "position": "head of state",
+      "country": "Madagascar",
+      "source": "http://www.wikidata.org/entity/Q136500275"
+    },
+    {
+      "name": "Edi Rama",
+      "position": "mayor",
+      "country": "Albania",
+      "source": "http://www.wikidata.org/entity/Q316901"
+    },
+    {
+      "name": "Sylvanie Burton",
+      "position": "head of state",
+      "country": "Dominica",
+      "source": "http://www.wikidata.org/entity/Q122208779"
+    },
+    {
+      "name": "Brice Clotaire Oligui Nguema",
+      "position": "head of state",
+      "country": "Gabon",
+      "source": "http://www.wikidata.org/entity/Q122067521"
+    },
+    {
+      "name": "Justina Shiroka Pula",
+      "position": "head of state",
+      "country": "Kosovo",
+      "source": "http://www.wikidata.org/entity/Q124608726"
+    },
+    {
+      "name": "Q142195374",
+      "position": "head of state",
+      "country": "Serbia",
+      "source": "http://www.wikidata.org/entity/Q142195374"
+    },
+    {
+      "name": "Transitional Presidential Council",
+      "position": "head of state",
+      "country": "Haiti",
+      "source": "http://www.wikidata.org/entity/Q124846311"
+    },
+    {
+      "name": "Nizar Amidi",
+      "position": "head of state",
+      "country": "Iraq",
+      "source": "http://www.wikidata.org/entity/Q115579547"
+    },
+    {
+      "name": "Abelardo de la Espriella",
+      "position": "head of state",
+      "country": "Colombia",
+      "source": "http://www.wikidata.org/entity/Q137204778"
+    },
+    {
+      "name": "Anthony Albanese",
+      "position": "mayor",
+      "country": "Australia",
+      "source": "http://www.wikidata.org/entity/Q335697"
+    },
+    {
+      "name": "Bart De Wever",
+      "position": "mayor",
+      "country": "Belgium",
+      "source": "http://www.wikidata.org/entity/Q336599"
+    },
+    {
+      "name": "Salman bin Abdulaziz Al Saud",
+      "position": "mayor",
+      "country": "Saudi Arabia",
+      "source": "http://www.wikidata.org/entity/Q367825"
+    },
+    {
+      "name": "Borjana Krišto",
+      "position": "mayor",
+      "country": "Bosnia and Herzegovina",
+      "source": "http://www.wikidata.org/entity/Q387491"
+    },
+    {
+      "name": "Albin Kurti",
+      "position": "mayor",
+      "country": "Kosovo",
+      "source": "http://www.wikidata.org/entity/Q441633"
+    },
+    {
+      "name": "Jennifer Geerlings-Simons",
+      "position": "mayor",
+      "country": "Suriname",
+      "source": "http://www.wikidata.org/entity/Q440403"
+    },
+    {
+      "name": "Q451791",
+      "position": "mayor",
+      "country": "Italy",
+      "source": "http://www.wikidata.org/entity/Q451791"
+    },
+    {
+      "name": "Jonas Gahr Støre",
+      "position": "mayor",
+      "country": "Norway",
+      "source": "http://www.wikidata.org/entity/Q467948"
+    },
+    {
+      "name": "Emmerson Mnangagwa",
+      "position": "mayor",
+      "country": "Zimbabwe",
+      "source": "http://www.wikidata.org/entity/Q510523"
+    },
+    {
+      "name": "Andrew Holness",
+      "position": "mayor",
+      "country": "Jamaica",
+      "source": "http://www.wikidata.org/entity/Q505200"
+    },
+    {
+      "name": "Nikolay Rumyantsev",
+      "position": "mayor",
+      "country": "Russian Empire",
+      "source": "http://www.wikidata.org/entity/Q546048"
+    },
+    {
+      "name": "Azali Assoumani",
+      "position": "mayor",
+      "country": "Comoros",
+      "source": "http://www.wikidata.org/entity/Q515602"
+    },
+    {
+      "name": "Nawaf Salam",
+      "position": "mayor",
+      "country": "Lebanon",
+      "source": "http://www.wikidata.org/entity/Q638463"
+    },
+    {
+      "name": "Kyriakos Mitsotakis",
+      "position": "mayor",
+      "country": "Greece",
+      "source": "http://www.wikidata.org/entity/Q552751"
+    },
+    {
+      "name": "Rui Duarte de Barros",
+      "position": "mayor",
+      "country": "Guinea-Bissau",
+      "source": "http://www.wikidata.org/entity/Q627337"
+    },
+    {
+      "name": "Luc Frieden",
+      "position": "mayor",
+      "country": "Luxembourg",
+      "source": "http://www.wikidata.org/entity/Q592101"
+    },
+    {
+      "name": "Friedrich Merz",
+      "position": "mayor",
+      "country": "Germany",
+      "source": "http://www.wikidata.org/entity/Q566257"
+    },
+    {
+      "name": "Nana Akufo-Addo",
+      "position": "mayor",
+      "country": "Ghana",
+      "source": "http://www.wikidata.org/entity/Q718601"
+    },
+    {
+      "name": "Micheál Martin",
+      "position": "mayor",
+      "country": "Republic of Ireland",
+      "source": "http://www.wikidata.org/entity/Q920403"
+    },
+    {
+      "name": "Gadi Eisenkot",
+      "position": "mayor",
+      "country": "Israel",
+      "source": "http://www.wikidata.org/entity/Q796885"
+    },
+    {
+      "name": "Cyril Ramaphosa",
+      "position": "mayor",
+      "country": "South Africa",
+      "source": "http://www.wikidata.org/entity/Q1148669"
+    },
+    {
+      "name": "Sitiveni Rabuka",
+      "position": "mayor",
+      "country": "Fiji",
+      "source": "http://www.wikidata.org/entity/Q981549"
+    },
+    {
+      "name": "Bongbong Marcos",
+      "position": "mayor",
+      "country": "Philippines",
+      "source": "http://www.wikidata.org/entity/Q983324"
+    },
+    {
+      "name": "Sanae Takaichi",
+      "position": "mayor",
+      "country": "Japan",
+      "source": "http://www.wikidata.org/entity/Q1705028"
+    },
+    {
+      "name": "Kristen Michal",
+      "position": "mayor",
+      "country": "Estonia",
+      "source": "http://www.wikidata.org/entity/Q1789192"
+    },
+    {
+      "name": "Ulf Kristersson",
+      "position": "mayor",
+      "country": "Sweden",
+      "source": "http://www.wikidata.org/entity/Q1780398"
+    },
+    {
+      "name": "Mindaugas Sinkevičius",
+      "position": "mayor",
+      "country": "Lithuania",
+      "source": "http://www.wikidata.org/entity/Q1936326"
+    },
+    {
+      "name": "prince-abbot",
+      "position": "mayor",
+      "country": "Principality of Seborga (historical)",
+      "source": "http://www.wikidata.org/entity/Q2063178"
+    },
+    {
+      "name": "Ivan Shcheglovitov",
+      "position": "mayor",
+      "country": "Russian Empire",
+      "source": "http://www.wikidata.org/entity/Q2027257"
+    },
+    {
+      "name": "Prabowo Subianto",
+      "position": "mayor",
+      "country": "Indonesia",
+      "source": "http://www.wikidata.org/entity/Q2107268"
+    },
+    {
+      "name": "Shehbaz Sharif",
+      "position": "mayor",
+      "country": "Pakistan",
+      "source": "http://www.wikidata.org/entity/Q2096387"
+    },
+    {
+      "name": "Joseph Boakai",
+      "position": "mayor",
+      "country": "Liberia",
+      "source": "http://www.wikidata.org/entity/Q2630483"
+    },
+    {
+      "name": "Ali Lamine Zeine",
+      "position": "mayor",
+      "country": "Niger",
+      "source": "http://www.wikidata.org/entity/Q2646711"
+    },
+    {
+      "name": "Fatima Ezzahra El Mansouri",
+      "position": "mayor",
+      "country": "Morocco",
+      "source": "http://www.wikidata.org/entity/Q3067221"
+    },
+    {
+      "name": "Lionel Zinsou",
+      "position": "mayor",
+      "country": "Benin",
+      "source": "http://www.wikidata.org/entity/Q3241966"
+    },
+    {
+      "name": "Pravind Jugnauth",
+      "position": "mayor",
+      "country": "Mauritius",
+      "source": "http://www.wikidata.org/entity/Q3401447"
+    },
+    {
+      "name": "Robert Beugré Mambé",
+      "position": "mayor",
+      "country": "Ivory Coast",
+      "source": "http://www.wikidata.org/entity/Q3434569"
+    },
+    {
+      "name": "Min Aung Hlaing",
+      "position": "mayor",
+      "country": "Myanmar",
+      "source": "http://www.wikidata.org/entity/Q3462649"
+    },
+    {
+      "name": "Bola Tinubu",
+      "position": "mayor",
+      "country": "Nigeria",
+      "source": "http://www.wikidata.org/entity/Q3510872"
+    },
+    {
+      "name": "Muhammad Shia' al-Sudani",
+      "position": "mayor",
+      "country": "Iraq",
+      "source": "http://www.wikidata.org/entity/Q3700793"
+    },
+    {
+      "name": "Akylbek Japarov",
+      "position": "mayor",
+      "country": "Kyrgyzstan",
+      "source": "http://www.wikidata.org/entity/Q4060344"
+    },
+    {
+      "name": "Mikhail Mishustin",
+      "position": "mayor",
+      "country": "Russia",
+      "source": "http://www.wikidata.org/entity/Q4298520"
+    },
+    {
+      "name": "Li Qiang",
+      "position": "mayor",
+      "country": "People's Republic of China",
+      "source": "http://www.wikidata.org/entity/Q4414390"
+    },
+    {
+      "name": "Cho Jung-tai",
+      "position": "mayor",
+      "country": "Taiwan",
+      "source": "http://www.wikidata.org/entity/Q5116472"
+    },
+    {
+      "name": "Albert Pahimi Padacké",
+      "position": "mayor",
+      "country": "Chad",
+      "source": "http://www.wikidata.org/entity/Q4710950"
+    },
+    {
+      "name": "Anatole Collinet Makosso",
+      "position": "mayor",
+      "country": "Republic of the Congo",
+      "source": "http://www.wikidata.org/entity/Q4752077"
+    },
+    {
+      "name": "Fiamē Naomi Mataʻafa",
+      "position": "mayor",
+      "country": "Samoa",
+      "source": "http://www.wikidata.org/entity/Q5446290"
+    },
+    {
+      "name": "Elijah Ngurare",
+      "position": "mayor",
+      "country": "Namibia",
+      "source": "http://www.wikidata.org/entity/Q5360975"
+    },
+    {
+      "name": "Fatafehi Fakafānua, 8th Lord Fakafānua",
+      "position": "mayor",
+      "country": "Tonga",
+      "source": "http://www.wikidata.org/entity/Q5437258"
+    },
+    {
+      "name": "Q5771800",
+      "position": "mayor",
+      "country": "Mexico",
+      "source": "http://www.wikidata.org/entity/Q5771800"
+    },
+    {
+      "name": "José Antonio Kast",
+      "position": "mayor",
+      "country": "Chile",
+      "source": "http://www.wikidata.org/entity/Q5937916"
+    },
+    {
+      "name": "Masoud Pezeshkian",
+      "position": "mayor",
+      "country": "Iran",
+      "source": "http://www.wikidata.org/entity/Q5933752"
+    },
+    {
+      "name": "Ben Do",
+      "position": "mayor",
+      "country": "Tuvalu",
+      "source": "http://www.wikidata.org/entity/Q5441662"
+    },
+    {
+      "name": "Petteri Orpo",
+      "position": "mayor",
+      "country": "Finland",
+      "source": "http://www.wikidata.org/entity/Q6029546"
+    },
+    {
+      "name": "Jeremiah Manele",
+      "position": "mayor",
+      "country": "Solomon Islands",
+      "source": "http://www.wikidata.org/entity/Q6180897"
+    },
+    {
+      "name": "Johnny Briceño",
+      "position": "mayor",
+      "country": "Belize",
+      "source": "http://www.wikidata.org/entity/Q6266369"
+    },
+    {
+      "name": "Pedro Sánchez",
+      "position": "mayor",
+      "country": "Spain",
+      "source": "http://www.wikidata.org/entity/Q6070218"
+    },
+    {
+      "name": "Kevin Baugh",
+      "position": "mayor",
+      "country": "Republic of Molossia",
+      "source": "http://www.wikidata.org/entity/Q5959278"
+    },
+    {
+      "name": "Lawrence Wong",
+      "position": "mayor",
+      "country": "Singapore",
+      "source": "http://www.wikidata.org/entity/Q6504758"
+    },
+    {
+      "name": "James Marape",
+      "position": "mayor",
+      "country": "Papua New Guinea",
+      "source": "http://www.wikidata.org/entity/Q6138903"
+    },
+    {
+      "name": "Maria Benvinda Levy",
+      "position": "mayor",
+      "country": "Mozambique",
+      "source": "http://www.wikidata.org/entity/Q6761049"
+    },
+    {
+      "name": "Mia Mottley",
+      "position": "mayor",
+      "country": "Barbados",
+      "source": "http://www.wikidata.org/entity/Q6827147"
+    },
+    {
+      "name": "Nikol Pashinyan",
+      "position": "mayor",
+      "country": "Armenia",
+      "source": "http://www.wikidata.org/entity/Q7035479"
+    },
+    {
+      "name": "Philip \"Brave\" Davis",
+      "position": "mayor",
+      "country": "The Bahamas",
+      "source": "http://www.wikidata.org/entity/Q7183082"
+    },
+    {
+      "name": "Philip J. Pierre",
+      "position": "mayor",
+      "country": "Saint Lucia",
+      "source": "http://www.wikidata.org/entity/Q7184214"
+    },
+    {
+      "name": "Tarique Rahman",
+      "position": "mayor",
+      "country": "Bangladesh",
+      "source": "http://www.wikidata.org/entity/Q7686199"
+    },
+    {
+      "name": "Tshering Tobgay",
+      "position": "mayor",
+      "country": "Bhutan",
+      "source": "http://www.wikidata.org/entity/Q7849613"
+    },
+    {
+      "name": "Wesley Simina",
+      "position": "mayor",
+      "country": "Federated States of Micronesia",
+      "source": "http://www.wikidata.org/entity/Q7984081"
+    },
+    {
+      "name": "Phạm Minh Chính",
+      "position": "mayor",
+      "country": "Vietnam",
+      "source": "http://www.wikidata.org/entity/Q10806940"
+    },
+    {
+      "name": "Abdoulkader Kamil Mohamed",
+      "position": "mayor",
+      "country": "Djibouti",
+      "source": "http://www.wikidata.org/entity/Q10522744"
+    },
+    {
+      "name": "Andrej Babiš",
+      "position": "mayor",
+      "country": "Czech Republic",
+      "source": "http://www.wikidata.org/entity/Q10819807"
+    },
+    {
+      "name": "Andrej Plenković",
+      "position": "mayor",
+      "country": "Croatia",
+      "source": "http://www.wikidata.org/entity/Q11685764"
+    },
+    {
+      "name": "Luís Montenegro",
+      "position": "mayor",
+      "country": "Portugal",
+      "source": "http://www.wikidata.org/entity/Q11764394"
+    },
+    {
+      "name": "Haitham bin Tarik Al Said",
+      "position": "mayor",
+      "country": "Oman",
+      "source": "http://www.wikidata.org/entity/Q12250314"
+    },
+    {
+      "name": "Sabah Al-Khalid Al-Sabah",
+      "position": "mayor",
+      "country": "Kuwait",
+      "source": "http://www.wikidata.org/entity/Q12219691"
+    },
+    {
+      "name": "Ali Asadov",
+      "position": "mayor",
+      "country": "Azerbaijan",
+      "source": "http://www.wikidata.org/entity/Q12850075"
+    },
+    {
+      "name": "Hun Manet",
+      "position": "mayor",
+      "country": "Cambodia",
+      "source": "http://www.wikidata.org/entity/Q13024351"
+    },
+    {
+      "name": "Paetongtarn Shinawatra",
+      "position": "mayor",
+      "country": "Thailand",
+      "source": "http://www.wikidata.org/entity/Q13026319"
+    },
+    {
+      "name": "Kokhir Rasulzoda",
+      "position": "mayor",
+      "country": "Tajikistan",
+      "source": "http://www.wikidata.org/entity/Q15222839"
+    },
+    {
+      "name": "Nasry Asfura",
+      "position": "mayor",
+      "country": "Honduras",
+      "source": "http://www.wikidata.org/entity/Q16146159"
+    },
+    {
+      "name": "Patrick Herminie",
+      "position": "mayor",
+      "country": "Seychelles",
+      "source": "http://www.wikidata.org/entity/Q16190544"
+    },
+    {
+      "name": "Bob Loughman",
+      "position": "mayor",
+      "country": "Vanuatu",
+      "source": "http://www.wikidata.org/entity/Q16190741"
+    },
+    {
+      "name": "Lazarus Chakwera",
+      "position": "mayor",
+      "country": "Malawi",
+      "source": "http://www.wikidata.org/entity/Q16202782"
+    },
+    {
+      "name": "Samia Suluhu Hassan",
+      "position": "mayor",
+      "country": "Tanzania",
+      "source": "http://www.wikidata.org/entity/Q16193885"
+    },
+    {
+      "name": "Patrice Talon",
+      "position": "mayor",
+      "country": "Benin",
+      "source": "http://www.wikidata.org/entity/Q16669148"
+    },
+    {
+      "name": "Luis Abinader",
+      "position": "mayor",
+      "country": "Dominican Republic",
+      "source": "http://www.wikidata.org/entity/Q16594097"
+    },
+    {
+      "name": "Pak Thae-song",
+      "position": "mayor",
+      "country": "North Korea",
+      "source": "http://www.wikidata.org/entity/Q16905281"
+    },
+    {
+      "name": "Gaston Browne",
+      "position": "mayor",
+      "country": "Antigua and Barbuda",
+      "source": "http://www.wikidata.org/entity/Q17177542"
+    },
+    {
+      "name": "Nayib Bukele",
+      "position": "mayor",
+      "country": "El Salvador",
+      "source": "http://www.wikidata.org/entity/Q17712353"
+    },
+    {
+      "name": "Edgar Lungu",
+      "position": "mayor",
+      "country": "Zambia",
+      "source": "http://www.wikidata.org/entity/Q18352991"
+    },
+    {
+      "name": "Yamandú Orsi",
+      "position": "mayor",
+      "country": "Uruguay",
+      "source": "http://www.wikidata.org/entity/Q19946921"
+    },
+    {
+      "name": "Sébastien Lecornu",
+      "position": "mayor",
+      "country": "France",
+      "source": "http://www.wikidata.org/entity/Q20089181"
+    },
+    {
+      "name": "Q20055561",
+      "position": "mayor",
+      "country": "realm of the United Kingdom",
+      "source": "http://www.wikidata.org/entity/Q20055561"
+    },
+    {
+      "name": "Hilda Heine",
+      "position": "mayor",
+      "country": "Marshall Islands",
+      "source": "http://www.wikidata.org/entity/Q20090884"
+    },
+    {
+      "name": "Mohammad Mustafa",
+      "position": "mayor",
+      "country": "Palestine",
+      "source": "http://www.wikidata.org/entity/Q20423278"
+    },
+    {
+      "name": "Xavier Espot Zamora",
+      "position": "mayor",
+      "country": "Andorra",
+      "source": "http://www.wikidata.org/entity/Q21001195"
+    },
+    {
+      "name": "Bah Oury",
+      "position": "mayor",
+      "country": "Guinea",
+      "source": "http://www.wikidata.org/entity/Q22209348"
+    },
+    {
+      "name": "Taneti Maamau",
+      "position": "mayor",
+      "country": "Kiribati",
+      "source": "http://www.wikidata.org/entity/Q23034482"
+    },
+    {
+      "name": "Lena De Winne",
+      "position": "mayor",
+      "country": "Asgardia",
+      "source": "http://www.wikidata.org/entity/Q22246860"
+    },
+    {
+      "name": "Mohammed bin Abdulrahman Al Thani",
+      "position": "mayor",
+      "country": "Qatar",
+      "source": "http://www.wikidata.org/entity/Q23020336"
+    },
+    {
+      "name": "David Sengeh",
+      "position": "mayor",
+      "country": "Sierra Leone",
+      "source": "http://www.wikidata.org/entity/Q23728768"
+    },
+    {
+      "name": "Sooronbay Jeenbekov",
+      "position": "mayor",
+      "country": "Kyrgyzstan",
+      "source": "http://www.wikidata.org/entity/Q23810819"
+    },
+    {
+      "name": "Sadyr Japarov",
+      "position": "mayor",
+      "country": "Kyrgyzstan",
+      "source": "http://www.wikidata.org/entity/Q25597826"
+    },
+    {
+      "name": "Rumen Radev",
+      "position": "mayor",
+      "country": "Bulgaria",
+      "source": "http://www.wikidata.org/entity/Q26257557"
+    },
+    {
+      "name": "Surangel Whipps Jr.",
+      "position": "mayor",
+      "country": "Palau",
+      "source": "http://www.wikidata.org/entity/Q26703072"
+    },
+    {
+      "name": "Abdalla Hamdok",
+      "position": "mayor",
+      "country": "Sudan",
+      "source": "http://www.wikidata.org/entity/Q27654948"
+    },
+    {
+      "name": "Adama Barrow",
+      "position": "mayor",
+      "country": "The Gambia",
+      "source": "http://www.wikidata.org/entity/Q27917049"
+    },
+    {
+      "name": "João Lourenço",
+      "position": "mayor",
+      "country": "Angola",
+      "source": "http://www.wikidata.org/entity/Q28650390"
+    },
+    {
+      "name": "Irakli Kobakhidze",
+      "position": "mayor",
+      "country": "Georgia",
+      "source": "http://www.wikidata.org/entity/Q27885302"
+    },
+    {
+      "name": "Godwin Friday",
+      "position": "mayor",
+      "country": "Saint Vincent and the Grenadines",
+      "source": "http://www.wikidata.org/entity/Q28319076"
+    },
+    {
+      "name": "Rob Jetten",
+      "position": "mayor",
+      "country": "Kingdom of the Netherlands",
+      "source": "http://www.wikidata.org/entity/Q28860866"
+    },
+    {
+      "name": "Christophe Mirmand",
+      "position": "mayor",
+      "country": "Monaco",
+      "source": "http://www.wikidata.org/entity/Q29934395"
+    },
+    {
+      "name": "Sapar Isakov",
+      "position": "mayor",
+      "country": "Kyrgyzstan",
+      "source": "http://www.wikidata.org/entity/Q29865128"
+    },
+    {
+      "name": "Justin Sun",
+      "position": "mayor",
+      "country": "Liberland",
+      "source": "http://www.wikidata.org/entity/Q30948807"
+    },
+    {
+      "name": "Đuro Macut",
+      "position": "mayor",
+      "country": "Serbia",
+      "source": "http://www.wikidata.org/entity/Q42478807"
+    },
+    {
+      "name": "Robert Abela",
+      "position": "mayor",
+      "country": "Malta",
+      "source": "http://www.wikidata.org/entity/Q37860840"
+    },
+    {
+      "name": "Muhammetkaliy Abulgaziyev",
+      "position": "mayor",
+      "country": "Kyrgyzstan",
+      "source": "http://www.wikidata.org/entity/Q37777535"
+    },
+    {
+      "name": "Hristijan Mickoski",
+      "position": "mayor",
+      "country": "North Macedonia",
+      "source": "http://www.wikidata.org/entity/Q46675558"
+    },
+    {
+      "name": "Nicos Christodoulides",
+      "position": "mayor",
+      "country": "Cyprus",
+      "source": "http://www.wikidata.org/entity/Q48905549"
+    },
+    {
+      "name": "Pedro Alliana",
+      "position": "mayor",
+      "country": "Paraguay",
+      "source": "http://www.wikidata.org/entity/Q51885479"
+    },
+    {
+      "name": "Abiy Ahmed",
+      "position": "mayor",
+      "country": "Ethiopia",
+      "source": "http://www.wikidata.org/entity/Q50365049"
+    },
+    {
+      "name": "Serdar Berdimuhamedow",
+      "position": "mayor",
+      "country": "Turkmenistan",
+      "source": "http://www.wikidata.org/entity/Q51874548"
+    },
+    {
+      "name": "Javier Milei",
+      "position": "mayor",
+      "country": "Argentina",
+      "source": "http://www.wikidata.org/entity/Q52395487"
+    },
+    {
+      "name": "Mostafa Madbouly",
+      "position": "mayor",
+      "country": "Egypt",
+      "source": "http://www.wikidata.org/entity/Q54901515"
+    },
+    {
+      "name": "Han Seong-sook",
+      "position": "mayor",
+      "country": "South Korea",
+      "source": "http://www.wikidata.org/entity/Q55082182"
+    },
+    {
+      "name": "Alexander Turchyn",
+      "position": "mayor",
+      "country": "Belarus",
+      "source": "http://www.wikidata.org/entity/Q56235580"
+    },
+    {
+      "name": "Joseph Ngute",
+      "position": "mayor",
+      "country": "Cameroon",
+      "source": "http://www.wikidata.org/entity/Q60441515"
+    },
+    {
+      "name": "Nabbanja Robinah",
+      "position": "mayor",
+      "country": "Uganda",
+      "source": "http://www.wikidata.org/entity/Q62481397"
+    },
+    {
+      "name": "Christian Stocker",
+      "position": "mayor",
+      "country": "Austria",
+      "source": "http://www.wikidata.org/entity/Q64576653"
+    },
+    {
+      "name": "Ilunga Ilunkamba Sylvestre",
+      "position": "mayor",
+      "country": "Democratic Republic of the Congo",
+      "source": "http://www.wikidata.org/entity/Q63967715"
+    },
+    {
+      "name": "Moctar Ould Djay",
+      "position": "mayor",
+      "country": "Mauritania",
+      "source": "http://www.wikidata.org/entity/Q66793577"
+    },
+    {
+      "name": "Salem Saleh bin Braik",
+      "position": "mayor",
+      "country": "Yemen",
+      "source": "http://www.wikidata.org/entity/Q68837007"
+    },
+    {
+      "name": "Christopher Luxon",
+      "position": "mayor",
+      "country": "New Zealand",
+      "source": "http://www.wikidata.org/entity/Q74370310"
+    },
+    {
+      "name": "Manuel Marrero Cruz",
+      "position": "mayor",
+      "country": "Cuba",
+      "source": "http://www.wikidata.org/entity/Q79358625"
+    },
+    {
+      "name": "Félix Moloua",
+      "position": "mayor",
+      "country": "Central African Republic",
+      "source": "http://www.wikidata.org/entity/Q88310768"
+    },
+    {
+      "name": "Kubatbek Boronov",
+      "position": "mayor",
+      "country": "Kyrgyzstan",
+      "source": "http://www.wikidata.org/entity/Q96338578"
+    },
+    {
+      "name": "Jafar Hassan",
+      "position": "mayor",
+      "country": "Jordan",
+      "source": "http://www.wikidata.org/entity/Q97011032"
+    },
+    {
+      "name": "Hugo Chávez",
+      "position": "mayor",
+      "country": "Guyana",
+      "source": "http://www.wikidata.org/entity/Q98053664"
+    },
+    {
+      "name": "Harini Amarasuriya",
+      "position": "mayor",
+      "country": "Sri Lanka",
+      "source": "http://www.wikidata.org/entity/Q98298397"
+    },
+    {
+      "name": "Milojko Spajić",
+      "position": "mayor",
+      "country": "Montenegro",
+      "source": "http://www.wikidata.org/entity/Q101225458"
+    },
+    {
+      "name": "Artyom Novikov",
+      "position": "mayor",
+      "country": "Kyrgyzstan",
+      "source": "http://www.wikidata.org/entity/Q101751482"
+    },
+    {
+      "name": "Abd al-Hamid Al-Dabiba",
+      "position": "mayor",
+      "country": "Libya",
+      "source": "http://www.wikidata.org/entity/Q105319569"
+    },
+    {
+      "name": "Ulukbek Maripov",
+      "position": "mayor",
+      "country": "Kyrgyzstan",
+      "source": "http://www.wikidata.org/entity/Q105277058"
+    },
+    {
+      "name": "Sonexay Siphandone",
+      "position": "mayor",
+      "country": "Laos",
+      "source": "http://www.wikidata.org/entity/Q104914585"
+    },
+    {
+      "name": "Gervais Ndirakobuca",
+      "position": "mayor",
+      "country": "Burundi",
+      "source": "http://www.wikidata.org/entity/Q107136851"
+    },
+    {
+      "name": "Bernardo Arévalo de León",
+      "position": "mayor",
+      "country": "Guatemala",
+      "source": "http://www.wikidata.org/entity/Q107254030"
+    },
+    {
+      "name": "José Raúl Mulino",
+      "position": "mayor",
+      "country": "Panama",
+      "source": "http://www.wikidata.org/entity/Q108454869"
+    },
+    {
+      "name": "Mohammad Hasan Akhund",
+      "position": "mayor",
+      "country": "Afghanistan",
+      "source": "http://www.wikidata.org/entity/Q108444479"
+    },
+    {
+      "name": "Sarra Zaafrani",
+      "position": "mayor",
+      "country": "Tunisia",
+      "source": "http://www.wikidata.org/entity/Q108892374"
+    },
+    {
+      "name": "Kristrún Mjöll Frostadóttir",
+      "position": "mayor",
+      "country": "Iceland",
+      "source": "http://www.wikidata.org/entity/Q108856371"
+    },
+    {
+      "name": "Raffaella Petrini",
+      "position": "mayor",
+      "country": "Vatican City",
+      "source": "http://www.wikidata.org/entity/Q109385659"
+    },
+    {
+      "name": "Rodrigo Paz",
+      "position": "mayor",
+      "country": "Bolivia",
+      "source": "http://www.wikidata.org/entity/Q110520817"
+    },
+    {
+      "name": "Uchral Nyam-Osor",
+      "position": "mayor",
+      "country": "Mongolia",
+      "source": "http://www.wikidata.org/entity/Q110962738"
+    },
+    {
+      "name": "Daniel Noboa",
+      "position": "mayor",
+      "country": "Ecuador",
+      "source": "http://www.wikidata.org/entity/Q112075625"
+    },
+    {
+      "name": "Hamza Abdi Barre",
+      "position": "mayor",
+      "country": "Somalia",
+      "source": "http://www.wikidata.org/entity/Q112598575"
+    },
+    {
+      "name": "Dickon Mitchell",
+      "position": "mayor",
+      "country": "Grenada",
+      "source": "http://www.wikidata.org/entity/Q112679881"
+    },
+    {
+      "name": "Adylbek Kasymaliev",
+      "position": "mayor",
+      "country": "Kyrgyzstan",
+      "source": "http://www.wikidata.org/entity/Q112703041"
+    },
+    {
+      "name": "Terrance Drew",
+      "position": "mayor",
+      "country": "Saint Kitts and Nevis",
+      "source": "http://www.wikidata.org/entity/Q113443525"
+    },
+    {
+      "name": "Abdoulaye Maïga",
+      "position": "mayor",
+      "country": "Mali",
+      "source": "http://www.wikidata.org/entity/Q113577661"
+    },
+    {
+      "name": "Laura Fernández Delgado",
+      "position": "mayor",
+      "country": "Costa Rica",
+      "source": "http://www.wikidata.org/entity/Q114705150"
+    },
+    {
+      "name": "Sam Matekane",
+      "position": "mayor",
+      "country": "Lesotho",
+      "source": "http://www.wikidata.org/entity/Q114588964"
+    },
+    {
+      "name": "Apollinaire Joachim Kyélem de Tambèla",
+      "position": "mayor",
+      "country": "Burkina Faso",
+      "source": "http://www.wikidata.org/entity/Q114835874"
+    },
+    {
+      "name": "Andris Kulbergs",
+      "position": "mayor",
+      "country": "Latvia",
+      "source": "http://www.wikidata.org/entity/Q115604300"
+    },
+    {
+      "name": "Mohamed Muizzu",
+      "position": "mayor",
+      "country": "Maldives",
+      "source": "http://www.wikidata.org/entity/Q116293030"
+    },
+    {
+      "name": "Luca Niculescu",
+      "position": "mayor",
+      "country": "Romania",
+      "source": "http://www.wikidata.org/entity/Q121140873"
+    },
+    {
+      "name": "Edeupa Yerimin",
+      "position": "mayor",
+      "country": "Eswatini",
+      "source": "http://www.wikidata.org/entity/Q123342092"
+    },
+    {
+      "name": "Olzhas Bektenov",
+      "position": "mayor",
+      "country": "Kazakhstan",
+      "source": "http://www.wikidata.org/entity/Q124436646"
+    },
+    {
+      "name": "Serhii Koretskyi",
+      "position": "mayor",
+      "country": "Ukraine",
+      "source": "http://www.wikidata.org/entity/Q124101558"
+    },
+    {
+      "name": "Bassirou Diomaye Faye",
+      "position": "mayor",
+      "country": "Senegal",
+      "source": "http://www.wikidata.org/entity/Q124382437"
+    },
+    {
+      "name": "Q124488292",
+      "position": "mayor",
+      "country": "Hungary",
+      "source": "http://www.wikidata.org/entity/Q124488292"
+    },
+    {
+      "name": "Manuel Osa Nsue Nsua",
+      "position": "mayor",
+      "country": "Equatorial Guinea",
+      "source": "http://www.wikidata.org/entity/Q129263796"
+    },
+    {
+      "name": "Brigitte Haas",
+      "position": "mayor",
+      "country": "Liechtenstein",
+      "source": "http://www.wikidata.org/entity/Q129676165"
+    },
+    {
+      "name": "Alix Didier Fils-Aimé",
+      "position": "mayor",
+      "country": "Haiti",
+      "source": "http://www.wikidata.org/entity/Q131140314"
+    },
+    {
+      "name": "Américo Ramos",
+      "position": "mayor",
+      "country": "São Tomé and Príncipe",
+      "source": "http://www.wikidata.org/entity/Q131749390"
+    },
+    {
+      "name": "Sifi Ghrieb",
+      "position": "mayor",
+      "country": "Algeria",
+      "source": "http://www.wikidata.org/entity/Q133540883"
+    },
+    {
+      "name": "Justin Nsengiyumva",
+      "position": "mayor",
+      "country": "Rwanda",
+      "source": "http://www.wikidata.org/entity/Q135454730"
+    },
+    {
+      "name": "Mamitiana Rajaonarison",
+      "position": "mayor",
+      "country": "Madagascar",
+      "source": "http://www.wikidata.org/entity/Q138678989"
+    },
+    {
+      "name": "Abelardo de la Espriella",
+      "position": "mayor",
+      "country": "Colombia",
+      "source": "http://www.wikidata.org/entity/Q137204778"
+    },
+    {
+      "name": "Francisco Carvalho",
+      "position": "mayor",
+      "country": "Cape Verde",
+      "source": "http://www.wikidata.org/entity/Q139594211"
+    },
+    {
+      "name": "Gemma Arias-Vasquez",
+      "position": "mayor",
+      "country": "Gibraltar",
+      "source": "http://www.wikidata.org/entity/Q140680112"
+    },
+    {
+      "name": "Vasile Tofan",
+      "position": "mayor",
+      "country": "Moldova",
+      "source": "http://www.wikidata.org/entity/Q140480413"
+    }
+  ]
 }

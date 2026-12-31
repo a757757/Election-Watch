@@ -1,9 +1,70 @@
 {
-  "updated_at": null,
+  "updated_at": "2026-12-31T22:47:47.996928+00:00",
   "source": "ADAFP Pan-African Polls",
   "source_url": "https://polls.adafp.org/",
   "license": "CC BY 4.0",
   "attribution": "ADAFP Pan-African Polls and Elections Data Platform",
   "coverage_note": "Pan-African dataset. Voting-intention polling coverage is limited and is not a global polling feed.",
-  "polls": []
+  "polls": [
+    {
+      "id": "1",
+      "country": null,
+      "pollster": null,
+      "field_start": "2026-08-25",
+      "field_end": "2026-09-17",
+      "published_at": "2026-10-20T14:06:38+00:00",
+      "sample_size": 5001,
+      "sponsor": null,
+      "question": null,
+      "source_url": "https://specialprojects.news24.com/elections-poll-26/index.html",
+      "source_name": "ADAFP Pan-African Polls",
+      "results": [],
+      "raw": {
+        "id": 1,
+        "country_iso2": "ZA",
+        "country_name_en": "South Africa",
+        "pollster_name": "News24",
+        "commissioner": "SABI Strategy Group",
+        "fieldwork_start": "2026-08-25",
+        "fieldwork_end": "2026-09-17",
+        "sample_size": 5001,
+        "margin_of_error": "3.20",
+        "interview_mode": "phone",
+        "question_wording": "If the local government elections were ytaking place today, which party would you vote for ?",
+        "trust_level": 2,
+        "published_at": "2026-10-20T14:06:38+00:00",
+        "source_url": "https://specialprojects.news24.com/elections-poll-26/index.html"
+      }
+    },
+    {
+      "id": "2",
+      "country": null,
+      "pollster": null,
+      "field_start": "2025-03-27",
+      "field_end": "2025-04-03",
+      "published_at": "2026-10-20T14:04:18+00:00",
+      "sample_size": 807,
+      "sponsor": null,
+      "question": null,
+      "source_url": "WWW.IRR.ORG.ZA",
+      "source_name": "ADAFP Pan-African Polls",
+      "results": [],
+      "raw": {
+        "id": 2,
+        "country_iso2": "ZA",
+        "country_name_en": "South Africa",
+        "pollster_name": "Institute of Race Relations",
+        "commissioner": null,
+        "fieldwork_start": "2025-03-27",
+        "fieldwork_end": "2025-04-03",
+        "sample_size": 807,
+        "margin_of_error": "4.00",
+        "interview_mode": "phone",
+        "question_wording": "If a national election was held today, which party would you vote for?",
+        "trust_level": 3,
+        "published_at": "2026-10-20T14:04:18+00:00",
+        "source_url": "WWW.IRR.ORG.ZA"
+      }
+    }
+  ]
 }
