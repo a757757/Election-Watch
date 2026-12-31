@@ -160,6 +160,14 @@ def main():
             "note": "Coverage status refers only to the Manifesto Project dataset, not to whether this country has political positions or manifestos."
         })
 
+    # Preserve manually researched, source-verified entries. The bulk manifesto
+    # importer must never erase curated leader statements, votes or policy records.
+    existing_path = ROOT / "data/policies.json"
+    try:
+        existing = json.loads(existing_path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        existing = {}
+
     output = {
         "updated_at": dt.datetime.now(dt.timezone.utc).isoformat(),
         "source": "Manifesto Project Main Dataset",
@@ -168,7 +176,8 @@ def main():
         "coverage_note": "Comparative party-manifesto coding, not a live feed of politicians' personal statements. Dataset covers a subset of countries and parties; uncovered countries are explicitly marked.",
         "methodology": "Manifesto Project codes quasi-sentences in party election programmes into policy categories. Percentages represent the share of coded manifesto content, not policy support/opposition, implementation, or personal beliefs.",
         "manifesto_emphasis": records,
-        "curated_positions": [],
+        "curated_positions": existing.get("curated_positions", []),
+        "source_policy": existing.get("source_policy", {}),
         "country_coverage": coverage
     }
     target = ROOT / "data/policies.json"
