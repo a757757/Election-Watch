@@ -1,41 +1,50 @@
 # Election Watch
 
-A source-led global political and election information platform.
+Source-led global election and political information project.
 
-## Live data connections
+## Election and polling refresh
 
-- **Global Election Index**: public REST API for national elections and referendums. Election Watch refreshes the feed every six hours and keeps records for recently passed dates as well as upcoming elections. Data is CC BY 4.0 and attributed to Global Election Index.
-- **ADAFP Pan-African Polls**: public API for published polling records. The connected feed is regional, with voting-intention coverage limited to the countries and polls the provider has published. It is not a global poll feed. Data is CC BY 4.0 and attributed to ADAFP.
-- **Wikidata**: weekly discovery index for heads of state and government only. It is not authoritative and is not a complete cabinet or parliament feed.
+The GitHub Actions workflow checks the Global Election Index election feed and ADAFP published poll feed every six hours. It preserves the last good data snapshot if a provider is unavailable. It retries the Git push from the newest main branch if another update arrives during a run.
 
-## Refresh and limitations
+- Election data: Global Election Index, https://electionindex.org/
+- Polling data: ADAFP Pan-African Polls, https://polls.adafp.org/
+- Coverage is limited by what each upstream provider publishes. No missing poll or election date is invented.
 
-The GitHub Actions workflow is scheduled every six hours. GitHub may delay scheduled jobs, and the site can only update after a workflow successfully fetches the upstream source and commits changed JSON. A scheduled workflow is not a guarantee of instant breaking-news detection. Users should check the source links, particularly when an election date changes or voting is underway.
+## Policy positions and manifesto evidence
 
-The election feed is primarily national-level. Local elections and snap elections may be absent or added after announcement. The UI marks past election dates as past and does not treat them as future events; a passed date is not itself a verified result.
+`scripts/refresh_policies.py` imports the Manifesto Project Main Dataset (currently pinned to MPDS2026a) into `data/policies.json`. The dataset provides comparable human-coded party manifesto content across a subset of countries and parties. It does **not** cover every country and does not establish the personal views of individual politicians.
 
-The open poll feed currently covers Africa, and actual voting-intention poll coverage is narrower than the election calendar. No polls are fabricated to fill countries with missing data. Poll figures are kept separate from vote counts and certified results. No win probabilities are generated without a documented validated model.
+To enable it:
+1. Register for a free research account at https://manifesto-project.wzb.eu/.
+2. Generate an API key in your profile.
+3. In GitHub, open Settings -> Secrets and variables -> Actions -> New repository secret.
+4. Name the secret `MANIFESTO_API_KEY` and paste the key as its value.
+5. Run the **Election Watch data refresh** workflow once from the Actions tab.
 
-## Policies and political positions
+The importer writes manifesto topic percentages, party, country, election date, dataset version, source attribution and a coverage status for every country listed in `data/countries.json`. Percentages are topic emphasis in coded manifesto text; they are not a claim that a party supports or will implement the topic.
 
-`data/policies.json` is the curated evidence dataset. It is intentionally not auto-filled from party labels or inferred ideology. Each record must include the political actor, topic, date, fact type (public statement, manifesto promise, parliamentary vote, enacted policy or measured outcome), a factual description and source URL. It is currently an empty starter dataset: country-by-country policy research and verification still needs to be populated.
+The site separately supports curated leader/minister statements, manifesto promises, parliamentary votes and enacted policies in `curated_positions`. Those require individual primary-source verification and are not fabricated from manifesto category scores.
 
 ## Legal records
 
-`data/legal.json` is the curated legal-record dataset. It is currently an empty starter dataset. Entries must cite the issuing body and distinguish allegations, investigations, warrants, indictments, pending proceedings, official findings, final judgments and convictions. An empty record set is not evidence that no proceedings exist.
+`data/legal.json` remains a curated dataset. Entries must distinguish allegations, investigations, warrants, indictments, pending proceedings, official findings, final judgments and convictions. Empty coverage does not mean no proceedings exist.
 
-## Coverage priorities
+## Leadership
 
-Major powers: leaders, cabinet, senior foreign/defence officials, party leaders, parliamentary leadership and broad legislature records where structured sources are available.
-Other countries: national leaders, key ministers, major party leaders and influential legislators.
+Wikidata's Query Service was rate-limiting requests during the last workflow run. The six-hour workflow no longer depends on that service, so its outage cannot break election/poll/policy updates. The existing leadership discovery script remains available for a separate later integration.
 
 ## Editorial standards
 
-- Record what politicians state, promise, vote for and implement as separate fact types.
-- Public support for Israeli government policy/actions is placed in Pros & Cons under the site's declared editorial classification, supported by exact statements/votes and relevant UN context. This classification is not proof of personal criminal responsibility.
-- Distinguish direct campaign contributions, independent expenditures, Super PAC spending, endorsements and individual donors.
-- Never invent election dates, polling figures, vote shares, policy positions or legal findings.
+- Separate public statements, manifesto promises, votes, enacted policies and measured outcomes.
+- Do not infer personal motives or personal beliefs from party labels.
+- Publicly documented support for Israeli government policy/actions is classified in Pros & Cons under the site's declared editorial rule, with exact evidence; it is not proof of personal criminal responsibility.
+- Distinguish direct contributions, independent expenditures, Super PAC spending and individual donors.
+- Never invent polls, election dates, positions or legal findings.
 
-## Deployment
+## Sources and methodology
 
-Serve the repository root with a static web server. Deploy on Netlify or GitHub Pages. Enable GitHub Actions in repository settings. The site is static and the browser fetches the latest committed JSON without reusing a stale cached copy.
+- Manifesto Project API documentation: https://gitlab.manifestoproject.wzb.eu/information/documents/api
+- Manifesto Project dataset: https://manifesto-project.wzb.eu/datasets
+- IPU Parline API: https://data.ipu.org/data-tools/api/
+- Wikidata EveryPolitician project: https://www.wikidata.org/wiki/Wikidata:EveryPolitician
+- OpenSanctions PEP dataset: https://www.opensanctions.org/datasets/wd_peps/
