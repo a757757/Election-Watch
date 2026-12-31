@@ -1,5 +1,9 @@
 name: Election Watch data refresh
 on:
+  push:
+    paths:
+      - 'scripts/refresh_public_data.py'
+      - '.github/workflows/weekly-refresh.yml'
   schedule:
     - cron: "13 */6 * * *"
   workflow_dispatch:
