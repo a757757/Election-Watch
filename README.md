@@ -35,6 +35,20 @@ The site’s rule classifies documented public support for Israeli government po
 
 Manually researched entries live in `curated_positions` inside `data/policies.json`. The automated Manifesto Project importer preserves those records and must not overwrite them.
 
+
+## Individual leader and minister evidence files
+
+The site loads two leadership sources:
+
+- `data/leaders.json`: discovery of heads of state and heads of government. Wikidata is only a discovery index and must not be treated as authoritative. The corrected query excludes dissolved country entities and deceased people, and separates head-of-state from head-of-government roles.
+- `data/officials.json`: curated senior ministers and presidential envoys whose office or role is identified in a cited source. This file is separate so the automated leadership refresh cannot overwrite it.
+
+Run **Refresh verified leadership index** from GitHub Actions to refresh the national head-of-state/head-of-government discovery index. It also runs weekly. The query does not provide a complete minister, mayor or legislature directory.
+
+The curated policy dataset now contains 76 sourced records as of 1 January 2027, including a first batch of leader- and minister-specific entries. The website shows an individual evidence-file count and does not automatically assign a country's entire record to every officeholder. Coverage is still incomplete: the target of 10–20 verified records for every president, prime minister and major minister has **not** been reached. The number shown on each profile is the number of records actually linked to that individual, not a completeness score.
+
+Policy cards identify the evidence type (for example, signed law, public statement, government action, court ruling or proposal). A proposal is not displayed as an implemented policy; a government action is not automatically attributed to an individual unless the source supports that link. Records should link to the original report or primary document, include a verification note, and be updated when later events change their status.
+
 ## Legal records
 
 `data/legal.json` remains a curated dataset. Entries must distinguish allegations, investigations, warrants, indictments, pending proceedings, official findings, final judgments and convictions. Empty coverage does not mean no proceedings exist.
