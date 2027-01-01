@@ -694,20 +694,6 @@
       "verification_note": "The revenue figure is an administration claim, not independently verified in this entry."
     },
     {
-      "country": "United States",
-      "person": "Donald Trump",
-      "topic": "Women’s health division and White House task force",
-      "fact_type": "Executive order",
-      "date": "2026-10-19",
-      "classification": "record",
-      "description": "Trump signed an executive order establishing a dedicated women’s health division within the National Institutes of Health and a White House task force to coordinate research and policy. The initiative was publicly promoted by the administration; the entry records its establishment, not its eventual health outcomes.",
-      "source_name": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/sitemap.xml/page/28261?yyyy%2F=2025%2Fpage%2F28245",
-      "last_verified": "2027-01-01",
-      "evidence_type": "Reported executive order",
-      "verification_note": "The source is an Al Jazeera sitemap extract; replace with the direct article URL before treating as a fully verified dossier item."
-    },
-    {
       "country": "China",
       "person": "Xi Jinping",
       "topic": "Ethnic unity law",
