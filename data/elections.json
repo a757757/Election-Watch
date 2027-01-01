@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T06:45:50.243877+00:00",
+  "updated_at": "2027-01-01T19:47:16.583022+00:00",
   "source": "Global Election Index",
   "source_url": "https://electionindex.org/",
   "license": "CC BY 4.0",
@@ -14,7 +14,7 @@
       "status": "final-expected",
       "source_url": "https://electionindex.org/election/palestine-legislative-2026",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243466+00:00",
+      "last_seen": "2027-01-01T19:47:16.582558+00:00",
       "raw": {
         "id": "palestine-legislative-2026",
         "country": "PS",
@@ -378,7 +378,7 @@
       "status": "final-expected",
       "source_url": "https://electionindex.org/election/taiwan-referendum-2026",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243487+00:00",
+      "last_seen": "2027-01-01T19:47:16.582577+00:00",
       "raw": {
         "id": "taiwan-referendum-2026",
         "country": "TW",
@@ -395,7 +395,7 @@
         "status": "final-expected",
         "last_verified_at": "2026-10-02T12:00:00Z",
         "stale": true,
-        "stale_reason": "not re-verified for 90 days",
+        "stale_reason": "not re-verified for 91 days",
         "provenance": {
           "from": "researcher agent 2026-10-02: CEC announcement 中選務字第1153150284號 of 28 Aug 2026 (web.cec.gov.tw), Referendum Act arts. 15, 17, 23, 29-31, 47-52 (law.moj.gov.tw, as amended 3 Dec 2025), CEC 2025 Referendum No. 21 result page, completion-time sheet and announcement 中選綜字第1143050338號 of 29 Aug 2025; researcher agent 2026-10-28: exit-poll check (queue §9)",
           "licence": "CC BY 4.0 (Election Index)"
@@ -696,7 +696,7 @@
       "status": "finalising",
       "source_url": "https://electionindex.org/election/spain-general-2026",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243492+00:00",
+      "last_seen": "2027-01-01T19:47:16.582583+00:00",
       "raw": {
         "id": "spain-general-2026",
         "country": "ES",
@@ -1373,7 +1373,7 @@
       "status": "counting",
       "source_url": "https://electionindex.org/election/switzerland-referendum-2026-11",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243498+00:00",
+      "last_seen": "2027-01-01T19:47:16.582590+00:00",
       "raw": {
         "id": "switzerland-referendum-2026-11",
         "country": "CH",
@@ -1673,9 +1673,9 @@
                 "first_live_at": "2026-11-29T11:00:25Z",
                 "last_changed_at": "2026-12-01T14:30:25Z",
                 "changes": 15,
-                "last_checked_at": "2027-01-01T06:45:25Z",
+                "last_checked_at": "2027-01-01T19:45:25Z",
                 "last_status": 200,
-                "checks": 3160
+                "checks": 3212
               }
             ],
             "government": null,
@@ -1871,9 +1871,9 @@
                 "first_live_at": "2026-11-29T11:00:25Z",
                 "last_changed_at": "2026-12-01T14:30:25Z",
                 "changes": 15,
-                "last_checked_at": "2027-01-01T06:45:25Z",
+                "last_checked_at": "2027-01-01T19:45:25Z",
                 "last_status": 200,
-                "checks": 3160
+                "checks": 3212
               }
             ],
             "government": null,
@@ -2069,9 +2069,9 @@
                 "first_live_at": "2026-11-29T11:00:25Z",
                 "last_changed_at": "2026-12-01T14:30:25Z",
                 "changes": 15,
-                "last_checked_at": "2027-01-01T06:45:25Z",
+                "last_checked_at": "2027-01-01T19:45:25Z",
                 "last_status": 200,
-                "checks": 3160
+                "checks": 3212
               }
             ],
             "government": null,
@@ -2267,9 +2267,9 @@
                 "first_live_at": "2026-11-29T11:00:25Z",
                 "last_changed_at": "2026-12-01T14:30:25Z",
                 "changes": 15,
-                "last_checked_at": "2027-01-01T06:45:25Z",
+                "last_checked_at": "2027-01-01T19:45:25Z",
                 "last_status": 200,
-                "checks": 3160
+                "checks": 3212
               }
             ],
             "government": null,
@@ -2288,7 +2288,7 @@
       "status": "final-expected",
       "source_url": "https://electionindex.org/election/gambia-presidential-2026",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243501+00:00",
+      "last_seen": "2027-01-01T19:47:16.582594+00:00",
       "raw": {
         "id": "gambia-presidential-2026",
         "country": "GM",
@@ -2660,7 +2660,7 @@
       "status": "final-expected",
       "source_url": "https://electionindex.org/election/us-midterms-2026-la-r2",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243504+00:00",
+      "last_seen": "2027-01-01T19:47:16.582598+00:00",
       "raw": {
         "id": "us-midterms-2026-la-r2",
         "country": "US",
@@ -2927,9 +2927,9 @@
                 "first_live_at": "2026-12-29T15:45:25Z",
                 "last_changed_at": null,
                 "changes": 0,
-                "last_checked_at": "2027-01-01T06:45:25Z",
+                "last_checked_at": "2027-01-01T19:45:25Z",
                 "last_status": 200,
-                "checks": 253
+                "checks": 305
               }
             ],
             "government": null,
@@ -3176,9 +3176,9 @@
                 "first_live_at": "2026-12-29T15:45:25Z",
                 "last_changed_at": null,
                 "changes": 0,
-                "last_checked_at": "2027-01-01T06:45:25Z",
+                "last_checked_at": "2027-01-01T19:45:25Z",
                 "last_status": 200,
-                "checks": 253
+                "checks": 305
               }
             ],
             "government": null,
@@ -3235,7 +3235,7 @@
       "status": "finalising",
       "source_url": "https://electionindex.org/election/serbia-presidential-2026",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243507+00:00",
+      "last_seen": "2027-01-01T19:47:16.582602+00:00",
       "raw": {
         "id": "serbia-presidential-2026",
         "country": "RS",
@@ -3544,11 +3544,11 @@
                 "url": "https://www.rik.parlament.gov.rs/542645/rezultati/",
                 "flag": "counting",
                 "first_live_at": "2026-12-27T19:00:25Z",
-                "last_changed_at": "2027-01-01T06:45:25Z",
+                "last_changed_at": "2027-01-01T19:45:25Z",
                 "changes": 200,
-                "last_checked_at": "2027-01-01T06:45:25Z",
+                "last_checked_at": "2027-01-01T19:45:25Z",
                 "last_status": 200,
-                "checks": 720
+                "checks": 772
               }
             ],
             "government": null,
@@ -3567,7 +3567,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/nigeria-general-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243510+00:00",
+      "last_seen": "2027-01-01T19:47:16.582605+00:00",
       "raw": {
         "id": "nigeria-general-2027",
         "country": "NG",
@@ -4230,7 +4230,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/nigeria-presidential-2027-r2",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243513+00:00",
+      "last_seen": "2027-01-01T19:47:16.582609+00:00",
       "raw": {
         "id": "nigeria-presidential-2027-r2",
         "country": "NG",
@@ -4513,7 +4513,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/serbia-presidential-2026-r2",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243516+00:00",
+      "last_seen": "2027-01-01T19:47:16.582612+00:00",
       "raw": {
         "id": "serbia-presidential-2026-r2",
         "country": "RS",
@@ -4800,7 +4800,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/kyrgyzstan-presidential-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243519+00:00",
+      "last_seen": "2027-01-01T19:47:16.582616+00:00",
       "raw": {
         "id": "kyrgyzstan-presidential-2027",
         "country": "KG",
@@ -5104,7 +5104,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/fiji-general-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243522+00:00",
+      "last_seen": "2027-01-01T19:47:16.582619+00:00",
       "raw": {
         "id": "fiji-general-2027",
         "country": "FJ",
@@ -5121,7 +5121,7 @@
         "status": "scheduled",
         "last_verified_at": "2026-09-25T12:00:00Z",
         "stale": true,
-        "stale_reason": "not re-verified for 97 days",
+        "stale_reason": "not re-verified for 98 days",
         "provenance": {
           "from": "researcher agent 2026-09-25: Constitution of Fiji 2013 ss.54, 58-62, 66, 93 (ConstitutionNet copy); Electoral Act 2014 ss.21, 46, 102A, 103-107 (FEO PDF); Electoral Commission releases (campaign period 25 May 2026; readiness within constitutional timeline, 18 Aug 2026; s.64(3) vacancy, 15 Sep 2026; 2022 statements of 16, 18 and 19 Dec 2022); FEO General Election page; Fiji Sun 13 Feb 2026; fijivillage 18 Aug 2026; RNZ 24 Sep 2026; Wikipedia for leads",
           "licence": "CC BY 4.0 (Election Index)"
@@ -5424,7 +5424,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/south-sudan-general-2026",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243525+00:00",
+      "last_seen": "2027-01-01T19:47:16.582623+00:00",
       "raw": {
         "id": "south-sudan-general-2026",
         "country": "SS",
@@ -5969,7 +5969,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/mongolia-presidential-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243528+00:00",
+      "last_seen": "2027-01-01T19:47:16.582626+00:00",
       "raw": {
         "id": "mongolia-presidential-2027",
         "country": "MN",
@@ -6219,7 +6219,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/el-salvador-general-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243531+00:00",
+      "last_seen": "2027-01-01T19:47:16.582629+00:00",
       "raw": {
         "id": "el-salvador-general-2027",
         "country": "SV",
@@ -6936,7 +6936,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/micronesia-legislative-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243533+00:00",
+      "last_seen": "2027-01-01T19:47:16.582633+00:00",
       "raw": {
         "id": "micronesia-legislative-2027",
         "country": "FM",
@@ -6953,7 +6953,7 @@
         "status": "scheduled",
         "last_verified_at": "2026-09-25T12:00:00Z",
         "stale": true,
-        "stale_reason": "not re-verified for 97 days",
+        "stale_reason": "not re-verified for 98 days",
         "provenance": {
           "from": "researcher agent 2026-09-25: FSM Code Title 9 (2014 ed., fsmlaw.org) §§105, 605, 703, 711, 802; FSM Constitution arts. IX §§8, 12 and X §§1, 4 (fsmlaw.org); National Election Office fsmned.fm (homepage, past-results index, 2023 certification, 2021 certification memo, 2027 registration form); Congress of the FSM press releases (cfsm.gov.fm, 13 Mar 2013, 17 Mar 2021, 9 Mar 2023, 12 May 2025); FSM PIO (gov.fm, 11 May 2023; 21 Nov 2025)",
           "licence": "CC BY 4.0 (Election Index)"
@@ -7250,7 +7250,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/estonia-legislative-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243536+00:00",
+      "last_seen": "2027-01-01T19:47:16.582636+00:00",
       "raw": {
         "id": "estonia-legislative-2027",
         "country": "EE",
@@ -7588,7 +7588,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/kyrgyzstan-presidential-2027-r2",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243539+00:00",
+      "last_seen": "2027-01-01T19:47:16.582639+00:00",
       "raw": {
         "id": "kyrgyzstan-presidential-2027-r2",
         "country": "KG",
@@ -7875,7 +7875,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/mongolia-presidential-2027-r2",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243542+00:00",
+      "last_seen": "2027-01-01T19:47:16.582643+00:00",
       "raw": {
         "id": "mongolia-presidential-2027-r2",
         "country": "MN",
@@ -8108,7 +8108,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/netherlands-drenthe-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243544+00:00",
+      "last_seen": "2027-01-01T19:47:16.582646+00:00",
       "raw": {
         "id": "netherlands-drenthe-2027",
         "country": "NL",
@@ -8125,7 +8125,7 @@
         "status": "scheduled",
         "last_verified_at": "2026-09-30T12:00:00Z",
         "stale": true,
-        "stale_reason": "not re-verified for 92 days",
+        "stale_reason": "not re-verified for 93 days",
         "provenance": {
           "from": "researcher agent 2026-09-30: Kiesraad election calendar PS/WS 2027 (24 Aug 2026) and agenda; Kieswet arts. C 4, E 17, F 1, J 1, N, Na, O, P 1-P 23, V 4 (wetten.overheid.nl, version of 1 Jan 2026); Provinciewet arts. 1, 8; CBS StatLine 37230ned (population 1 Jan 2026, provisional); 2023 central electoral committee reports on kiesraad.nl. Seats: 43 derived from Provinciewet art. 8 and CBS population, not from an official 2027 notice.",
           "licence": "CC BY 4.0 (Election Index)"
@@ -8483,7 +8483,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/netherlands-flevoland-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243547+00:00",
+      "last_seen": "2027-01-01T19:47:16.582649+00:00",
       "raw": {
         "id": "netherlands-flevoland-2027",
         "country": "NL",
@@ -8500,7 +8500,7 @@
         "status": "scheduled",
         "last_verified_at": "2026-09-30T12:00:00Z",
         "stale": true,
-        "stale_reason": "not re-verified for 92 days",
+        "stale_reason": "not re-verified for 93 days",
         "provenance": {
           "from": "researcher agent 2026-09-30: Kiesraad election calendar PS/WS 2027 (24 Aug 2026) and agenda; Kieswet arts. C 4, E 17, F 1, J 1, N, Na, O, P 1-P 23, V 4 (wetten.overheid.nl, version of 1 Jan 2026); Provinciewet arts. 1, 8; CBS StatLine 37230ned (population 1 Jan 2026, provisional); 2023 central electoral committee reports on kiesraad.nl. Seats: 41 derived from Provinciewet art. 8 and CBS population, not from an official 2027 notice.",
           "licence": "CC BY 4.0 (Election Index)"
@@ -8858,7 +8858,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/netherlands-friesland-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243549+00:00",
+      "last_seen": "2027-01-01T19:47:16.582652+00:00",
       "raw": {
         "id": "netherlands-friesland-2027",
         "country": "NL",
@@ -8875,7 +8875,7 @@
         "status": "scheduled",
         "last_verified_at": "2026-09-30T12:00:00Z",
         "stale": true,
-        "stale_reason": "not re-verified for 92 days",
+        "stale_reason": "not re-verified for 93 days",
         "provenance": {
           "from": "researcher agent 2026-09-30: Kiesraad election calendar PS/WS 2027 (24 Aug 2026) and agenda; Kieswet arts. C 4, E 17, F 1, J 1, N, Na, O, P 1-P 23, V 4 (wetten.overheid.nl, version of 1 Jan 2026); Provinciewet arts. 1, 8; CBS StatLine 37230ned (population 1 Jan 2026, provisional); 2023 central electoral committee reports on kiesraad.nl. Seats: 43 derived from Provinciewet art. 8 and CBS population, not from an official 2027 notice.",
           "licence": "CC BY 4.0 (Election Index)"
@@ -9233,7 +9233,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/netherlands-gelderland-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243554+00:00",
+      "last_seen": "2027-01-01T19:47:16.582658+00:00",
       "raw": {
         "id": "netherlands-gelderland-2027",
         "country": "NL",
@@ -9250,7 +9250,7 @@
         "status": "scheduled",
         "last_verified_at": "2026-09-30T12:00:00Z",
         "stale": true,
-        "stale_reason": "not re-verified for 92 days",
+        "stale_reason": "not re-verified for 93 days",
         "provenance": {
           "from": "researcher agent 2026-09-30: Kiesraad election calendar PS/WS 2027 (24 Aug 2026) and agenda; Kieswet arts. C 4, E 17, F 1, J 1, N, Na, O, P 1-P 23, V 4 (wetten.overheid.nl, version of 1 Jan 2026); Provinciewet arts. 1, 8; CBS StatLine 37230ned (population 1 Jan 2026, provisional); 2023 central electoral committee reports on kiesraad.nl. Seats: 55 derived from Provinciewet art. 8 and CBS population, not from an official 2027 notice.",
           "licence": "CC BY 4.0 (Election Index)"
@@ -9608,7 +9608,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/netherlands-groningen-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243557+00:00",
+      "last_seen": "2027-01-01T19:47:16.582661+00:00",
       "raw": {
         "id": "netherlands-groningen-2027",
         "country": "NL",
@@ -9625,7 +9625,7 @@
         "status": "scheduled",
         "last_verified_at": "2026-09-30T12:00:00Z",
         "stale": true,
-        "stale_reason": "not re-verified for 92 days",
+        "stale_reason": "not re-verified for 93 days",
         "provenance": {
           "from": "researcher agent 2026-09-30: Kiesraad election calendar PS/WS 2027 (24 Aug 2026) and agenda; Kieswet arts. C 4, E 17, F 1, J 1, N, Na, O, P 1-P 23, V 4 (wetten.overheid.nl, version of 1 Jan 2026); Provinciewet arts. 1, 8; CBS StatLine 37230ned (population 1 Jan 2026, provisional); 2023 central electoral committee reports on kiesraad.nl. Seats: 43 derived from Provinciewet art. 8 and CBS population, not from an official 2027 notice.",
           "licence": "CC BY 4.0 (Election Index)"
@@ -9983,7 +9983,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/netherlands-limburg-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243560+00:00",
+      "last_seen": "2027-01-01T19:47:16.582665+00:00",
       "raw": {
         "id": "netherlands-limburg-2027",
         "country": "NL",
@@ -10000,7 +10000,7 @@
         "status": "scheduled",
         "last_verified_at": "2026-09-30T12:00:00Z",
         "stale": true,
-        "stale_reason": "not re-verified for 92 days",
+        "stale_reason": "not re-verified for 93 days",
         "provenance": {
           "from": "researcher agent 2026-09-30: Kiesraad election calendar PS/WS 2027 (24 Aug 2026) and agenda; Kieswet arts. C 4, E 17, F 1, J 1, N, Na, O, P 1-P 23, V 4 (wetten.overheid.nl, version of 1 Jan 2026); Provinciewet arts. 1, 8; CBS StatLine 37230ned (population 1 Jan 2026, provisional); 2023 central electoral committee reports on kiesraad.nl. Seats: 47 derived from Provinciewet art. 8 and CBS population, not from an official 2027 notice.",
           "licence": "CC BY 4.0 (Election Index)"
@@ -10358,7 +10358,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/netherlands-north-brabant-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243563+00:00",
+      "last_seen": "2027-01-01T19:47:16.582669+00:00",
       "raw": {
         "id": "netherlands-north-brabant-2027",
         "country": "NL",
@@ -10375,7 +10375,7 @@
         "status": "scheduled",
         "last_verified_at": "2026-09-30T12:00:00Z",
         "stale": true,
-        "stale_reason": "not re-verified for 92 days",
+        "stale_reason": "not re-verified for 93 days",
         "provenance": {
           "from": "researcher agent 2026-09-30: Kiesraad election calendar PS/WS 2027 (24 Aug 2026) and agenda; Kieswet arts. C 4, E 17, F 1, J 1, N, Na, O, P 1-P 23, V 4 (wetten.overheid.nl, version of 1 Jan 2026); Provinciewet arts. 1, 8; CBS StatLine 37230ned (population 1 Jan 2026, provisional); 2023 central electoral committee reports on kiesraad.nl. Seats: 55 derived from Provinciewet art. 8 and CBS population, not from an official 2027 notice.",
           "licence": "CC BY 4.0 (Election Index)"
@@ -10733,7 +10733,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/netherlands-north-holland-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243566+00:00",
+      "last_seen": "2027-01-01T19:47:16.582672+00:00",
       "raw": {
         "id": "netherlands-north-holland-2027",
         "country": "NL",
@@ -10750,7 +10750,7 @@
         "status": "scheduled",
         "last_verified_at": "2026-09-30T12:00:00Z",
         "stale": true,
-        "stale_reason": "not re-verified for 92 days",
+        "stale_reason": "not re-verified for 93 days",
         "provenance": {
           "from": "researcher agent 2026-09-30: Kiesraad election calendar PS/WS 2027 (24 Aug 2026) and agenda; Kieswet arts. C 4, E 17, F 1, J 1, N, Na, O, P 1-P 23, V 4 (wetten.overheid.nl, version of 1 Jan 2026); Provinciewet arts. 1, 8; CBS StatLine 37230ned (population 1 Jan 2026, provisional); 2023 central electoral committee reports on kiesraad.nl. Seats: 55 derived from Provinciewet art. 8 and CBS population, not from an official 2027 notice.",
           "licence": "CC BY 4.0 (Election Index)"
@@ -11108,7 +11108,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/netherlands-overijssel-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243569+00:00",
+      "last_seen": "2027-01-01T19:47:16.582676+00:00",
       "raw": {
         "id": "netherlands-overijssel-2027",
         "country": "NL",
@@ -11125,7 +11125,7 @@
         "status": "scheduled",
         "last_verified_at": "2026-09-30T12:00:00Z",
         "stale": true,
-        "stale_reason": "not re-verified for 92 days",
+        "stale_reason": "not re-verified for 93 days",
         "provenance": {
           "from": "researcher agent 2026-09-30: Kiesraad election calendar PS/WS 2027 (24 Aug 2026) and agenda; Kieswet arts. C 4, E 17, F 1, J 1, N, Na, O, P 1-P 23, V 4 (wetten.overheid.nl, version of 1 Jan 2026); Provinciewet arts. 1, 8; CBS StatLine 37230ned (population 1 Jan 2026, provisional); 2023 central electoral committee reports on kiesraad.nl. Seats: 47 derived from Provinciewet art. 8 and CBS population, not from an official 2027 notice.",
           "licence": "CC BY 4.0 (Election Index)"
@@ -11483,7 +11483,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/netherlands-south-holland-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243571+00:00",
+      "last_seen": "2027-01-01T19:47:16.582679+00:00",
       "raw": {
         "id": "netherlands-south-holland-2027",
         "country": "NL",
@@ -11500,7 +11500,7 @@
         "status": "scheduled",
         "last_verified_at": "2026-09-30T12:00:00Z",
         "stale": true,
-        "stale_reason": "not re-verified for 92 days",
+        "stale_reason": "not re-verified for 93 days",
         "provenance": {
           "from": "researcher agent 2026-09-30: Kiesraad election calendar PS/WS 2027 (24 Aug 2026) and agenda; Kieswet arts. C 4, E 17, F 1, J 1, N, Na, O, P 1-P 23, V 4 (wetten.overheid.nl, version of 1 Jan 2026); Provinciewet arts. 1, 8; CBS StatLine 37230ned (population 1 Jan 2026, provisional); 2023 central electoral committee reports on kiesraad.nl. Seats: 55 derived from Provinciewet art. 8 and CBS population, not from an official 2027 notice.",
           "licence": "CC BY 4.0 (Election Index)"
@@ -11858,7 +11858,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/netherlands-utrecht-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243574+00:00",
+      "last_seen": "2027-01-01T19:47:16.582685+00:00",
       "raw": {
         "id": "netherlands-utrecht-2027",
         "country": "NL",
@@ -11875,7 +11875,7 @@
         "status": "scheduled",
         "last_verified_at": "2026-09-30T12:00:00Z",
         "stale": true,
-        "stale_reason": "not re-verified for 92 days",
+        "stale_reason": "not re-verified for 93 days",
         "provenance": {
           "from": "researcher agent 2026-09-30: Kiesraad election calendar PS/WS 2027 (24 Aug 2026) and agenda; Kieswet arts. C 4, E 17, F 1, J 1, N, Na, O, P 1-P 23, V 4 (wetten.overheid.nl, version of 1 Jan 2026); Provinciewet arts. 1, 8; CBS StatLine 37230ned (population 1 Jan 2026, provisional); 2023 central electoral committee reports on kiesraad.nl. Seats: 49 derived from Provinciewet art. 8 and CBS population, not from an official 2027 notice.",
           "licence": "CC BY 4.0 (Election Index)"
@@ -12233,7 +12233,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/netherlands-zeeland-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243579+00:00",
+      "last_seen": "2027-01-01T19:47:16.582688+00:00",
       "raw": {
         "id": "netherlands-zeeland-2027",
         "country": "NL",
@@ -12250,7 +12250,7 @@
         "status": "scheduled",
         "last_verified_at": "2026-09-30T12:00:00Z",
         "stale": true,
-        "stale_reason": "not re-verified for 92 days",
+        "stale_reason": "not re-verified for 93 days",
         "provenance": {
           "from": "researcher agent 2026-09-30: Kiesraad election calendar PS/WS 2027 (24 Aug 2026) and agenda; Kieswet arts. C 4, E 17, F 1, J 1, N, Na, O, P 1-P 23, V 4 (wetten.overheid.nl, version of 1 Jan 2026); Provinciewet arts. 1, 8; CBS StatLine 37230ned (population 1 Jan 2026, provisional); 2023 central electoral committee reports on kiesraad.nl. Seats: 39 derived from Provinciewet art. 8 and CBS population, not from an official 2027 notice.",
           "licence": "CC BY 4.0 (Election Index)"
@@ -12608,7 +12608,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/gambia-legislative-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243581+00:00",
+      "last_seen": "2027-01-01T19:47:16.582692+00:00",
       "raw": {
         "id": "gambia-legislative-2027",
         "country": "GM",
@@ -12625,7 +12625,7 @@
         "status": "scheduled",
         "last_verified_at": "2026-09-25T11:00:00Z",
         "stale": true,
-        "stale_reason": "not re-verified for 97 days",
+        "stale_reason": "not re-verified for 98 days",
         "provenance": {
           "from": "researcher agent 2026-09-25: IEC Electoral Calendar 2026-2027 (iec.gm PDF), iec.gm events page, iec.gm Voting Procedures and Counting Procedures, iec.gm results index and 2022 National Assembly results PDF, Constitution of The Gambia ss.88, 96, 127 (constituteproject.org), Africa Press 13 Oct 2025, Al Jazeera 9 and 10 Apr 2022",
           "licence": "CC BY 4.0 (Election Index)"
@@ -12857,7 +12857,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/south-sudan-presidential-2027-r2",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243584+00:00",
+      "last_seen": "2027-01-01T19:47:16.582695+00:00",
       "raw": {
         "id": "south-sudan-presidential-2027-r2",
         "country": "SS",
@@ -13155,7 +13155,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/cameroon-legislative-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243587+00:00",
+      "last_seen": "2027-01-01T19:47:16.582699+00:00",
       "raw": {
         "id": "cameroon-legislative-2027",
         "country": "CM",
@@ -13172,7 +13172,7 @@
         "status": "scheduled",
         "last_verified_at": "2026-09-25T12:00:00Z",
         "stale": true,
-        "stale_reason": "not re-verified for 97 days",
+        "stale_reason": "not re-verified for 98 days",
         "provenance": {
           "from": "researcher agent 2026-09-25: Loi n° 2026/001 du 25 mars 2026 (prc.cm), Constitution art. 15(4) as amended by Loi n° 2008/001 (prc.cm PDF), Code électoral arts. 67, 69, 86, 113, 135, 136, 148, 150, 168 (ELECAM PDF), Décret du 10 novembre 2019 convening the 2020 election (prc.cm PDF), AU observer report on the 9 Feb 2020 elections, Cameroon Tribune 26 and 28 Feb 2020, allAfrica 18 Sep 2026",
           "licence": "CC BY 4.0 (Election Index)"
@@ -13470,7 +13470,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/finland-parliamentary-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243590+00:00",
+      "last_seen": "2027-01-01T19:47:16.582702+00:00",
       "raw": {
         "id": "finland-parliamentary-2027",
         "country": "FI",
@@ -13746,7 +13746,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/france-presidential-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243592+00:00",
+      "last_seen": "2027-01-01T19:47:16.582705+00:00",
       "raw": {
         "id": "france-presidential-2027",
         "country": "FR",
@@ -14100,7 +14100,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/germany-saarland-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243595+00:00",
+      "last_seen": "2027-01-01T19:47:16.582709+00:00",
       "raw": {
         "id": "germany-saarland-2027",
         "country": "DE",
@@ -14117,7 +14117,7 @@
         "status": "scheduled",
         "last_verified_at": "2026-09-30T12:00:00Z",
         "stale": true,
-        "stale_reason": "not re-verified for 92 days",
+        "stale_reason": "not re-verified for 93 days",
         "provenance": {
           "from": "researcher agent 2026-09-30: Saarland Ministry of the Interior press release of 3 Mar 2026; Amtsblatt des Saarlandes Teil I of 26 Mar 2026 p. 201 (polling day) and of 21 May 2026 p. 326 (call for nominations); 2022 final-result notice (Amtsblatt Teil I of 21 Apr 2022 p. 688); saarland.de/landeswahlleiterin (Landtag page, FAQ); wahlergebnis.saarland.de/LTW/.",
           "licence": "CC BY 4.0 (Election Index)"
@@ -14484,7 +14484,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/germany-schleswig-holstein-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243598+00:00",
+      "last_seen": "2027-01-01T19:47:16.582712+00:00",
       "raw": {
         "id": "germany-schleswig-holstein-2027",
         "country": "DE",
@@ -14888,7 +14888,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/germany-north-rhine-westphalia-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243603+00:00",
+      "last_seen": "2027-01-01T19:47:16.582717+00:00",
       "raw": {
         "id": "germany-north-rhine-westphalia-2027",
         "country": "DE",
@@ -15310,7 +15310,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/france-presidential-2027-r2",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243606+00:00",
+      "last_seen": "2027-01-01T19:47:16.582721+00:00",
       "raw": {
         "id": "france-presidential-2027-r2",
         "country": "FR",
@@ -15327,7 +15327,7 @@
         "status": "scheduled",
         "last_verified_at": "2026-09-25T08:48:33Z",
         "stale": true,
-        "stale_reason": "not re-verified for 97 days",
+        "stale_reason": "not re-verified for 98 days",
         "provenance": {
           "from": "researcher agent 2026-09-25: Council of Ministers report of 1 Jul 2026 (elysee.fr), Constitution arts. 7 and 58, Décret n° 2001-213 arts. 9, 28-30 (conseil-constitutionnel.fr), Décret n° 2022-66 (2022 convocation decree, via affaires-publiques.org summary), Conseil constitutionnel Décision 2022-197 PDR, resultats-elections.interieur.gouv.fr",
           "licence": "CC BY 4.0 (Election Index)"
@@ -15630,7 +15630,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/burundi-presidential-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243608+00:00",
+      "last_seen": "2027-01-01T19:47:16.582724+00:00",
       "raw": {
         "id": "burundi-presidential-2027",
         "country": "BI",
@@ -15647,7 +15647,7 @@
         "status": "scheduled",
         "last_verified_at": "2026-09-25T09:40:00Z",
         "stale": true,
-        "stale_reason": "not re-verified for 97 days",
+        "stale_reason": "not re-verified for 98 days",
         "provenance": {
           "from": "researcher agent 2026-09-25: CENI Calendrier électoral 2027 (PDF, May 2026), CENI news 8 May 2026, Code électoral (Loi organique n° 1/11 du 20 mai 2019, CENI PDF) arts. 36, 72, 76, 77, 85, 87, 91, 93, CENI posts on the 2020 provisional results (25 May 2020) and Arrêt RCCB 387 (4 June 2020), Arrêt RCCB 453 (20 June 2025), CENI Calendrier électoral 2025",
           "licence": "CC BY 4.0 (Election Index)"
@@ -15879,7 +15879,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/spain-asturias-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243611+00:00",
+      "last_seen": "2027-01-01T19:47:16.582728+00:00",
       "raw": {
         "id": "spain-asturias-2027",
         "country": "ES",
@@ -15896,7 +15896,7 @@
         "status": "scheduled",
         "last_verified_at": "2026-09-30T12:00:00Z",
         "stale": true,
-        "stale_reason": "not re-verified for 92 days",
+        "stale_reason": "not re-verified for 93 days",
         "provenance": {
           "from": "researcher agent 2026-09-30: Statute of Autonomy LO 7/1981 art. 25 and Law 14/1986 arts. 8, 12, 15, 33, 34 (boe.es); LOREG arts. 42, 84, 103-108 and Additional Provision 1 (boe.es); Decreto 11/2023 and BOPA 119/2023 (miprincipado.asturias.es); JEC 2023 page; Government of Asturias note of 22 May 2023; SADEI results archive.",
           "licence": "CC BY 4.0 (Election Index)"
@@ -16249,7 +16249,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/spain-balearic-islands-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243616+00:00",
+      "last_seen": "2027-01-01T19:47:16.582733+00:00",
       "raw": {
         "id": "spain-balearic-islands-2027",
         "country": "ES",
@@ -16266,7 +16266,7 @@
         "status": "scheduled",
         "last_verified_at": "2026-09-30T12:00:00Z",
         "stale": true,
-        "stale_reason": "not re-verified for 92 days",
+        "stale_reason": "not re-verified for 93 days",
         "provenance": {
           "from": "researcher agent 2026-09-30: Statute of Autonomy LO 1/2007 arts. 41, 52, 55 and Law 8/1986 arts. 6, 11, 12 (boe.es); LOREG arts. 42, 84, 103-108 and Additional Provision 1 (boe.es); JEC 2023 page (Decreto 2/2023); caib.es processoselectorals pages; BOIB 78 of 13 Jun 2023 (proclamation).",
           "licence": "CC BY 4.0 (Election Index)"
@@ -16616,7 +16616,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/spain-canary-islands-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243620+00:00",
+      "last_seen": "2027-01-01T19:47:16.582736+00:00",
       "raw": {
         "id": "spain-canary-islands-2027",
         "country": "ES",
@@ -16633,7 +16633,7 @@
         "status": "scheduled",
         "last_verified_at": "2026-09-30T12:00:00Z",
         "stale": true,
-        "stale_reason": "not re-verified for 92 days",
+        "stale_reason": "not re-verified for 93 days",
         "provenance": {
           "from": "researcher agent 2026-09-30: Statute of Autonomy LO 1/2018 arts. 38, 39, 56, TP 1 and Law 1/2022 arts. 16-19, 31 (boe.es); LOREG arts. 42, 84, 103-108 and Additional Provision 1 (boe.es); JEC 2023 page (Decreto 26/2023) and BOC 121/2023 results resolution; Government of the Canary Islands news note (2023 results arrangements); electoral-processes portal and ISTAC.",
           "licence": "CC BY 4.0 (Election Index)"
@@ -16966,7 +16966,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/spain-cantabria-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243623+00:00",
+      "last_seen": "2027-01-01T19:47:16.582740+00:00",
       "raw": {
         "id": "spain-cantabria-2027",
         "country": "ES",
@@ -16983,7 +16983,7 @@
         "status": "scheduled",
         "last_verified_at": "2026-09-30T12:00:00Z",
         "stale": true,
-        "stale_reason": "not re-verified for 92 days",
+        "stale_reason": "not re-verified for 93 days",
         "provenance": {
           "from": "researcher agent 2026-09-30: Statute of Autonomy LO 8/1981 arts. 10, 23 and Law 5/1987 arts. 16-18 (boe.es); LOREG arts. 42, 84, 98, 103-108 and Additional Provision 1 (boe.es); JEC 2023 page (Decreto 3/2023); BOC extraordinario 46 of 7 Jun 2023 (scrutiny and proclamation records); cantabria.es results archive.",
           "licence": "CC BY 4.0 (Election Index)"
@@ -17300,7 +17300,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/spain-castilla-la-mancha-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243626+00:00",
+      "last_seen": "2027-01-01T19:47:16.582743+00:00",
       "raw": {
         "id": "spain-castilla-la-mancha-2027",
         "country": "ES",
@@ -17317,7 +17317,7 @@
         "status": "scheduled",
         "last_verified_at": "2026-09-30T12:00:00Z",
         "stale": true,
-        "stale_reason": "not re-verified for 92 days",
+        "stale_reason": "not re-verified for 93 days",
         "provenance": {
           "from": "researcher agent 2026-09-30: Statute of Autonomy LO 9/1982 arts. 10, 22 and Law 5/1986 arts. 16, 19, 39-44 (boe.es); LOREG arts. 42, 84, 103-108 and Additional Provision 1 (boe.es); JEC 2023 page (Decreto 32/2023) and DOCM 114/2023 results agreement; elecciones.castillalamancha.es and elecciones2023.castillalamancha.es.",
           "licence": "CC BY 4.0 (Election Index)"
@@ -17650,7 +17650,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/spain-ceuta-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243642+00:00",
+      "last_seen": "2027-01-01T19:47:16.582746+00:00",
       "raw": {
         "id": "spain-ceuta-2027",
         "country": "ES",
@@ -17667,7 +17667,7 @@
         "status": "scheduled",
         "last_verified_at": "2026-09-30T12:00:00Z",
         "stale": true,
-        "stale_reason": "not re-verified for 92 days",
+        "stale_reason": "not re-verified for 93 days",
         "provenance": {
           "from": "researcher agent 2026-09-30: Statute of Autonomy of Ceuta (LO 1/1995) arts. 7, 8, 15 (BOE consolidated); LOREG arts. 8, 42, 84, 98, 103-108, 195 (BOE); Real Decreto 207/2023 (BOE-A-2023-8458); JEC 2023 Ceuta page and BOE-A-2023-22387 (results PDF); La Moncloa note of 26 May 2023; infoelectoral.interior.gob.es.",
           "licence": "CC BY 4.0 (Election Index)"
@@ -17957,7 +17957,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/spain-la-rioja-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243648+00:00",
+      "last_seen": "2027-01-01T19:47:16.582750+00:00",
       "raw": {
         "id": "spain-la-rioja-2027",
         "country": "ES",
@@ -17974,7 +17974,7 @@
         "status": "scheduled",
         "last_verified_at": "2026-09-30T12:00:00Z",
         "stale": true,
-        "stale_reason": "not re-verified for 92 days",
+        "stale_reason": "not re-verified for 93 days",
         "provenance": {
           "from": "researcher agent 2026-09-30: Statute of Autonomy LO 3/1982 art. 17 and Ley 3/1991 arts. 19, 41, 42 (BOE consolidated); LOREG arts. 42, 84, 98, 103-108 (BOE); Decreto 3/2023 (BOE-A-2023-8470); JEC 2023 La Rioja page with the proclamation act of 4 Jun 2023 and scrutiny act of 2 Jun 2023 (BOR 20 Jun 2023 PDFs); web.larioja.org/elecciones.",
           "licence": "CC BY 4.0 (Election Index)"
@@ -18274,7 +18274,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/spain-madrid-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243653+00:00",
+      "last_seen": "2027-01-01T19:47:16.582753+00:00",
       "raw": {
         "id": "spain-madrid-2027",
         "country": "ES",
@@ -18291,7 +18291,7 @@
         "status": "scheduled",
         "last_verified_at": "2026-09-30T12:00:00Z",
         "stale": true,
-        "stale_reason": "not re-verified for 92 days",
+        "stale_reason": "not re-verified for 93 days",
         "provenance": {
           "from": "researcher agent 2026-09-30: Statute of Autonomy LO 3/1983 arts. 10, 21 and Law 11/1986 arts. 7, 8, 17 (boe.es); LOREG arts. 42, 84, 103-108 and Additional Provision 1 (boe.es); Decreto 15/2023 (BOE-A-2023-8491); RD 1117/2025 (BOE-A-2025-25362); JEC 2023 page, BOCM 136/2023 proclamation record; elecciones.comunidad.madrid.",
           "licence": "CC BY 4.0 (Election Index)"
@@ -18675,7 +18675,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/spain-melilla-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243656+00:00",
+      "last_seen": "2027-01-01T19:47:16.582757+00:00",
       "raw": {
         "id": "spain-melilla-2027",
         "country": "ES",
@@ -18692,7 +18692,7 @@
         "status": "scheduled",
         "last_verified_at": "2026-09-30T12:00:00Z",
         "stale": true,
-        "stale_reason": "not re-verified for 92 days",
+        "stale_reason": "not re-verified for 93 days",
         "provenance": {
           "from": "researcher agent 2026-09-30: Statute of Autonomy of Melilla (LO 2/1995) arts. 7, 8, 15 (BOE consolidated); LOREG arts. 8, 42, 84, 98, 103-108, 195 (BOE); Real Decreto 207/2023 (BOE-A-2023-8458); JEC 2023 Melilla page and BOE-A-2023-22387 (results PDF); La Moncloa note of 26 May 2023; infoelectoral.interior.gob.es.",
           "licence": "CC BY 4.0 (Election Index)"
@@ -18982,7 +18982,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/spain-murcia-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243659+00:00",
+      "last_seen": "2027-01-01T19:47:16.582760+00:00",
       "raw": {
         "id": "spain-murcia-2027",
         "country": "ES",
@@ -18999,7 +18999,7 @@
         "status": "scheduled",
         "last_verified_at": "2026-09-30T12:00:00Z",
         "stale": true,
-        "stale_reason": "not re-verified for 92 days",
+        "stale_reason": "not re-verified for 93 days",
         "provenance": {
           "from": "researcher agent 2026-09-30: Statute of Autonomy LO 4/1982 arts. 24, 27, 31 and Ley 2/1987 arts. 13-17, 31 (BOE consolidated); LOREG arts. 42, 84, 98, 103-108 (BOE); Decreto 24/2023 (BOE-A-2023-8471); JEC 2023 Murcia page and BORM no. 135 of 14 Jun 2023 (definitive results PDF); elecciones2023.carm.es (2023 results and previous-results pages, read in a browser).",
           "licence": "CC BY 4.0 (Election Index)"
@@ -19316,7 +19316,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/spain-navarre-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243662+00:00",
+      "last_seen": "2027-01-01T19:47:16.582763+00:00",
       "raw": {
         "id": "spain-navarre-2027",
         "country": "ES",
@@ -19333,7 +19333,7 @@
         "status": "scheduled",
         "last_verified_at": "2026-09-30T12:00:00Z",
         "stale": true,
-        "stale_reason": "not re-verified for 92 days",
+        "stale_reason": "not re-verified for 93 days",
         "provenance": {
           "from": "researcher agent 2026-09-30: LORAFNA (LO 13/1982) arts. 15, 30 and Ley Foral 16/1986 arts. 1, 12, 13, 35-37 (BOE consolidated); LOREG arts. 42, 84, 98, 103-108 (BOE); Decreto Foral 3/2023 (BOE-A-2023-8485); JEC 2023 Navarre page and Resolución 73/2023 (BON no. 147, 14 Jul 2023, PDF); elecciones.navarra.es.",
           "licence": "CC BY 4.0 (Election Index)"
@@ -19625,7 +19625,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/spain-valencia-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243665+00:00",
+      "last_seen": "2027-01-01T19:47:16.582767+00:00",
       "raw": {
         "id": "spain-valencia-2027",
         "country": "ES",
@@ -19642,7 +19642,7 @@
         "status": "scheduled",
         "last_verified_at": "2026-09-30T12:00:00Z",
         "stale": true,
-        "stale_reason": "not re-verified for 92 days",
+        "stale_reason": "not re-verified for 93 days",
         "provenance": {
           "from": "researcher agent 2026-09-30: Statute of Autonomy LO 5/1982 (reformed by LO 1/2006) arts. 23-24 and Ley 1/1987 Electoral Valenciana arts. 11, 14, 36 (BOE consolidated); LOREG arts. 42, 84, 98, 103-108 (BOE); Decreto 3/2023 (BOE-A-2023-8472); JEC 2023 Valencia page and DOGV no. 9618 of 15 Jun 2023 (results PDF); eleccions2023.gva.es (2023 notes); cjusticia.gva.es processos-electorals; El Español 21 Jul 2026 and Interdiario 27 Sep 2026 on the absence of an early election.",
           "licence": "CC BY 4.0 (Election Index)"
@@ -19993,7 +19993,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/andorra-legislative-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243668+00:00",
+      "last_seen": "2027-01-01T19:47:16.582770+00:00",
       "raw": {
         "id": "andorra-legislative-2027",
         "country": "AD",
@@ -20010,7 +20010,7 @@
         "status": "scheduled",
         "last_verified_at": "2026-09-25T12:00:00Z",
         "stale": true,
-        "stale_reason": "not re-verified for 97 days",
+        "stale_reason": "not re-verified for 98 days",
         "provenance": {
           "from": "researcher agent 2026-09-25: Constitució del Principat d'Andorra arts. 45, 51, 68, 71 (BOPA); Llei 44/2022 qualificada del règim electoral i del referèndum arts. 38, 48-51, 57 (BOPA 4/2023); Reglament del Consell General 2026 arts. 1, 127-130 (consellgeneral.ad); Decret 53/2023 and 2019 electoral calendar (consellgeneral.ad); Decret 150/2023 and 2019 proclamation decree (BOPA); eleccions.ad; govern.ad; e-tramits.ad holiday calendar",
           "licence": "CC BY 4.0 (Election Index)"
@@ -20244,7 +20244,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/germany-bremen-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243670+00:00",
+      "last_seen": "2027-01-01T19:47:16.582774+00:00",
       "raw": {
         "id": "germany-bremen-2027",
         "country": "DE",
@@ -20261,7 +20261,7 @@
         "status": "scheduled",
         "last_verified_at": "2026-09-30T12:00:00Z",
         "stale": true,
-        "stale_reason": "not re-verified for 92 days",
+        "stale_reason": "not re-verified for 93 days",
         "provenance": {
           "from": "researcher agent 2026-09-30: Bremische Bürgerschaft decision protocol of 22-23 Apr 2026 (No. 21/685) and Drucksache 21/1731; wahlen.bremen.de (electoral system page, results index, 2019 and 2015 press releases, notices list); senatspressestelle.bremen.de (2023 preliminary and final result releases); Amtsblatt Bremen No. 122 of 13 Jun 2023.",
           "licence": "CC BY 4.0 (Election Index)"
@@ -20656,7 +20656,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/burundi-presidential-2027-r2",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243673+00:00",
+      "last_seen": "2027-01-01T19:47:16.582777+00:00",
       "raw": {
         "id": "burundi-presidential-2027-r2",
         "country": "BI",
@@ -20673,7 +20673,7 @@
         "status": "scheduled",
         "last_verified_at": "2026-09-25T09:40:00Z",
         "stale": true,
-        "stale_reason": "not re-verified for 97 days",
+        "stale_reason": "not re-verified for 98 days",
         "provenance": {
           "from": "researcher agent 2026-09-25: CENI Calendrier électoral 2027 (PDF, May 2026), CENI news 8 May 2026, Code électoral (Loi organique n° 1/11 du 20 mai 2019, CENI PDF) arts. 72, 76, 77, 85, 87, 91, 93",
           "licence": "CC BY 4.0 (Election Index)"
@@ -20888,7 +20888,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/mexico-legislative-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243676+00:00",
+      "last_seen": "2027-01-01T19:47:16.582780+00:00",
       "raw": {
         "id": "mexico-legislative-2027",
         "country": "MX",
@@ -21225,7 +21225,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/papua-new-guinea-general-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243679+00:00",
+      "last_seen": "2027-01-01T19:47:16.582784+00:00",
       "raw": {
         "id": "papua-new-guinea-general-2027",
         "country": "PG",
@@ -21242,7 +21242,7 @@
         "status": "scheduled",
         "last_verified_at": "2026-09-25T12:00:00Z",
         "stale": true,
-        "stale_reason": "not re-verified for 97 days",
+        "stale_reason": "not re-verified for 98 days",
         "provenance": {
           "from": "researcher agent 2026-09-25: Constitution of PNG ss.105, 142 (Constitute Project); The National 20 Feb 2026 (GE27 tentative schedule) and 8 Aug 2022 (return of writs extended); PINA 29 Jul 2025 (six new open electorates) and 3 Aug 2022 (Governor-General's extension, first meeting of Parliament); IFES Election FAQs PNG 2022 (polling hours, counting, petitions); ABC News 2 Aug 2017 and 9 Aug 2022; Wikipedia and Wikidata for leads. The Commission's own sites (pngec.gov.pg, results.pngec.gov.pg) were unreachable on 26 Sep 2026",
           "licence": "CC BY 4.0 (Election Index)"
@@ -21465,7 +21465,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/guatemala-general-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243682+00:00",
+      "last_seen": "2027-01-01T19:47:16.582788+00:00",
       "raw": {
         "id": "guatemala-general-2027",
         "country": "GT",
@@ -21482,7 +21482,7 @@
         "status": "scheduled",
         "last_verified_at": "2026-09-25T08:50:20Z",
         "stale": true,
-        "stale_reason": "not re-verified for 97 days",
+        "stale_reason": "not re-verified for 98 days",
         "provenance": {
           "from": "researcher agent 2026-09-25: AGN on the TSE preliminary schedule (30 Jun 2026); Ley Electoral y de Partidos Políticos (TSE 2023 compilation, via Wayback); trep.gt; Prensa Libre, La Hora and France 24 on the 2023 count and declarations",
           "licence": "CC BY 4.0 (Election Index)"
@@ -22007,7 +22007,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/montenegro-legislative-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243684+00:00",
+      "last_seen": "2027-01-01T19:47:16.582791+00:00",
       "raw": {
         "id": "montenegro-legislative-2027",
         "country": "ME",
@@ -22297,7 +22297,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/republic-of-the-congo-legislative-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243687+00:00",
+      "last_seen": "2027-01-01T19:47:16.582794+00:00",
       "raw": {
         "id": "republic-of-the-congo-legislative-2027",
         "country": "CG",
@@ -22314,7 +22314,7 @@
         "status": "scheduled",
         "last_verified_at": "2026-09-25T12:00:00Z",
         "stale": true,
-        "stale_reason": "not re-verified for 97 days",
+        "stale_reason": "not re-verified for 98 days",
         "provenance": {
           "from": "researcher agent 2026-09-25: Constitution of 25 Oct 2015 (JO special edition 8-2015, sgg.cg) arts. 109, 115, 129, 162, 165, 177; Loi n° 9-2001 portant loi électorale (2001 text, ACE) and Loi n° 19-2017 amending arts. 79, 101, 103 (ACE); Décret n° 2022-398 and Arrêté n° 6779 (JO 30-2022, sgg.cg); Constitutional Court decisions 010 and 011/DCC/EL/L/22 (JO 31-2022, sgg.cg) and 042/DCC/EL/L/17 (cour-constitutionnelle.cg); gouvernement.cg Council of Ministers report of 20 Jul 2022 and government list of 24 Apr 2026; AU observation mission report on the 16 and 30 Jul 2017 elections (au.int); Jeune Afrique 18 Jul and 3 Aug 2022; Anadolu 11 Jul and 15 Aug 2022; allAfrica 29 Sep 2022; Les Dépêches de Brazzaville (adiac-congo.com) 17 Aug 2022; allAfrica 5 Sep 2026",
           "licence": "CC BY 4.0 (Election Index)"
@@ -22552,7 +22552,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/haiti-general-2026",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243692+00:00",
+      "last_seen": "2027-01-01T19:47:16.582801+00:00",
       "raw": {
         "id": "haiti-general-2026",
         "country": "HT",
@@ -23126,7 +23126,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/greece-legislative-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243697+00:00",
+      "last_seen": "2027-01-01T19:47:16.582804+00:00",
       "raw": {
         "id": "greece-legislative-2027",
         "country": "GR",
@@ -23451,7 +23451,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/republic-of-the-congo-legislative-2027-r2",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243700+00:00",
+      "last_seen": "2027-01-01T19:47:16.582808+00:00",
       "raw": {
         "id": "republic-of-the-congo-legislative-2027-r2",
         "country": "CG",
@@ -23468,7 +23468,7 @@
         "status": "scheduled",
         "last_verified_at": "2026-09-25T12:00:00Z",
         "stale": true,
-        "stale_reason": "not re-verified for 97 days",
+        "stale_reason": "not re-verified for 98 days",
         "provenance": {
           "from": "researcher agent 2026-09-25: Constitution of 25 Oct 2015 (JO special edition 8-2015, sgg.cg) arts. 109, 115, 129, 162, 165, 177; Loi n° 9-2001 portant loi électorale (2001 text, ACE) and Loi n° 19-2017 amending arts. 79, 101, 103 (ACE); Décret n° 2022-398 and Arrêté n° 6779 (JO 30-2022, sgg.cg); Constitutional Court decisions 010 and 011/DCC/EL/L/22 (JO 31-2022, sgg.cg) and 042/DCC/EL/L/17 (cour-constitutionnelle.cg); gouvernement.cg Council of Ministers report of 20 Jul 2022 and government list of 24 Apr 2026; AU observation mission report on the 16 and 30 Jul 2017 elections (au.int); Jeune Afrique 18 Jul and 3 Aug 2022; Anadolu 11 Jul and 15 Aug 2022; allAfrica 29 Sep 2022; Les Dépêches de Brazzaville (adiac-congo.com) 17 Aug 2022; allAfrica 5 Sep 2026",
           "licence": "CC BY 4.0 (Election Index)"
@@ -23724,7 +23724,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/argentina-primaries-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243702+00:00",
+      "last_seen": "2027-01-01T19:47:16.582811+00:00",
       "raw": {
         "id": "argentina-primaries-2027",
         "country": "AR",
@@ -23741,7 +23741,7 @@
         "status": "scheduled",
         "last_verified_at": "2026-09-25T08:58:06Z",
         "stale": true,
-        "stale_reason": "not re-verified for 97 days",
+        "stale_reason": "not re-verified for 98 days",
         "provenance": {
           "from": "researcher agent 2026-09-25: Ley 26.571 (InfoLEG updated text, arts. 20, 43, 44), Ley 27.783 (InfoLEG), Código Electoral Nacional (arts. 71, 100), La Nación (23 Sep 2026, 29 Aug 2023), Infobae (8 Sep 2026, 26 Oct 2025)",
           "licence": "CC BY 4.0 (Election Index)"
@@ -24257,7 +24257,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/kenya-general-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243705+00:00",
+      "last_seen": "2027-01-01T19:47:16.582815+00:00",
       "raw": {
         "id": "kenya-general-2027",
         "country": "KE",
@@ -24925,7 +24925,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/guatemala-general-2027-r2",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243708+00:00",
+      "last_seen": "2027-01-01T19:47:16.582818+00:00",
       "raw": {
         "id": "guatemala-general-2027-r2",
         "country": "GT",
@@ -24942,7 +24942,7 @@
         "status": "scheduled",
         "last_verified_at": "2026-09-25T08:50:20Z",
         "stale": true,
-        "stale_reason": "not re-verified for 97 days",
+        "stale_reason": "not re-verified for 98 days",
         "provenance": {
           "from": "researcher agent 2026-09-25: AGN on the TSE preliminary schedule (30 Jun 2026); Ley Electoral y de Partidos Políticos (TSE 2023 compilation, via Wayback); trep.gt; Prensa Libre, La Hora and France 24 on the 2023 count and declarations",
           "licence": "CC BY 4.0 (Election Index)"
@@ -25157,7 +25157,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/angola-general-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243711+00:00",
+      "last_seen": "2027-01-01T19:47:16.582821+00:00",
       "raw": {
         "id": "angola-general-2027",
         "country": "AO",
@@ -25422,7 +25422,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/kenya-presidential-2027-r2",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243714+00:00",
+      "last_seen": "2027-01-01T19:47:16.582825+00:00",
       "raw": {
         "id": "kenya-presidential-2027-r2",
         "country": "KE",
@@ -25439,7 +25439,7 @@
         "status": "scheduled",
         "last_verified_at": "2026-09-26T12:00:00Z",
         "stale": true,
-        "stale_reason": "not re-verified for 96 days",
+        "stale_reason": "not re-verified for 97 days",
         "provenance": {
           "from": "researcher agent 2026-09-25: IEBC Gazette Notices Nos. 13497-13499 (Kenya Gazette Special Issue Vol. CXXVIII No. 144, 20 Aug 2026) on iebc.or.ke; Constitution of Kenya 2010 arts. 87, 97, 98, 101, 102, 105, 136, 138, 140, 141 (text via constituteproject.org; kenyalaw.org refused access); Elections Act No. 24 of 2011 (Rev. 2019) ss. 39, 76 and Elections (General) Regulations 2012 (Rev. 2017) regs. 66, 83, 87, 88, 89 (IEBC-hosted PDFs); 2022 precedent from IEBC Gazette Notices 9773, 9948, 9950, 9955, 10535 and the Supreme Court judgment in Presidential Election Petition E005 of 2022",
           "licence": "CC BY 4.0 (Election Index)"
@@ -25700,7 +25700,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/slovakia-legislative-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243716+00:00",
+      "last_seen": "2027-01-01T19:47:16.582828+00:00",
       "raw": {
         "id": "slovakia-legislative-2027",
         "country": "SK",
@@ -25953,7 +25953,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/austria-upper-austria-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243719+00:00",
+      "last_seen": "2027-01-01T19:47:16.582831+00:00",
       "raw": {
         "id": "austria-upper-austria-2027",
         "country": "AT",
@@ -25970,7 +25970,7 @@
         "status": "scheduled",
         "last_verified_at": "2026-09-30T12:00:00Z",
         "stale": true,
-        "stale_reason": "not re-verified for 92 days",
+        "stale_reason": "not re-verified for 93 days",
         "provenance": {
           "from": "researcher agent 2026-09-30: Oö. L-VG Art. 16, 18 and Oö. LWO §§1, 37, 71, 72 (RIS, versions of 30 Sep 2026); land-oberoesterreich.gv.at (elections index, LT21 Wahlbericht); ORF Upper Austria (26 Sep 2021, 20 Sep 2026); APA via vienna.at (1 Oct 2021).",
           "licence": "CC BY 4.0 (Election Index)"
@@ -26253,7 +26253,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/germany-lower-saxony-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243722+00:00",
+      "last_seen": "2027-01-01T19:47:16.582835+00:00",
       "raw": {
         "id": "germany-lower-saxony-2027",
         "country": "DE",
@@ -26270,7 +26270,7 @@
         "status": "scheduled",
         "last_verified_at": "2026-09-30T12:00:00Z",
         "stale": true,
-        "stale_reason": "not re-verified for 92 days",
+        "stale_reason": "not re-verified for 93 days",
         "provenance": {
           "from": "researcher agent 2026-09-30: Nds. Staatskanzlei press release of 11 Aug 2026; landeswahlleiter.niedersachsen.de (2027 page, 2022 final-result page, 2022 press releases No. 11 and LW 22/14, Landeswahlleitung page); NLWG §§1, 9, 33, 34 (schure.de consolidated text).",
           "licence": "CC BY 4.0 (Election Index)"
@@ -26586,7 +26586,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/italy-sicily-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243725+00:00",
+      "last_seen": "2027-01-01T19:47:16.582838+00:00",
       "raw": {
         "id": "italy-sicily-2027",
         "country": "IT",
@@ -26603,7 +26603,7 @@
         "status": "scheduled",
         "last_verified_at": "2026-09-30T12:00:00Z",
         "stale": true,
-        "stale_reason": "not re-verified for 92 days",
+        "stale_reason": "not re-verified for 93 days",
         "provenance": {
           "from": "researcher agent 2026-09-30: Statute of the Sicilian Region art. 3 and 9; L.r. 29/1951 (ARS coordinated text, 2008) arts. 37, 47, 49; Regione Siciliana pages on the 2022 election (call of 8 Aug 2022, D.P. 490-491/2022, voting guide of 20 Sep 2022, proclamation of 13 Oct 2022); elezioni.regione.sicilia.it (2022 portal); 2017 hours from quotidiano.net; 2022 deputies' proclamations from regional press. The date is the latest legal date, not a call.",
           "licence": "CC BY 4.0 (Election Index)"
@@ -27127,7 +27127,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/haiti-general-2026-r2",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243727+00:00",
+      "last_seen": "2027-01-01T19:47:16.582841+00:00",
       "raw": {
         "id": "haiti-general-2026-r2",
         "country": "HT",
@@ -27701,7 +27701,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/finland-aland-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243730+00:00",
+      "last_seen": "2027-01-01T19:47:16.582845+00:00",
       "raw": {
         "id": "finland-aland-2027",
         "country": "FI",
@@ -27718,7 +27718,7 @@
         "status": "scheduled",
         "last_verified_at": "2026-09-30T12:00:00Z",
         "stale": true,
-        "stale_reason": "not re-verified for 92 days",
+        "stale_reason": "not re-verified for 93 days",
         "provenance": {
           "from": "researcher agent 2026-09-30: Election Act for Åland (2019:45) §§3, 13, 96, 100, 103, 110 (regeringen.ax); val.ax (home page, counting page, news of 16 and 18 Oct 2023); valresultat.ax (2023 Lagting result).",
           "licence": "CC BY 4.0 (Election Index)"
@@ -28011,7 +28011,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/argentina-general-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243733+00:00",
+      "last_seen": "2027-01-01T19:47:16.582848+00:00",
       "raw": {
         "id": "argentina-general-2027",
         "country": "AR",
@@ -28627,7 +28627,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/switzerland-general-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243736+00:00",
+      "last_seen": "2027-01-01T19:47:16.582851+00:00",
       "raw": {
         "id": "switzerland-general-2027",
         "country": "CH",
@@ -29238,7 +29238,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/nicaragua-general-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243739+00:00",
+      "last_seen": "2027-01-01T19:47:16.582855+00:00",
       "raw": {
         "id": "nicaragua-general-2027",
         "country": "NI",
@@ -29255,7 +29255,7 @@
         "status": "scheduled",
         "last_verified_at": "2026-10-02T12:00:00Z",
         "stale": true,
-        "stale_reason": "not re-verified for 90 days",
+        "stale_reason": "not re-verified for 91 days",
         "provenance": {
           "from": "researcher agent 2026-10-02: Constitution (La Gaceta No. 32, 18 Feb 2025) and Ley No. 1242 Ley Electoral (La Gaceta No. 46, 10 Mar 2025), both from cse.gob.ni; CSE 2021 electoral calendar, Boletín No. 27, press notes and proclamation certification (cse.gob.ni); Confidencial 30 Jan 2025 (term-extension motion); Infobae 2 Sep 2026 (pending 2026 reform)",
           "licence": "CC BY 4.0 (Election Index)"
@@ -29720,7 +29720,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/poland-legislative-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243742+00:00",
+      "last_seen": "2027-01-01T19:47:16.582858+00:00",
       "raw": {
         "id": "poland-legislative-2027",
         "country": "PL",
@@ -30221,7 +30221,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/slovenia-presidential-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243744+00:00",
+      "last_seen": "2027-01-01T19:47:16.582862+00:00",
       "raw": {
         "id": "slovenia-presidential-2027",
         "country": "SI",
@@ -30481,7 +30481,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/argentina-general-2027-r2",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243747+00:00",
+      "last_seen": "2027-01-01T19:47:16.582865+00:00",
       "raw": {
         "id": "argentina-general-2027-r2",
         "country": "AR",
@@ -30498,7 +30498,7 @@
         "status": "scheduled",
         "last_verified_at": "2026-09-25T08:58:06Z",
         "stale": true,
-        "stale_reason": "not re-verified for 97 days",
+        "stale_reason": "not re-verified for 98 days",
         "provenance": {
           "from": "researcher agent 2026-09-25: Código Electoral Nacional (InfoLEG updated text, arts. 71, 100, 110, 112, 120, 122, 148-152), CNE 2023 election page (electoral.gob.ar), Senado press release (29 Nov 2023), Ámbito (21 Nov 2023), Infobae (26 Oct 2025)",
           "licence": "CC BY 4.0 (Election Index)"
@@ -30724,7 +30724,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/austria-tyrol-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243752+00:00",
+      "last_seen": "2027-01-01T19:47:16.582870+00:00",
       "raw": {
         "id": "austria-tyrol-2027",
         "country": "AT",
@@ -30741,7 +30741,7 @@
         "status": "scheduled",
         "last_verified_at": "2026-09-30T12:00:00Z",
         "stale": true,
-        "stale_reason": "not re-verified for 92 days",
+        "stale_reason": "not re-verified for 93 days",
         "provenance": {
           "from": "researcher agent 2026-09-30: Tiroler Landesordnung 1989 arts. 16, 18, 19 and Tiroler Landtagswahlordnung 2017 §§ 1, 6, 13, 38, 48, 62-70, 75 (RIS, version of 30 Sep 2026); Land Tirol pages on the 2022 constituent sitting, polling stations and result procedure; Bote für Tirol 41a/2022; wahlen.tirol.gv.at; Tiroler Tageszeitung 12 Jul 2026. The date is the outer legal bound, not a call.",
           "licence": "CC BY 4.0 (Election Index)"
@@ -31058,7 +31058,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/slovenia-presidential-2027-r2",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243754+00:00",
+      "last_seen": "2027-01-01T19:47:16.582874+00:00",
       "raw": {
         "id": "slovenia-presidential-2027-r2",
         "country": "SI",
@@ -31075,7 +31075,7 @@
         "status": "scheduled",
         "last_verified_at": "2026-09-25T12:00:00Z",
         "stale": true,
-        "stale_reason": "not re-verified for 97 days",
+        "stale_reason": "not re-verified for 98 days",
         "provenance": {
           "from": "researcher agent 2026-09-25: Constitution art. 103 (DVK copy); ZVPR arts. 3-6, 20-25 and ZVDZ arts. 68, 86, 87, 89.a (pisrs.si); Razpis volitev predsednika republike, Uradni list RS 97/22; DVK 2022 presidential page; DVK records in Uradni list RS 140/2022 and 151/2022; RTV SLO reports of 23 Dec 2022, 23 Nov 2025 and 22 Mar 2026",
           "licence": "CC BY 4.0 (Election Index)"
@@ -31301,7 +31301,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/italy-legislative-2027",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243757+00:00",
+      "last_seen": "2027-01-01T19:47:16.582877+00:00",
       "raw": {
         "id": "italy-legislative-2027",
         "country": "IT",
@@ -31839,7 +31839,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/czech-republic-presidential-2028",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243760+00:00",
+      "last_seen": "2027-01-01T19:47:16.582880+00:00",
       "raw": {
         "id": "czech-republic-presidential-2028",
         "country": "CZ",
@@ -31856,7 +31856,7 @@
         "status": "scheduled",
         "last_verified_at": "2026-09-25T12:00:00Z",
         "stale": true,
-        "stale_reason": "not re-verified for 97 days",
+        "stale_reason": "not re-verified for 98 days",
         "provenance": {
           "from": "researcher agent 2026-09-25: Constitution Arts. 55, 56 (zakonyprolidi.cz); Act 275/2012 Sb. §§ 3, 54-57, 66; Act 88/2024 Sb. §§ 2, 8, 12; psp.cz (oath of 9 Mar 2023); Senate President's decision 207/2022 Sb. and MV 2023 timetable (mv.gov.cz); SVK notice 27/2023 Sb.; volby.gov.cz; ČT Události 14 Jan 2023",
           "licence": "CC BY 4.0 (Election Index)"
@@ -32121,7 +32121,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/taiwan-general-2028",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243763+00:00",
+      "last_seen": "2027-01-01T19:47:16.582884+00:00",
       "raw": {
         "id": "taiwan-general-2028",
         "country": "TW",
@@ -32609,7 +32609,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/czech-republic-presidential-2028-r2",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243765+00:00",
+      "last_seen": "2027-01-01T19:47:16.582887+00:00",
       "raw": {
         "id": "czech-republic-presidential-2028-r2",
         "country": "CZ",
@@ -32626,7 +32626,7 @@
         "status": "scheduled",
         "last_verified_at": "2026-09-25T12:00:00Z",
         "stale": true,
-        "stale_reason": "not re-verified for 97 days",
+        "stale_reason": "not re-verified for 98 days",
         "provenance": {
           "from": "researcher agent 2026-09-25: Constitution Arts. 55, 56 (zakonyprolidi.cz); Act 275/2012 Sb. §§ 3, 54, 56, 57, 66, 68; Act 88/2024 Sb. §§ 2, 8, 12; SVK notice 27/2023 Sb.; Supreme Administrative Court Vol 100/2023 (volby.gov.cz); MV 2023 timetable; volby.gov.cz; iROZHLAS 28 Jan 2023",
           "licence": "CC BY 4.0 (Election Index)"
@@ -32874,7 +32874,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/malaysia-general-2028",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243768+00:00",
+      "last_seen": "2027-01-01T19:47:16.582891+00:00",
       "raw": {
         "id": "malaysia-general-2028",
         "country": "MY",
@@ -33131,7 +33131,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/cyprus-presidential-2028",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243771+00:00",
+      "last_seen": "2027-01-01T19:47:16.582894+00:00",
       "raw": {
         "id": "cyprus-presidential-2028",
         "country": "CY",
@@ -33148,7 +33148,7 @@
         "status": "scheduled",
         "last_verified_at": "2026-09-25T12:00:00Z",
         "stale": true,
-        "stale_reason": "not re-verified for 97 days",
+        "stale_reason": "not re-verified for 98 days",
         "provenance": {
           "from": "researcher agent 2026-09-25: Constitution arts. 39, 43, 44 and Law 37/1959 ss. 9, 23, 34, 36 (cylaw.org); Ministry of the Interior Central Elections Service pages (gov.cy/moi-elections); VOA/Reuters 12 Feb 2023; Euronews 5 Feb 2023; Cyprus Mail 13 Feb 2023",
           "licence": "CC BY 4.0 (Election Index)"
@@ -33380,7 +33380,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/cyprus-presidential-2028-r2",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243776+00:00",
+      "last_seen": "2027-01-01T19:47:16.582899+00:00",
       "raw": {
         "id": "cyprus-presidential-2028-r2",
         "country": "CY",
@@ -33397,7 +33397,7 @@
         "status": "scheduled",
         "last_verified_at": "2026-09-25T12:00:00Z",
         "stale": true,
-        "stale_reason": "not re-verified for 97 days",
+        "stale_reason": "not re-verified for 98 days",
         "provenance": {
           "from": "researcher agent 2026-09-25: Constitution arts. 39, 43 and Law 37/1959 ss. 23, 34, 36 (cylaw.org); Ministry of the Interior Central Elections Service pages (gov.cy/moi-elections); VOA/Reuters 12 Feb 2023; Cyprus Mail 13 Feb 2023",
           "licence": "CC BY 4.0 (Election Index)"
@@ -33612,7 +33612,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/tunisia-legislative-2028",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243778+00:00",
+      "last_seen": "2027-01-01T19:47:16.582902+00:00",
       "raw": {
         "id": "tunisia-legislative-2028",
         "country": "TN",
@@ -33629,7 +33629,7 @@
         "status": "scheduled",
         "last_verified_at": "2026-10-02T12:00:00Z",
         "stale": true,
-        "stale_reason": "not re-verified for 90 days",
+        "stale_reason": "not re-verified for 91 days",
         "provenance": {
           "from": "researcher agent 2026-10-02: Constitution of 2022 arts. 60, 101 (constituteproject.org English text); Loi organique n° 2014-16 as consolidated through Loi organique n° 2024-45 of 28 Sep 2024, arts. 18 ter, 101-102, 106 bis, 107-110, 144-148 (isie.tn PDF); ISIE Décisions n° 23 of 20 Sep 2022 (2022 calendar), n° 3 of 15 Jan 2023 and n° 6 of 25 Feb 2023 (2022-23 final results); isie.tn 2022 legislative page; webdo.tn Dec 2022 on polling hours and the 19 Dec 2022 preliminary announcement; webdo.tn Mar 2023 on the 13 Mar 2023 inaugural sitting",
           "licence": "CC BY 4.0 (Election Index)"
@@ -33862,7 +33862,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/iran-legislative-2028",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243781+00:00",
+      "last_seen": "2027-01-01T19:47:16.582906+00:00",
       "raw": {
         "id": "iran-legislative-2028",
         "country": "IR",
@@ -33879,7 +33879,7 @@
         "status": "scheduled",
         "last_verified_at": "2026-10-02T12:00:00Z",
         "stale": true,
-        "stale_reason": "not re-verified for 90 days",
+        "stale_reason": "not re-verified for 91 days",
         "provenance": {
           "from": "researcher agent 2026-10-02: Constitution of the Islamic Republic of Iran (1989 text, fa.wikisource.org) arts. 63, 68, 99, 114, 117, 119, 130-131; Presidential Electoral Law, English translation (Iran Data Portal, Syracuse University) arts. 1, 3, 12-14, 18, 20, 67, 79-80; Electoral Law for Parliamentary Elections (1999), English translation (Iran Data Portal) arts. 1, 8-10 and credential articles; Leader's tanfiz speech of 1403/05/07 (fa.wikisource.org copy of khamenei.ir); Tasnim News Agency 19 Sep 2026; Al Jazeera reports of 1-4 Mar, 10 May, 29 Jun, 5-6 Jul 2024. moi.ir, shora-gc.ir and rc.majlis.ir were unreachable from this environment",
           "licence": "CC BY 4.0 (Election Index)"
@@ -34131,7 +34131,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/south-korea-legislative-2028",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243784+00:00",
+      "last_seen": "2027-01-01T19:47:16.582909+00:00",
       "raw": {
         "id": "south-korea-legislative-2028",
         "country": "KR",
@@ -34148,7 +34148,7 @@
         "status": "scheduled",
         "last_verified_at": "2026-10-02T12:00:00Z",
         "stale": true,
-        "stale_reason": "not re-verified for 90 days",
+        "stale_reason": "not re-verified for 91 days",
         "provenance": {
           "from": "researcher agent 2026-10-02: Public Official Election Act (Act No. 20370, KLRI English translation, Arts. 14, 21, 34, 148, 155, 178, 188, 189, 222, 223, 225) and Constitution Art. 42 on elaw.klri.re.kr; NEC written briefing 10 Apr 2024 (nec.go.kr); NEC election statistics system info.nec.go.kr; press (Seoul Shinmun, Kyeonggi Ilbo, Dailian, Hankyung) for 2020/2024 count timing. Date derivation: Constitution Art. 42 (four-year term); the 22nd Assembly's term began 30 May 2024 (Art. 14(2): day after the predecessor's term expired) and so expires 29 May 2028; Art. 34(1)2: 'the first Wednesday from the 50th day before the expiration of the terms of office' — 29 May 2028 minus 50 days = Sunday 9 Apr 2028, first Wednesday = 12 Apr 2028. Art. 34(2) moves it a week if that day or the day before/after is a legal holiday; 11-13 Apr 2028 are not. Cross-check: the same rule gives 10 Apr 2024 (29 May 2024 minus 50 = Tue 9 Apr), the actual 2024 polling day. Early voting Fri-Sat 7-8 Apr 2028 (Art. 148(1): two days starting five days before). The Constitution's English text on elaw.klri.re.kr gives no power to dissolve the National Assembly (only political parties, via the Constitutional Court), so a snap election is not expected; an amendment of the Act or the Constitution could still move the date. Seats: 300 (254 constituency + 46 proportional) per Art. 21(1) as amended 8 Mar 2024; may change before 2028.",
           "licence": "CC BY 4.0 (Election Index)"
@@ -34384,7 +34384,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/turkey-general-2028",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243787+00:00",
+      "last_seen": "2027-01-01T19:47:16.582913+00:00",
       "raw": {
         "id": "turkey-general-2028",
         "country": "TR",
@@ -34832,7 +34832,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/philippines-general-2028",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243789+00:00",
+      "last_seen": "2027-01-01T19:47:16.582918+00:00",
       "raw": {
         "id": "philippines-general-2028",
         "country": "PH",
@@ -35965,7 +35965,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/paraguay-general-2028",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243794+00:00",
+      "last_seen": "2027-01-01T19:47:16.582921+00:00",
       "raw": {
         "id": "paraguay-general-2028",
         "country": "PY",
@@ -36634,7 +36634,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/australia-legislative-2028",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243797+00:00",
+      "last_seen": "2027-01-01T19:47:16.582925+00:00",
       "raw": {
         "id": "australia-legislative-2028",
         "country": "AU",
@@ -36651,7 +36651,7 @@
         "status": "scheduled",
         "last_verified_at": "2026-10-02T12:00:00Z",
         "stale": true,
-        "stale_reason": "not re-verified for 90 days",
+        "stale_reason": "not re-verified for 91 days",
         "provenance": {
           "from": "researcher agent 2026-10-02: Constitution ss.5, 13, 28, 32 and Commonwealth Electoral Act 1918 ss.156-159, 220, 228, 266, 283, 284, 355 (legislation.gov.au); Parliamentary Library FlagPost 'When is the next federal election?' (aph.gov.au, 6 Aug 2025); AEC election timetable, 2025 timetable, 2025 declaration events, 2026 entitlement determination (aec.gov.au); AEC tally room archive (results.aec.gov.au)",
           "licence": "CC BY 4.0 (Election Index)"
@@ -37206,7 +37206,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/dominican-republic-general-2028",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243799+00:00",
+      "last_seen": "2027-01-01T19:47:16.582928+00:00",
       "raw": {
         "id": "dominican-republic-general-2028",
         "country": "DO",
@@ -38053,7 +38053,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/turkey-presidential-2028-r2",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243802+00:00",
+      "last_seen": "2027-01-01T19:47:16.582932+00:00",
       "raw": {
         "id": "turkey-presidential-2028-r2",
         "country": "TR",
@@ -38070,7 +38070,7 @@
         "status": "scheduled",
         "last_verified_at": "2026-10-02T12:00:00Z",
         "stale": true,
-        "stale_reason": "not re-verified for 90 days",
+        "stale_reason": "not re-verified for 91 days",
         "provenance": {
           "from": "researcher agent 2026-10-02: Constitution arts. 77, 79, 101, 116; Law 6271 arts. 3, 4, 20; Law 298 arts. 89, 130 (mevzuat.gov.tr PDFs); Resmî Gazete issue index 1 Jun 2023 (resmigazete.gov.tr); YSK decision 2023/1269 (lexpera.com.tr excerpt); NTV 15 and 29 May 2023; ysk.gov.tr",
           "licence": "CC BY 4.0 (Election Index)"
@@ -38307,7 +38307,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/north-macedonia-legislative-2028",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243805+00:00",
+      "last_seen": "2027-01-01T19:47:16.582935+00:00",
       "raw": {
         "id": "north-macedonia-legislative-2028",
         "country": "MK",
@@ -38324,7 +38324,7 @@
         "status": "scheduled",
         "last_verified_at": "2026-10-02T12:00:00Z",
         "stale": true,
-        "stale_reason": "not re-verified for 90 days",
+        "stale_reason": "not re-verified for 91 days",
         "provenance": {
           "from": "researcher agent 2026-10-02: Constitution of the Republic of North Macedonia arts. 63, 80, 81, 90 and Amendment XXXI (English text, sobranie.mk); Electoral Code (Sl. vesnik 40/2006 as amended to 215/2021, consolidated text) arts. 12, 14, 15, 101, 119-123, 127, 135, 147-151; ODIHR EOM Final Report on the 24 April and 8 May 2024 elections (23 Sep 2024); BTA 28 and 31 May 2024, Kurir 28 May 2024, IPU Parline (constitutive session 28 May 2024); AP 12 May 2024 (presidential oath); RFE/RL 23 Jun 2024, 30 Aug 2020, 1 Jun 2017 (government votes). sec.mk and rezultati.sec.mk could not be read on 2 Oct 2026 (Cloudflare 522 / bot challenge)",
           "licence": "CC BY 4.0 (Election Index)"
@@ -38565,7 +38565,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/iran-presidential-2028",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243809+00:00",
+      "last_seen": "2027-01-01T19:47:16.582940+00:00",
       "raw": {
         "id": "iran-presidential-2028",
         "country": "IR",
@@ -38582,7 +38582,7 @@
         "status": "scheduled",
         "last_verified_at": "2026-10-02T12:00:00Z",
         "stale": true,
-        "stale_reason": "not re-verified for 90 days",
+        "stale_reason": "not re-verified for 91 days",
         "provenance": {
           "from": "researcher agent 2026-10-02: Constitution of the Islamic Republic of Iran (1989 text, fa.wikisource.org) arts. 63, 68, 99, 114, 117, 119, 130-131; Presidential Electoral Law, English translation (Iran Data Portal, Syracuse University) arts. 1, 3, 12-14, 18, 20, 67, 79-80; Electoral Law for Parliamentary Elections (1999), English translation (Iran Data Portal) arts. 1, 8-10 and credential articles; Leader's tanfiz speech of 1403/05/07 (fa.wikisource.org copy of khamenei.ir); Tasnim News Agency 19 Sep 2026; Al Jazeera reports of 1-4 Mar, 10 May, 29 Jun, 5-6 Jul 2024. moi.ir, shora-gc.ir and rc.majlis.ir were unreachable from this environment",
           "licence": "CC BY 4.0 (Election Index)"
@@ -38843,7 +38843,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/iran-presidential-2028-r2",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243812+00:00",
+      "last_seen": "2027-01-01T19:47:16.582944+00:00",
       "raw": {
         "id": "iran-presidential-2028-r2",
         "country": "IR",
@@ -38860,7 +38860,7 @@
         "status": "scheduled",
         "last_verified_at": "2026-10-02T12:00:00Z",
         "stale": true,
-        "stale_reason": "not re-verified for 90 days",
+        "stale_reason": "not re-verified for 91 days",
         "provenance": {
           "from": "researcher agent 2026-10-02: Constitution of the Islamic Republic of Iran (1989 text, fa.wikisource.org) arts. 63, 68, 99, 114, 117, 119, 130-131; Presidential Electoral Law, English translation (Iran Data Portal, Syracuse University) arts. 1, 3, 12-14, 18, 20, 67, 79-80; Electoral Law for Parliamentary Elections (1999), English translation (Iran Data Portal) arts. 1, 8-10 and credential articles; Leader's tanfiz speech of 1403/05/07 (fa.wikisource.org copy of khamenei.ir); Tasnim News Agency 19 Sep 2026; Al Jazeera reports of 1-4 Mar, 10 May, 29 Jun, 5-6 Jul 2024. moi.ir, shora-gc.ir and rc.majlis.ir were unreachable from this environment",
           "licence": "CC BY 4.0 (Election Index)"
@@ -39121,7 +39121,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/dominican-republic-general-2028-r2",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243815+00:00",
+      "last_seen": "2027-01-01T19:47:16.582947+00:00",
       "raw": {
         "id": "dominican-republic-general-2028-r2",
         "country": "DO",
@@ -39138,7 +39138,7 @@
         "status": "scheduled",
         "last_verified_at": "2026-10-02T12:00:00Z",
         "stale": true,
-        "stale_reason": "not re-verified for 90 days",
+        "stale_reason": "not re-verified for 91 days",
         "provenance": {
           "from": "researcher agent 2026-10-02: JCE Calendario de Actividades Administrativas y Plazos Legales 2028 (jce.gob.do, heyzine PDF), Constitución 2024 arts. 78, 81, 209, 274 and transitory provisions (JCE copy), Ley 20-23 Orgánica del Régimen Electoral arts. 236, 249, 273-274, 291-292, 300-302 (JCE copy), elecciones2024.jce.gob.do (Resoluciones 41-45 of 2024), El Día and Prensa Latina on the 2024 declarations, Diario Financiero on the 2024 first bulletin",
           "licence": "CC BY 4.0 (Election Index)"
@@ -39393,7 +39393,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/croatia-legislative-2028",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243817+00:00",
+      "last_seen": "2027-01-01T19:47:16.582950+00:00",
       "raw": {
         "id": "croatia-legislative-2028",
         "country": "HR",
@@ -39410,7 +39410,7 @@
         "status": "scheduled",
         "last_verified_at": "2026-09-25T12:00:00Z",
         "stale": true,
-        "stale_reason": "not re-verified for 97 days",
+        "stale_reason": "not re-verified for 98 days",
         "provenance": {
           "from": "researcher agent 2026-09-25: Constitution arts. 73, 74, 109-109.b, 125 and Zakon o izborima zastupnika u Hrvatski sabor (zakon.hr consolidated text), Poslovnik Hrvatskoga sabora NN 81/2013 arts. 9-10 (narodne-novine.nn.hr), sabor.hr press release of 16 May 2024, DIP results decisions of 19 Apr 2024 (izbori.hr) and 29 Apr 2024 (NN 50/2024), dnevnik.hr election-night live blog 17-18 Apr 2024, vlada.gov.hr news of 2020 and 2024",
           "licence": "CC BY 4.0 (Election Index)"
@@ -39671,7 +39671,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/japan-legislative-2028",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243820+00:00",
+      "last_seen": "2027-01-01T19:47:16.582953+00:00",
       "raw": {
         "id": "japan-legislative-2028",
         "country": "JP",
@@ -39910,7 +39910,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/austria-presidential-2028",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243823+00:00",
+      "last_seen": "2027-01-01T19:47:16.582957+00:00",
       "raw": {
         "id": "austria-presidential-2028",
         "country": "AT",
@@ -40169,7 +40169,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/lithuania-legislative-2028",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243826+00:00",
+      "last_seen": "2027-01-01T19:47:16.582960+00:00",
       "raw": {
         "id": "lithuania-legislative-2028",
         "country": "LT",
@@ -40186,7 +40186,7 @@
         "status": "scheduled",
         "last_verified_at": "2026-09-25T12:00:00Z",
         "stale": true,
-        "stale_reason": "not re-verified for 97 days",
+        "stale_reason": "not re-verified for 98 days",
         "provenance": {
           "from": "researcher agent 2026-09-25: Rinkimų kodeksas (Electoral Code, approved by Constitutional Law XIV-1381; consolidated edition in force 2026-09-02, e-seimas.lrs.lt) arts. 2, 12, 139, 167, 179, 180, 189, 191; Constitution arts. 55, 58, 59, 65, 84, 92, 105, 106 (lrs.lt English text); LRT and 15min reports of 14 Oct, 20 Oct and 3 Nov 2024 (2024 Seimas count and VRK approvals) and 11 Dec 2020 / 12 Dec 2024 (government sworn in)",
           "licence": "CC BY 4.0 (Election Index)"
@@ -40430,7 +40430,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/luxembourg-legislative-2028",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243828+00:00",
+      "last_seen": "2027-01-01T19:47:16.582963+00:00",
       "raw": {
         "id": "luxembourg-legislative-2028",
         "country": "LU",
@@ -40447,7 +40447,7 @@
         "status": "scheduled",
         "last_verified_at": "2026-09-25T12:00:00Z",
         "stale": true,
-        "stale_reason": "not re-verified for 97 days",
+        "stale_reason": "not re-verified for 98 days",
         "provenance": {
           "from": "researcher agent 2026-09-25: loi électorale modifiée du 18 février 2003 arts. 73, 116ter, 118, 122, 134, 155-165 (Legilux consolidation of 26 Apr 2024); Constitution arts. 63, 67, 73, 88, 93 (Legilux consolidation of 1 Jul 2023); elections.public.lu 2023 unofficial results page and the four 2023 procès-verbaux de recensement général; chd.lu pages on the Chamber after the 2023 elections and its first sitting of 24 Oct 2023; gouvernement.lu 17 Nov 2023",
           "licence": "CC BY 4.0 (Election Index)"
@@ -40709,7 +40709,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/sierra-leone-general-2028",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243831+00:00",
+      "last_seen": "2027-01-01T19:47:16.582967+00:00",
       "raw": {
         "id": "sierra-leone-general-2028",
         "country": "SL",
@@ -40726,7 +40726,7 @@
         "status": "scheduled",
         "last_verified_at": "2026-10-02T12:00:00Z",
         "stale": true,
-        "stale_reason": "not re-verified for 90 days",
+        "stale_reason": "not re-verified for 91 days",
         "provenance": {
           "from": "researcher agent 2026-10-02: Constitution of Sierra Leone 1991 ss.42-46, 49, 85, 87, 108 (constituteproject.org; ECSL-hosted 1991 text), Constitution (Amendment) Act 2001 (s.38A, s.43 proviso (c)), Public Elections Act 2022 ss.42, 50-55, 57 (SierraLII scan), ECSL declarations of 27 Jun and 1 Jul 2023 and 2022 proclamation (ec.gov.sl), ECSL Annual Reports 2023-2024 and PPLC minutes 2025-2026 (epoll.ec.gov.sl), AYV News 9 Sep 2026, Rio Times 21 Sep 2026, Africanews 2018, Al Jazeera 26 Jun 2023, Sierra Leone Telegraph 13 Jul 2023",
           "licence": "CC BY 4.0 (Election Index)"
@@ -41198,7 +41198,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/maldives-presidential-2028",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243834+00:00",
+      "last_seen": "2027-01-01T19:47:16.582970+00:00",
       "raw": {
         "id": "maldives-presidential-2028",
         "country": "MV",
@@ -41215,7 +41215,7 @@
         "status": "scheduled",
         "last_verified_at": "2026-10-02T12:00:00Z",
         "stale": true,
-        "stale_reason": "not re-verified for 90 days",
+        "stale_reason": "not re-verified for 91 days",
         "provenance": {
           "from": "researcher agent 2026-10-02: Constitution of Maldives 2008 arts. 107, 110, 111, 113 (functional English translation, ICNL copy); Presidential Elections Act 12/2008 ss.5, 6, 15, 18, 19 and Elections (General) Act 11/2008 ss.43, 57, 60, 61, 64, 65 (Elections Commission consolidated translations, elections.gov.mv/en/laws); Elections Commission election pages, announcements 107, 116, 123, 850 and results.elections.gov.mv dashboards; Ministry of Foreign Affairs news of 17 Nov 2023 (inauguration); RaajjeTV and Sun reports of Sep-Oct 2023",
           "licence": "CC BY 4.0 (Election Index)"
@@ -41469,7 +41469,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/lithuania-legislative-2028-r2",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243837+00:00",
+      "last_seen": "2027-01-01T19:47:16.582974+00:00",
       "raw": {
         "id": "lithuania-legislative-2028-r2",
         "country": "LT",
@@ -41486,7 +41486,7 @@
         "status": "scheduled",
         "last_verified_at": "2026-09-25T12:00:00Z",
         "stale": true,
-        "stale_reason": "not re-verified for 97 days",
+        "stale_reason": "not re-verified for 98 days",
         "provenance": {
           "from": "researcher agent 2026-09-25: Rinkimų kodeksas (Electoral Code, approved by Constitutional Law XIV-1381; consolidated edition in force 2026-09-02, e-seimas.lrs.lt) arts. 2, 12, 139, 167, 179, 180, 189, 191; Constitution arts. 55, 58, 59, 65, 84, 92, 105, 106 (lrs.lt English text); LRT and 15min reports of 14 Oct, 20 Oct and 3 Nov 2024 (2024 Seimas count and VRK approvals) and 11 Dec 2020 / 12 Dec 2024 (government sworn in)",
           "licence": "CC BY 4.0 (Election Index)"
@@ -41701,7 +41701,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/georgia-legislative-2028",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243839+00:00",
+      "last_seen": "2027-01-01T19:47:16.582977+00:00",
       "raw": {
         "id": "georgia-legislative-2028",
         "country": "GE",
@@ -41718,7 +41718,7 @@
         "status": "scheduled",
         "last_verified_at": "2026-10-02T12:00:00Z",
         "stale": true,
-        "stale_reason": "not re-verified for 90 days",
+        "stale_reason": "not re-verified for 91 days",
         "provenance": {
           "from": "researcher agent 2026-10-02: Constitution of Georgia (Arts. 37, 38, 56) and Election Code of Georgia (Arts. 60, 75, 76, 108, 125, 127) on matsne.gov.ge; 2024 precedent from civil.ge live blog and reports, Georgia Today, Al Jazeera and parliament.ge (CEC sites cesko.ge and results.cec.gov.ge Cloudflare-blocked)",
           "licence": "CC BY 4.0 (Election Index)"
@@ -41955,7 +41955,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/sierra-leone-general-2028-r2",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243842+00:00",
+      "last_seen": "2027-01-01T19:47:16.582980+00:00",
       "raw": {
         "id": "sierra-leone-general-2028-r2",
         "country": "SL",
@@ -41972,7 +41972,7 @@
         "status": "scheduled",
         "last_verified_at": "2026-10-02T12:00:00Z",
         "stale": true,
-        "stale_reason": "not re-verified for 90 days",
+        "stale_reason": "not re-verified for 91 days",
         "provenance": {
           "from": "researcher agent 2026-10-02: Constitution of Sierra Leone 1991 s.42 (constituteproject.org), Public Elections Act 2022 ss.50-54 (SierraLII scan), ECSL declaration of 27 Jun 2023 (ec.gov.sl), Africanews 12 Apr 2018, Al Jazeera 26 Jun 2023, Rio Times 21 Sep 2026",
           "licence": "CC BY 4.0 (Election Index)"
@@ -42226,7 +42226,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/austria-presidential-2028-r2",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243845+00:00",
+      "last_seen": "2027-01-01T19:47:16.582984+00:00",
       "raw": {
         "id": "austria-presidential-2028-r2",
         "country": "AT",
@@ -42243,7 +42243,7 @@
         "status": "scheduled",
         "last_verified_at": "2026-09-25T12:00:00Z",
         "stale": true,
-        "stale_reason": "not re-verified for 97 days",
+        "stale_reason": "not re-verified for 98 days",
         "provenance": {
           "from": "researcher agent 2026-09-25: B-VG arts. 60, 141 and BPräsWG 1971 §§ 1, 10, 14, 14a, 15-19, 21, 22 (ris.bka.gv.at, Fassung vom 25.09.2026), NRWO 1992 § 52; BMI Bundespräsidentenwahl 2022 and 2016 pages, 2022 Wahlkalender and Kundmachung der Bundeswahlbehörde of 17 Oct 2022 (bmi.gv.at); BMI press release OTS0182 of 10 Oct 2022, OTS0003 of 30 Sep 2024 (ots.at); Parlamentskorrespondenz PK0071 of 26 Jan 2023 (parlament.gv.at)",
           "licence": "CC BY 4.0 (Election Index)"
@@ -42485,7 +42485,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/maldives-presidential-2028-r2",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243848+00:00",
+      "last_seen": "2027-01-01T19:47:16.582987+00:00",
       "raw": {
         "id": "maldives-presidential-2028-r2",
         "country": "MV",
@@ -42502,7 +42502,7 @@
         "status": "scheduled",
         "last_verified_at": "2026-10-02T12:00:00Z",
         "stale": true,
-        "stale_reason": "not re-verified for 90 days",
+        "stale_reason": "not re-verified for 91 days",
         "provenance": {
           "from": "researcher agent 2026-10-02: Constitution of Maldives 2008 arts. 107, 110, 111, 113 (functional English translation, ICNL copy); Presidential Elections Act 12/2008 ss.15, 18-20 and Elections (General) Act 11/2008 ss.43, 57, 60, 61, 64, 65 (Elections Commission consolidated translations); Elections Commission election pages, announcement 107 and results.elections.gov.mv dashboards; RaajjeTV and Sun reports of Sep-Oct 2023",
           "licence": "CC BY 4.0 (Election Index)"
@@ -42756,7 +42756,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/guinea-bissau-general-2026",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243850+00:00",
+      "last_seen": "2027-01-01T19:47:16.582990+00:00",
       "raw": {
         "id": "guinea-bissau-general-2026",
         "country": "GW",
@@ -43236,7 +43236,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/ghana-general-2028",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243853+00:00",
+      "last_seen": "2027-01-01T19:47:16.582994+00:00",
       "raw": {
         "id": "ghana-general-2028",
         "country": "GH",
@@ -43253,7 +43253,7 @@
         "status": "scheduled",
         "last_verified_at": "2026-10-02T12:00:00Z",
         "stale": true,
-        "stale_reason": "not re-verified for 90 days",
+        "stale_reason": "not re-verified for 91 days",
         "provenance": {
           "from": "researcher agent 2026-10-02: Constitution of Ghana 1992 arts. 63, 64, 66, 112, 113 (constituteproject.org); EC press releases 24 Nov 2024, 19 Dec 2024, 10 Jan 2025, 17 Jan 2025, 2 Jul 2025, 8 Dec 2020 and Programme of Activities for 2024 (ec.gov.gh); EC 'Electoral reforms' and 'Electoral system' pages; GNA explainer 8 Dec 2024 and 'Ninth Parliament begins on January 7'; Daily Graphic on C.I. 99 and the 2020 petition; Reuters via TimesLive and Yen.com.gh, 31 Jul 2026 (government White Paper)",
           "licence": "CC BY 4.0 (Election Index)"
@@ -43762,7 +43762,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/democratic-republic-of-the-congo-general-2028",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243856+00:00",
+      "last_seen": "2027-01-01T19:47:16.582997+00:00",
       "raw": {
         "id": "democratic-republic-of-the-congo-general-2028",
         "country": "CD",
@@ -43779,7 +43779,7 @@
         "status": "scheduled",
         "last_verified_at": "2026-10-02T12:00:00Z",
         "stale": true,
-        "stale_reason": "not re-verified for 90 days",
+        "stale_reason": "not re-verified for 91 days",
         "provenance": {
           "from": "researcher agent 2026-10-02: CENI Feuille de route 2025-2029 (Communiqué n° 009/CENI/2025 and Décision n° 005/CENI/AP/2025, ceni.cd); Loi électorale n° 06/006, coordinated text 2017 (JO special issue of 30 Dec 2017) and Loi n° 22/029 of 29 Jun 2022 (JO special issue of 5 Jul 2022), both on ceni.cd; Constitution 2006 rev. 2011 arts. 70, 73, 74, 103, 218, 220 (constituteproject.org English translation); CENI Communiqués n° 083, 084 and 086/CENI/2023 and n° 001 and 004/CENI/2024; bosolo.ceni.cd; Carter Center interim report of 26 Jan 2024; actualite.cd 4 Apr 2025, 9 Jan 2024, 13 Mar 2024, 28 Jul 2026, 13 Aug 2026; ACP 13 Aug 2026; IANA tz database",
           "licence": "CC BY 4.0 (Election Index)"
@@ -44210,7 +44210,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/guinea-bissau-general-2026-r2",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243859+00:00",
+      "last_seen": "2027-01-01T19:47:16.583000+00:00",
       "raw": {
         "id": "guinea-bissau-general-2026-r2",
         "country": "GW",
@@ -44494,7 +44494,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/ghana-presidential-2028-r2",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243862+00:00",
+      "last_seen": "2027-01-01T19:47:16.583004+00:00",
       "raw": {
         "id": "ghana-presidential-2028-r2",
         "country": "GH",
@@ -44511,7 +44511,7 @@
         "status": "scheduled",
         "last_verified_at": "2026-10-02T12:00:00Z",
         "stale": true,
-        "stale_reason": "not re-verified for 90 days",
+        "stale_reason": "not re-verified for 91 days",
         "provenance": {
           "from": "researcher agent 2026-10-02: Constitution of Ghana 1992 arts. 63, 64 (constituteproject.org); EC Programme of Activities for 2024 Presidential and Parliamentary Elections and press release of 24 Nov 2024 (ec.gov.gh); Daily Graphic on C.I. 99 and the 2020 petition",
           "licence": "CC BY 4.0 (Election Index)"
@@ -44749,7 +44749,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/moldova-presidential-2029",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243867+00:00",
+      "last_seen": "2027-01-01T19:47:16.583009+00:00",
       "raw": {
         "id": "moldova-presidential-2029",
         "country": "MD",
@@ -44766,7 +44766,7 @@
         "status": "scheduled",
         "last_verified_at": "2026-10-02T12:00:00Z",
         "stale": true,
-        "stale_reason": "not re-verified for 90 days",
+        "stale_reason": "not re-verified for 91 days",
         "provenance": {
           "from": "researcher agent 2026-10-02: Electoral Code no. 325/2022 arts. 8, 12, 75, 84-86, 135, 145-150 (official text on legis.md doc_id=155595 is behind a bot wall; read via the Venice Commission/TEPJF VOTA unofficial English translation 'Electoral Code (amended 2025)' and the prg.kz Russian consolidation to 10.07.2025); Constitution arts. 78-80, 90 as summarised article by article on presedinte.md; Constitutional Court Hotărârea nr. 25 of 28 Nov 2024 (constcourt.md) and IPN report of 16 Sep 2024 on the Court's ruling on art. 135(2); CEC report on the 2024 presidential election (approved by HCEC 3209 of 9 Nov 2024, a.cec.md); CEC calendar for the 28 Sep 2025 parliamentary election (HCEC 3601/2025); CEC election pages on a.cec.md; Moldpres 29 Sep 2025; RFE/RL 24 Dec 2024",
           "licence": "CC BY 4.0 (Election Index)"
@@ -45067,7 +45067,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/moldova-presidential-2029-r2",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243869+00:00",
+      "last_seen": "2027-01-01T19:47:16.583013+00:00",
       "raw": {
         "id": "moldova-presidential-2029-r2",
         "country": "MD",
@@ -45084,7 +45084,7 @@
         "status": "scheduled",
         "last_verified_at": "2026-10-02T12:00:00Z",
         "stale": true,
-        "stale_reason": "not re-verified for 90 days",
+        "stale_reason": "not re-verified for 91 days",
         "provenance": {
           "from": "researcher agent 2026-10-02: Electoral Code no. 325/2022 arts. 8, 12, 75, 84-86, 135, 145-150 (official text on legis.md doc_id=155595 is behind a bot wall; read via the Venice Commission/TEPJF VOTA unofficial English translation 'Electoral Code (amended 2025)' and the prg.kz Russian consolidation to 10.07.2025); Constitution arts. 78-80, 90 as summarised article by article on presedinte.md; Constitutional Court Hotărârea nr. 25 of 28 Nov 2024 (constcourt.md) and IPN report of 16 Sep 2024 on the Court's ruling on art. 135(2); CEC report on the 2024 presidential election (approved by HCEC 3209 of 9 Nov 2024, a.cec.md); CEC calendar for the 28 Sep 2025 parliamentary election (HCEC 3601/2025); CEC election pages on a.cec.md; Moldpres 29 Sep 2025; RFE/RL 24 Dec 2024",
           "licence": "CC BY 4.0 (Election Index)"
@@ -45368,7 +45368,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/senegal-presidential-2029",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243872+00:00",
+      "last_seen": "2027-01-01T19:47:16.583016+00:00",
       "raw": {
         "id": "senegal-presidential-2029",
         "country": "SN",
@@ -45385,7 +45385,7 @@
         "status": "scheduled",
         "last_verified_at": "2026-10-02T12:00:00Z",
         "stale": true,
-        "stale_reason": "not re-verified for 90 days",
+        "stale_reason": "not re-verified for 91 days",
         "provenance": {
           "from": "researcher agent 2026-10-02: Constitution of 22 Jan 2001 as amended, arts. 26-27, 29-31, 33, 35-36, 87 (conseilconstitutionnel.sn/la-constitution); Code électoral (loi n° 2021-35 of 23 Jul 2021 as amended), DGE 2023 edition, arts. L.63, L.88, L.89, LO.137, LO.142-LO.148, L.155, LO.156, LO.190, LO.193-LO.197, R.59 (scanned PDF on cena.sn, read by OCR); Conseil constitutionnel Décisions 2/C/2024, 7/E/2024, 20/E/2024, 4/C/2026, 6/C/2026; DGE results index (dge.sn)",
           "licence": "CC BY 4.0 (Election Index)"
@@ -45652,7 +45652,7 @@
       "status": "scheduled",
       "source_url": "https://electionindex.org/election/ecuador-general-2029",
       "source_name": "Global Election Index",
-      "last_seen": "2027-01-01T06:45:50.243875+00:00",
+      "last_seen": "2027-01-01T19:47:16.583019+00:00",
       "raw": {
         "id": "ecuador-general-2029",
         "country": "EC",
@@ -45673,7 +45673,7 @@
         "status": "scheduled",
         "last_verified_at": "2026-10-02T12:00:00Z",
         "stale": true,
-        "stale_reason": "not re-verified for 90 days",
+        "stale_reason": "not re-verified for 91 days",
         "provenance": {
           "from": "researcher agent 2026-10-02: Código de la Democracia (Ley Orgánica Electoral, RO-S 578 of 27 Apr 2009, last reform RO-S 88 of 24 Jul 2025; LEXIS text hosted by the CNE at votoenelexterior.cne.gob.ec) arts. 85, 87, 89, 91, 115, 118, 127, 132, 137, 141; Constitución arts. 118, 130, 143, 144, 148 (Asamblea Nacional pocket edition); press precedents for 2021 and 2025 (primicias.ec, expreso.ec, vistazo.com, baenegocios.com); cne.gob.ec could not be fetched (HTTP 403)",
           "licence": "CC BY 4.0 (Election Index)"
