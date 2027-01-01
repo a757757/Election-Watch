@@ -9,10 +9,14 @@ SELECT ?country ?countryLabel ?person ?personLabel ?position ?positionLabel WHER
            wdt:P297 ?iso2.
   FILTER NOT EXISTS { ?country wdt:P576 ?dissolved. }
   {
-    ?country wdt:P6 ?person.
+    ?country p:P6 ?officeStatement.
+    ?officeStatement ps:P6 ?person.
+    FILTER NOT EXISTS { ?officeStatement pq:P582 ?officeEnd. }
     BIND(wd:Q2285706 AS ?position)
   } UNION {
-    ?country wdt:P35 ?person.
+    ?country p:P35 ?officeStatement.
+    ?officeStatement ps:P35 ?person.
+    FILTER NOT EXISTS { ?officeStatement pq:P582 ?officeEnd. }
     BIND(wd:Q48352 AS ?position)
   }
   ?person wdt:P31 wd:Q5.
